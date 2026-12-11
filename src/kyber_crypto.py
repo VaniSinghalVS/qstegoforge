@@ -40,19 +40,48 @@ def decrypt_watermark(private_key: bytes, ciphertext: bytes) -> bytes:
     return shared_secret
 
 
+from cryptography.hazmat.primitives.kdf.hkdf import HKDFExpand
+from cryptography.hazmat.primitives import hashes
+
 def generate_watermark_payload(shared_secret: bytes) -> np.ndarray:
     """
     Derive a fixed-length watermark bit array from the shared secret
-    using SHA-3. This is the actual payload embedded into the image.
+    using HKDF-Expand (RFC 5869) with SHA3-256.
     """
-    digest = hashlib.new(config.HASH_ALGORITHM, shared_secret).digest()
+    num_bytes = config.WATERMARK_BITS // 8
+    
+    hkdf_payload = HKDFExpand(
+        algorithm=hashes.SHA3_256(),
+        length=num_bytes,
+        info=b"qstegoforge-watermark-payload-v1"
+    )
+    payload_bytes = hkdf_payload.derive(shared_secret)
 
     all_bits = []
-    for byte in digest:
+    for byte in payload_bytes:
         all_bits.extend([int(b) for b in format(byte, '08b')])
 
     payload = all_bits[:config.WATERMARK_BITS]
     return np.array(payload, dtype=np.uint8)
+
+
+def generate_position_seed(shared_secret: bytes, patch_index: int = None) -> int:
+    """
+    Derive a seed for pseudo-random position selection from the shared secret
+    using HKDF-Expand with SHA3-256. Includes patch index for domain separation.
+    """
+    info = b"qstegoforge-position-seed-v1"
+    if patch_index is not None:
+        info += b"-patch-" + str(patch_index).encode()
+        
+    hkdf_seed = HKDFExpand(
+        algorithm=hashes.SHA3_256(),
+        length=32,
+        info=info
+    )
+    seed_bytes = hkdf_seed.derive(shared_secret)
+    # Convert 32 bytes to a seed integer
+    return int.from_bytes(seed_bytes[:4], byteorder='big')
 
 
 def compute_image_hash(img: np.ndarray) -> str:

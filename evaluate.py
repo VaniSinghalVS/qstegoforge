@@ -22,9 +22,16 @@ def main():
     with open("datasets/dataset_manifest.json", "r") as f:
         manifest = json.load(f)
         
-    results = []
     output_dir = "results"
     os.makedirs(output_dir, exist_ok=True)
+    results_path = os.path.join(output_dir, "results.json")
+    
+    results = []
+    if os.path.exists(results_path):
+        with open(results_path, "r") as f:
+            results = json.load(f)
+            
+    processed_count = len(results) // (len(EMBEDDING_MODES) * len(ATTACKS))
     
     # We will process a subset if specified, otherwise all 50
     # Allow passing a limit via sys.argv for debugging
@@ -33,12 +40,15 @@ def main():
     start_time = time.time()
     
     for i, item in enumerate(tqdm(manifest[:limit], desc="Images")):
+        if i < processed_count:
+            continue
+            
         domain = item["dataset"]
         image_path = os.path.join("datasets", domain, item["filename"])
         image_name = item["filename"]
         
         for mode in EMBEDDING_MODES:
-            watermarked_path = os.path.join(output_dir, f"wm_{mode}_{image_name}")
+            watermarked_path = os.path.join(output_dir, f"wm_{domain}_{mode}_{image_name}")
             
             # 1. Embed
             t0 = time.time()

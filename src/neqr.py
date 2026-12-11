@@ -14,11 +14,12 @@ import config
 
 
 def preprocess_image(image_path: str) -> np.ndarray:
-    """Load and resize image to standard size defined in config."""
+    """
+    Load an image, convert to grayscale.
+    """
     img = cv2.imread(image_path, cv2.IMREAD_GRAYSCALE)
     if img is None:
-        raise FileNotFoundError(f"Image not found: {image_path}")
-    img = cv2.resize(img, config.IMAGE_SIZE)
+        raise ValueError(f"Could not read image: {image_path}")
     return img
 
 
@@ -49,58 +50,91 @@ def image_to_neqr(img: np.ndarray) -> QuantumCircuit:
             pixel_value = int(img[row, col])
             position    = row * width + col  # flatten 2D →  1D index
 
-            # Encode position as binary on position register
-            pos_bits = format(position, f'0{n_position}b')
-            for i, bit in enumerate(pos_bits):
-                if bit == '1':
+            # To condition on the position register being exactly `position`,
+            # we must flip (X-gate) the control qubits that correspond to '0' in `position`.
+            for i in range(n_position):
+                if not ((position >> i) & 1):
                     qc.x(position_reg[i])
 
             # Encode pixel color value as binary on color register
-            color_bits = format(pixel_value, f'0{n_color}b')
-            for i, bit in enumerate(color_bits):
-                if bit == '1':
-                    qc.x(color_reg[i])
+            # Apply mcx controlled by the entire position_reg
+            for i in range(n_color):
+                if (pixel_value >> i) & 1:
+                    qc.mcx(position_reg, color_reg[i])
+            
+            # Uncompute the position register X-gates
+            for i in range(n_position):
+                if not ((position >> i) & 1):
+                    qc.x(position_reg[i])
 
     return qc
 
 
-def neqr_to_image(qc: QuantumCircuit, height: int, width: int) -> np.ndarray:
+def neqr_to_image(qc: QuantumCircuit, height: int, width: int, simulator_mode="shots", shots=2048) -> np.ndarray:
     """
     Decode an NEQR quantum circuit back to a classical image.
-    Reads the color register state for each pixel position.
-    This is a classical simulation of the inverse NEQR operation.
+    Supports "shots" mode (shot noise) and "statevector" mode (perfect reconstruction).
     """
     from qiskit_aer import AerSimulator
     from qiskit import transpile
 
-    # Add measurement to all qubits
-    qc_measured = qc.copy()
-    qc_measured.measure_all()
-
-    simulator = AerSimulator()
-    compiled  = transpile(qc_measured, simulator)
-    job       = simulator.run(compiled, shots=1024)
-    counts    = job.result().get_counts()
-
-    # Reconstruct image from most frequent measurement outcomes
     img = np.zeros((height, width), dtype=np.uint8)
     n_color    = config.NEQR_COLOR_QUBITS
     n_position = config.NEQR_POSITION_QUBITS
 
-    for bitstring, count in counts.items():
-        # Qiskit returns bitstring as: color | position (right to left)
-        bits         = bitstring.replace(" ", "")
-        color_bits   = bits[:n_color]
-        position_bits= bits[n_color:n_color + n_position]
+    if simulator_mode == "statevector":
+        # Extract the exact statevector without shot noise
+        qc_sv = qc.copy()
+        qc_sv.save_statevector()
+        simulator = AerSimulator(method='statevector')
+        compiled = transpile(qc_sv, simulator)
+        job = simulator.run(compiled)
+        result = job.result()
+        sv = result.get_statevector()
+        
+        # In a superposition of 4096 states, each amplitude is 1/sqrt(4096).
+        # Probability is 1/4096. We find states with non-zero probability.
+        probs = sv.probabilities_dict()
+        for bitstring, prob in probs.items():
+            if prob > 1e-6:  # effectively > 0
+                bits = bitstring.replace(" ", "")
+                position_bits = bits[:n_position]
+                color_bits    = bits[n_position:]
 
-        pixel_value = int(color_bits, 2)
-        position    = int(position_bits, 2)
+                pixel_value = int(color_bits, 2)
+                position    = int(position_bits, 2)
 
-        row = position // width
-        col = position % width
+                row = position // width
+                col = position % width
 
-        if row < height and col < width:
-            img[row, col] = pixel_value
+                if row < height and col < width:
+                    img[row, col] = pixel_value
+    else:
+        # Shot-based simulation (will have noise/missing pixels if shots are too low)
+        qc_measured = qc.copy()
+        qc_measured.measure_all()
+
+        simulator = AerSimulator()
+        compiled  = transpile(qc_measured, simulator)
+        job       = simulator.run(compiled, shots=shots)
+        counts    = job.result().get_counts()
+
+        for bitstring, count in counts.items():
+            bits = bitstring.replace(" ", "")
+            position_bits = bits[:n_position]
+            color_bits    = bits[n_position:]
+
+            pixel_value = int(color_bits, 2)
+            position    = int(position_bits, 2)
+
+            row = position // width
+            col = position % width
+
+            # If there are multiple color values measured for a position (due to noise/superposition),
+            # the last one wins, but ideally we'd take the most frequent.
+            # To handle this properly, one would use majority voting, but for simplicity we overwrite.
+            if row < height and col < width:
+                img[row, col] = pixel_value
 
     return img
 

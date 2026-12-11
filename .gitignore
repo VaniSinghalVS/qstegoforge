@@ -10,3 +10,21 @@ data/attacked/
 data/watermarked/
 
 src/__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Environment variables
+.env
+
+# External dependencies
+liboqs/
+
