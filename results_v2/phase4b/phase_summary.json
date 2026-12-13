@@ -1,0 +1,436 @@
+{
+  "phase": "4b",
+  "status": "completed",
+  "immutable_qsf2_hashes": {
+    "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+    "qsf2/scheme.py": "37efc7ef3a76261eeb5d4c742de4187f81c024fb965cabb618a35b13f7e63dcd",
+    "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b",
+    "qsf2/attacks.py": "2ab84909a86220bc2e0263411384cb84ed16a6d9164da1e2c2326d310bb54242",
+    "qsf2/metrics.py": "02c8a2e2f00a1a2b3c05fadf4ab51ed7ec06cfa115e7e39ae65224cbe1a1e252",
+    "qsf2/hybrid.py": "2cd47421458d379f7500d3d8532d0bd2c7d2b7d62a162ba7a000d61bcd69ade5"
+  },
+  "created_files_sha256": {
+    "phase4b/__init__.py": "3ca661b682a3a716bff82641b2bbb9fbabfbc46494b051cc85b33cf0d70e7f03",
+    "phase4b/adapter.py": "90636290ba51b185f6940e87e1d60e905f512093a5d8d4fe422b1e73e7d79566",
+    "phase4b/run_benchmark.py": "07b93bbb7ad58b905d9722a6d4c6ff539061e23618faaaf59d28c464dc47152d",
+    "phase4b/run_diffusion.py": "10a72e929b9b52a37ac346d75456c9b3269af116e2c82fcf17854d858ccf88d5",
+    "tests_v2/test_phase4b.py": "3295c7ccbcbdc70cee6c4c4675c47d8ca4760348a0ac690f65411a6b5f1c8d15",
+    "results_v2/phase4b/benchmark_A.json": "e67d2718b06617e5f4fae822881303f3ef9eb7322a6280a9559f7da838577e93",
+    "results_v2/phase4b/benchmark_B.json": "f3bcdf235121be794db642ac7983a0e0e0f180b7f54ad43abfdcb26aaf014414",
+    "results_v2/phase4b/comparison.json": "08f356f94c0b9351f7d7ecadfaed762bcece0507e6f0be2246c167275db526de",
+    "results_v2/phase4b/diffusion.json": "7a8915f5bf6955efb42b2386ccb5c6c104b63b647d00b08d664b3834da0c23ff",
+    "results_v2/phase4b/diffusion_per_edit.csv": "d00476c794326104777dc70b0eb377b6dd39942a70ababddad84c49c5ac9c58d"
+  },
+  "variant_A_overall": {
+    "gt_content": {
+      "n_cases": 7000,
+      "n_empty_gt": 62,
+      "n_nonempty_gt": 6938,
+      "detection_rate": {
+        "k": 6938,
+        "n": 6938,
+        "rate": 1.0,
+        "ci_low": 0.9994466225073734,
+        "ci_high": 1.0
+      },
+      "false_accept_rate": {
+        "k": 0,
+        "n": 6938,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0005533774926266793
+      },
+      "exact_equality_rate": {
+        "k": 4218,
+        "n": 6938,
+        "rate": 0.6079561833381378,
+        "ci_low": 0.5964117319648925,
+        "ci_high": 0.6193811536672849
+      },
+      "mean_block_precision": 0.7513848669017422,
+      "mean_block_recall": 1.0,
+      "mean_block_f1": 0.8105811801335946,
+      "mean_block_iou": 0.7513848669017422,
+      "mean_pixel_iou": 0.3171305378795095,
+      "mean_resolution_bound_iou": 0.42203930100887915
+    },
+    "gt_pixel": {
+      "n_cases": 7000,
+      "n_empty_gt": 0,
+      "n_nonempty_gt": 7000,
+      "detection_rate": {
+        "k": 7000,
+        "n": 7000,
+        "rate": 1.0,
+        "ci_low": 0.9994515211625962,
+        "ci_high": 1.0
+      },
+      "false_accept_rate": {
+        "k": 0,
+        "n": 7000,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0005484788374037452
+      },
+      "exact_equality_rate": {
+        "k": 4303,
+        "n": 7000,
+        "rate": 0.6147142857142858,
+        "ci_low": 0.6032537345507987,
+        "ci_high": 0.6260490001616486
+      },
+      "mean_block_precision": 0.7549063401117848,
+      "mean_block_recall": 0.9986087013055743,
+      "mean_block_f1": 0.8129759510450536,
+      "mean_block_iou": 0.7542047692684353,
+      "lsb_only_miss_blocks": 122,
+      "gt_pixel_blocks_total": 82400,
+      "lsb_only_miss_block_fraction": 0.0014805825242718447
+    }
+  },
+  "variant_B_overall": {
+    "gt_content": {
+      "n_cases": 7000,
+      "n_empty_gt": 63,
+      "n_nonempty_gt": 6937,
+      "detection_rate": {
+        "k": 6937,
+        "n": 6937,
+        "rate": 1.0,
+        "ci_low": 0.9994465427796492,
+        "ci_high": 1.0
+      },
+      "false_accept_rate": {
+        "k": 0,
+        "n": 6937,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.000553457220350747
+      },
+      "exact_equality_rate": {
+        "k": 4707,
+        "n": 6937,
+        "rate": 0.6785353899380135,
+        "ci_low": 0.6674487357132831,
+        "ci_high": 0.6894244207614454
+      },
+      "mean_block_precision": 0.7066609112463431,
+      "mean_block_recall": 1.0,
+      "mean_block_f1": 0.7216192720641313,
+      "mean_block_iou": 0.7066609112463431,
+      "mean_pixel_iou": 0.2985477692184385,
+      "mean_resolution_bound_iou": 0.42205298669650626
+    },
+    "gt_pixel": {
+      "n_cases": 7000,
+      "n_empty_gt": 0,
+      "n_nonempty_gt": 7000,
+      "detection_rate": {
+        "k": 7000,
+        "n": 7000,
+        "rate": 1.0,
+        "ci_low": 0.9994515211625962,
+        "ci_high": 1.0
+      },
+      "false_accept_rate": {
+        "k": 0,
+        "n": 7000,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0005484788374037452
+      },
+      "exact_equality_rate": {
+        "k": 4830,
+        "n": 7000,
+        "rate": 0.69,
+        "ci_low": 0.6790638693734425,
+        "ci_high": 0.7007277086683439
+      },
+      "mean_block_precision": 0.7088878348214286,
+      "mean_block_recall": 0.9996467347529123,
+      "mean_block_f1": 0.7223059197864529,
+      "mean_block_iou": 0.7085345695743409,
+      "lsb_only_miss_blocks": 24,
+      "gt_pixel_blocks_total": 82415,
+      "lsb_only_miss_block_fraction": 0.00029120912455256933
+    }
+  },
+  "variant_A_lsb_miss": {
+    "variant": "A",
+    "missed_cases": 0,
+    "total_gt_pixel_nonempty_cases": 7000,
+    "wilson_95": {
+      "k": 0,
+      "n": 7000,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0005484788374037452
+    },
+    "phase3a1_gt_pixel_false_accept_rate": {
+      "k": 16,
+      "n": 7000,
+      "rate": 0.002285714285714286,
+      "ci_low": 0.0014074739038085061,
+      "ci_high": 0.0037099261731956793
+    }
+  },
+  "variant_B_lsb_miss": {
+    "variant": "B",
+    "missed_cases": 0,
+    "total_gt_pixel_nonempty_cases": 7000,
+    "wilson_95": {
+      "k": 0,
+      "n": 7000,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0005484788374037452
+    },
+    "phase3a1_gt_pixel_false_accept_rate": {
+      "k": 16,
+      "n": 7000,
+      "rate": 0.002285714285714286,
+      "ci_low": 0.0014074739038085061,
+      "ci_high": 0.0037099261731956793
+    }
+  },
+  "variant_A_extra_flags": {
+    "class_i_key_collapse_cases": 0,
+    "class_i_key_collapse_blocks": 0,
+    "class_ii_cred_only_cases": 1,
+    "class_iii_true_fp_cases": 2672,
+    "class_iii_true_fp_blocks": 65949
+  },
+  "variant_B_extra_flags": {
+    "class_i_key_collapse_cases": 2148,
+    "class_i_key_collapse_blocks": 521673,
+    "class_ii_cred_only_cases": 0,
+    "class_iii_true_fp_cases": 0,
+    "class_iii_true_fp_blocks": 0
+  },
+  "paired_A_vs_B": {
+    "n_cases_total": 7000,
+    "detection_agreement_all": {
+      "k": 7000,
+      "n": 7000,
+      "rate": 1.0,
+      "ci_low": 0.9994515211625962,
+      "ci_high": 1.0
+    },
+    "detection_agreement_gt_content_nonempty": {
+      "k": 6937,
+      "n": 6937,
+      "rate": 1.0,
+      "ci_low": 0.9994465427796492,
+      "ci_high": 1.0
+    },
+    "block_f1_diff_gt_content": {
+      "n": 6937,
+      "mean_diff_A_minus_B": 0.08906807890787458,
+      "ci_low_95": 0.08411520114853638,
+      "ci_high_95": 0.09390098370915603,
+      "bootstrap_seed": 7100,
+      "n_resamples": 10000
+    },
+    "block_f1_diff_gt_pixel": {
+      "n": 7000,
+      "mean_diff_A_minus_B": 0.09067003125860079,
+      "ci_low_95": 0.08565223886493858,
+      "ci_high_95": 0.09561296089180309,
+      "bootstrap_seed": 7101,
+      "n_resamples": 10000
+    }
+  },
+  "diffusion_aggregates": {
+    "A_composited_64": {
+      "variant": "A",
+      "mode": "composited",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.16875,
+      "exact_equality_rate": {
+        "k": 39,
+        "n": 60,
+        "rate": 0.65,
+        "ci_low": 0.5236261884175486,
+        "ci_high": 0.7583222559398244
+      },
+      "mean_block_f1": 0.8272883572291365,
+      "mean_block_iou": 0.7716528317043782
+    },
+    "A_composited_128": {
+      "variant": "A",
+      "mode": "composited",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.55625,
+      "exact_equality_rate": {
+        "k": 15,
+        "n": 60,
+        "rate": 0.25,
+        "ci_low": 0.15776522530056675,
+        "ci_high": 0.37232070077047824
+      },
+      "mean_block_f1": 0.7548635687861143,
+      "mean_block_iou": 0.6354332624788351
+    },
+    "A_raw_only_64": {
+      "variant": "A",
+      "mode": "raw_only",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    },
+    "A_raw_only_128": {
+      "variant": "A",
+      "mode": "raw_only",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    },
+    "B_composited_64": {
+      "variant": "B",
+      "mode": "composited",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.3673828125,
+      "exact_equality_rate": {
+        "k": 42,
+        "n": 60,
+        "rate": 0.7,
+        "ci_low": 0.5749129205308552,
+        "ci_high": 0.8010183386123089
+      },
+      "mean_block_f1": 0.7533807829181495,
+      "mean_block_iou": 0.729296875
+    },
+    "B_composited_128": {
+      "variant": "B",
+      "mode": "composited",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.7607421875,
+      "exact_equality_rate": {
+        "k": 21,
+        "n": 60,
+        "rate": 0.35,
+        "ci_low": 0.24167774406017556,
+        "ci_high": 0.47637381158245135
+      },
+      "mean_block_f1": 0.6624629080118692,
+      "mean_block_iou": 0.5556640625
+    },
+    "B_raw_only_64": {
+      "variant": "B",
+      "mode": "raw_only",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    },
+    "B_raw_only_128": {
+      "variant": "B",
+      "mode": "raw_only",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    }
+  },
+  "diffusion_raw_vs_orig_by_size": {
+    "64": {
+      "n_edits": 20,
+      "inside_mask_changed_mean": 3987.5,
+      "outside_mask_changed_mean": 56709.1,
+      "outside_mask_changed_min": 49239,
+      "outside_mask_changed_max": 61094,
+      "outside_mask_changed_fraction_mean": 0.9229996744791666
+    },
+    "128": {
+      "n_edits": 20,
+      "inside_mask_changed_mean": 16121.65,
+      "outside_mask_changed_mean": 45386.05,
+      "outside_mask_changed_min": 41892,
+      "outside_mask_changed_max": 48505,
+      "outside_mask_changed_fraction_mean": 0.9233815511067707
+    }
+  },
+  "tests_removed_or_relaxed": [],
+  "deviations": [
+    "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "93b7eb97353d76ed8fe7dd2e441b0205922dd8ffba017f64e1d6cf4eafa198be",
+    "utc_timestamp": "2026-12-13T17:07:18.783944+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 3100,
+    "mode": "classical"
+  }
+}
