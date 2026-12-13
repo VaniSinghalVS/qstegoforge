@@ -1,0 +1,259 @@
+{
+  "phase": "4c",
+  "sig_seed": 8101,
+  "embed_seeds": [
+    8101,
+    8102,
+    8103
+  ],
+  "n_validated_edits": 40,
+  "n_total_evaluations": 240,
+  "aggregates_a2": {
+    "A2_composited_64": {
+      "variant": "A2",
+      "mode": "composited",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0966796875,
+      "exact_equality_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_block_f1": 1.0,
+      "mean_block_iou": 1.0
+    },
+    "A2_composited_128": {
+      "variant": "A2",
+      "mode": "composited",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.31640625,
+      "exact_equality_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_block_f1": 1.0,
+      "mean_block_iou": 1.0
+    },
+    "A2_raw_only_64": {
+      "variant": "A2",
+      "mode": "raw_only",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    },
+    "A2_raw_only_128": {
+      "variant": "A2",
+      "mode": "raw_only",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    }
+  },
+  "phase4b_reference_A_B": {
+    "A_composited_64": {
+      "variant": "A",
+      "mode": "composited",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.16875,
+      "exact_equality_rate": {
+        "k": 39,
+        "n": 60,
+        "rate": 0.65,
+        "ci_low": 0.5236261884175486,
+        "ci_high": 0.7583222559398244
+      },
+      "mean_block_f1": 0.8272883572291365,
+      "mean_block_iou": 0.7716528317043782
+    },
+    "A_composited_128": {
+      "variant": "A",
+      "mode": "composited",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.55625,
+      "exact_equality_rate": {
+        "k": 15,
+        "n": 60,
+        "rate": 0.25,
+        "ci_low": 0.15776522530056675,
+        "ci_high": 0.37232070077047824
+      },
+      "mean_block_f1": 0.7548635687861143,
+      "mean_block_iou": 0.6354332624788351
+    },
+    "A_raw_only_64": {
+      "variant": "A",
+      "mode": "raw_only",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    },
+    "A_raw_only_128": {
+      "variant": "A",
+      "mode": "raw_only",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    },
+    "B_composited_64": {
+      "variant": "B",
+      "mode": "composited",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.3673828125,
+      "exact_equality_rate": {
+        "k": 42,
+        "n": 60,
+        "rate": 0.7,
+        "ci_low": 0.5749129205308552,
+        "ci_high": 0.8010183386123089
+      },
+      "mean_block_f1": 0.7533807829181495,
+      "mean_block_iou": 0.729296875
+    },
+    "B_composited_128": {
+      "variant": "B",
+      "mode": "composited",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.7607421875,
+      "exact_equality_rate": {
+        "k": 21,
+        "n": 60,
+        "rate": 0.35,
+        "ci_low": 0.24167774406017556,
+        "ci_high": 0.47637381158245135
+      },
+      "mean_block_f1": 0.6624629080118692,
+      "mean_block_iou": 0.5556640625
+    },
+    "B_raw_only_64": {
+      "variant": "B",
+      "mode": "raw_only",
+      "size": 64,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    },
+    "B_raw_only_128": {
+      "variant": "B",
+      "mode": "raw_only",
+      "size": 128,
+      "n_evals": 60,
+      "detection_rate": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "ci_low": 0.93982814785791,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 1.0
+    }
+  },
+  "per_edit_csv": "results_v2/phase4c/diffusion_per_edit_a2.csv",
+  "_metadata": {
+    "code_fingerprint": "8c7db0faf610663b70c7427d5843ff4dd1b01c8fdb534f3664a8ef2c2dcc4168",
+    "utc_timestamp": "2026-12-13T17:26:34.836006+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 8100,
+    "mode": "classical"
+  }
+}
