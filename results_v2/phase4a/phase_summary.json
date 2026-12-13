@@ -1,0 +1,132 @@
+{
+  "phase": "4a",
+  "status": "completed",
+  "immutable_qsf2_hashes": {
+    "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+    "qsf2/scheme.py": "37efc7ef3a76261eeb5d4c742de4187f81c024fb965cabb618a35b13f7e63dcd",
+    "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b",
+    "qsf2/attacks.py": "2ab84909a86220bc2e0263411384cb84ed16a6d9164da1e2c2326d310bb54242",
+    "qsf2/metrics.py": "02c8a2e2f00a1a2b3c05fadf4ab51ed7ec06cfa115e7e39ae65224cbe1a1e252"
+  },
+  "created_files_sha256": {
+    "qsf2/hybrid.py": "2cd47421458d379f7500d3d8532d0bd2c7d2b7d62a162ba7a000d61bcd69ade5",
+    "tests_v2/test_hybrid.py": "715001d31b9529ec8fb69b6b38673094b7b32cd68e4e7997a72f5dcdf194e952",
+    "phase4a/run_measure.py": "b1a60af02de7afc4985b8b48e31552d5caa55ba27e4af2af1a65da220987cc83",
+    "results_v2/phase4a/measure.json": "5fdeccf0b3ad30f76c0e0bbf216458a0eea078a8cd91575d9b48ced092cc64eb"
+  },
+  "variant_A_summary": {
+    "bits_used": 27600,
+    "sites_total": 27648,
+    "bits_per_block": 108,
+    "fraction_pixels_carrying_data": 0.421142578125,
+    "fraction_pixels_sites": 0.421875,
+    "psnr": {
+      "mean": 54.89095871670633,
+      "sd": 0.028325269489841837,
+      "min": 54.81698543004371,
+      "max": 54.950644356569356
+    },
+    "ssim": {
+      "mean": 0.9985553661915805,
+      "sd": 0.0005218224766095847,
+      "min": 0.9976870833285107,
+      "max": 0.9998779012126424
+    },
+    "pixels_changed": {
+      "mean": 13818.9,
+      "sd": 90.15864702097666,
+      "min": 13630.0,
+      "max": 14056.0
+    },
+    "embed_ms": {
+      "mean": 82.44426399964141,
+      "sd": 23.392959839263934,
+      "min": 58.01719998999033,
+      "max": 164.46430000360124
+    },
+    "verify_ms": {
+      "mean": 54.59972000098787,
+      "sd": 4.518926421265238,
+      "min": 47.35189999337308,
+      "max": 68.25680000474676
+    },
+    "all_authentic_strict": true
+  },
+  "variant_B_summary": {
+    "bits_used": 34000,
+    "sites_total": 34048,
+    "bits_per_block": 133,
+    "fraction_pixels_carrying_data": 0.518798828125,
+    "fraction_pixels_sites": 0.51953125,
+    "psnr": {
+      "mean": 53.98513343955344,
+      "sd": 0.02203933759436261,
+      "min": 53.92771192082317,
+      "max": 54.03682662852091
+    },
+    "ssim": {
+      "mean": 0.9982392197494322,
+      "sd": 0.0006234370006992836,
+      "min": 0.9972261165829481,
+      "max": 0.9998488446147118
+    },
+    "pixels_changed": {
+      "mean": 17023.64,
+      "sd": 86.36201924079207,
+      "min": 16822.0,
+      "max": 17250.0
+    },
+    "embed_ms": {
+      "mean": 125.31889799924102,
+      "sd": 33.058880965259306,
+      "min": 94.24069999658968,
+      "max": 250.95069999224506
+    },
+    "verify_ms": {
+      "mean": 96.65418399992632,
+      "sd": 7.8954788594982235,
+      "min": 83.60919999540783,
+      "max": 127.47730000410229
+    },
+    "all_authentic_strict": true
+  },
+  "phase2b_capacity_model_v3": {
+    "N": 256,
+    "variant": "V3",
+    "total_bits": 34000,
+    "fraction": 0.518798828125,
+    "predicted_changed_pixels": 17000.0,
+    "predicted_mse": 0.2593994140625,
+    "predicted_psnr": 53.99111370113336
+  },
+  "comparison_against_phase2b_v3": {
+    "variant_A_psnr_minus_v3_pred": 0.8998450155729714,
+    "variant_B_psnr_minus_v3_pred": -0.005980261579921375
+  },
+  "tests_removed_or_relaxed": [],
+  "deviations": [
+    "qsf2/metrics.py does not contain PSNR or SSIM functions and could not be modified; PSNR and SSIM in phase4a/run_measure.py were computed directly via skimage.metrics.",
+    "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "4aa703d837bb863e2c603f6439f04e14ad2d8e28161d941def2cf1fcfdc8e91d",
+    "utc_timestamp": "2026-12-13T16:31:33.105145+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 6100,
+    "mode": "classical"
+  }
+}
