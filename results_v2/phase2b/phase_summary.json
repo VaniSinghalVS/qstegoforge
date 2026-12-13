@@ -1,0 +1,107 @@
+{
+  "phase": "phase2b",
+  "code_fingerprint": "cd1d72ad2da5bed72a01b71a65c149eafe98cc3e722872b17f16d407f8d2ef7c",
+  "files_created": {
+    "tests_v2/test_capacity.py": "a4d86f702fb3c45833ddf319b052ae5450175df5a996df732b79c977fd113110",
+    "phase2b/run_phase2b.py": "01e92325554fdf58e38fe948ed46013696f2afcafbd05e353f80c20cab426fb9",
+    "results_v2/phase2b/capacity_report.json": "429a6d4fa3a572973365fefd5cfcf2b05cc654290f6952fb4129c2a8dad60999"
+  },
+  "files_modified": {},
+  "acceptance_checks": {
+    "A_verify_locked": {
+      "status": "PASS",
+      "hashes_verified": 490
+    },
+    "B_pytest_suites": {
+      "status": "PASS",
+      "tests_v2_returncode": 0,
+      "tests_v2_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 30 items\n\ntests_v2/test_capacity.py::test_pqc_credential_sizes_and_signature_binding PASSED [  3%]\ntests_v2/test_capacity.py::test_capacity_budget_and_layout_n256_v3 PASSED [  6%]\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [ 10%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [ 13%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 16%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 20%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 23%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 26%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [ 30%]\ntests_v2/test_crypto.py::test_block_sites_all_blocks_5_keys_overlap PASSED [ 33%]\ntests_v2/test_crypto.py::test_block_payload_bits_layout_and_global_reconstruction PASSED [ 36%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts PASSED [ 40%]\ntests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence PASSED [ 43%]\ntests_v2/test_crypto.py::test_permutation_uniformity_n4_24000_trials PASSED [ 46%]\ntests_v2/test_crypto.py::test_negative_tamper_single_bit_kem_and_dsa PASSED [ 50%]\ntests_v2/test_crypto.py::test_nist_acvp_vectors_ml_kem_512_and_ml_dsa_44 PASSED [ 53%]\ntests_v2/test_crypto.py::test_crypto_shape_and_dtype_validation PASSED   [ 56%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_kem_encaps_decaps_roundtrip PASSED [ 60%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_sig_sign_passes_unseeded_library_verify PASSED [ 63%]\ntests_v2/test_quantum_equiv.py::test_neqr_decode_raises_on_invalid_state_count PASSED [ 66%]\ntests_v2/test_quantum_equiv.py::test_quantum_equals_classical_embed_and_verify_clean_and_tampered PASSED [ 70%]\ntests_v2/test_scheme.py::test_verify_signature_has_no_pk PASSED          [ 73%]\ntests_v2/test_scheme.py::test_image_validation_no_resize_or_pad PASSED   [ 76%]\ntests_v2/test_scheme.py::test_substitution_semantics_and_non_site_untouched PASSED [ 80%]\ntests_v2/test_scheme.py::test_clean_roundtrip_all_4_images_classical PASSED [ 83%]\ntests_v2/test_scheme.py::test_seeded_determinism_and_reembed_digest PASSED [ 86%]\ntests_v2/test_scheme.py::test_wrong_dk_fails_verification PASSED         [ 90%]\ntests_v2/test_scheme.py::test_tamper_smoke_aligned_and_straddling_blackouts PASSED [ 93%]\ntests_v2/test_scheme.py::test_documented_lsb_limitations PASSED          [ 96%]\ntests_v2/test_scheme.py::test_tamper_suite_exact_equality_three_images PASSED [100%]\n\n======================= 30 passed in 256.69s (0:04:16) ========================\n",
+      "tests_orig_returncode": 0,
+      "tests_orig_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 3.86s ==============================\n"
+    },
+    "C_task0_lines": {
+      "status": "PASS"
+    },
+    "D_task1_sizes": {
+      "status": "PASS",
+      "sizes": {
+        "image": "celeba/001.png",
+        "file_sha256": "e77488ea8962960ac73b06c5b857738906ee2a75c2f8c3eaa4fa03c06248c32c",
+        "pixel_sha256": "33cfd177e2c98d537ef189792f332ce07f78d6ddd46f1128ba72992754c4231e",
+        "seeds": {
+          "kem_keygen": 3001,
+          "kem_encaps": 3002,
+          "sig_keygen": 3003,
+          "sig_sign": 3004
+        },
+        "ct": {
+          "bytes": 768,
+          "bits": 6144
+        },
+        "signature": {
+          "bytes": 2420,
+          "bits": 19360
+        },
+        "ek": {
+          "bytes": 800,
+          "bits": 6400
+        },
+        "dk": {
+          "bytes": 1632,
+          "bits": 13056
+        },
+        "pk": {
+          "bytes": 1312,
+          "bits": 10496
+        },
+        "sk": {
+          "bytes": 2560,
+          "bits": 20480
+        }
+      }
+    },
+    "E_task2_budget": {
+      "status": "PASS",
+      "row_count": 20
+    },
+    "F_task3_model_vs_measured": {
+      "status": "PASS",
+      "findings_count": 0,
+      "findings": []
+    },
+    "G_task4_layout": {
+      "status": "PASS",
+      "every_block_can_carry_share": true
+    },
+    "H_json_and_hashes": {
+      "status": "PASS"
+    },
+    "I_allowed_folders_only": {
+      "status": "PASS"
+    }
+  },
+  "deviations": [
+    "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "cd1d72ad2da5bed72a01b71a65c149eafe98cc3e722872b17f16d407f8d2ef7c",
+    "utc_timestamp": "2026-12-13T12:00:07.315950+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 220,
+    "mode": "phase2b"
+  }
+}
