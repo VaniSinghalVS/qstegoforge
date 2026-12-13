@@ -1,0 +1,352 @@
+{
+  "phase": "5a",
+  "attack_seed_base": 9100,
+  "n_trials_per_cell": 100,
+  "schemes": [
+    "W1",
+    "W2",
+    "W3",
+    "A2",
+    "B"
+  ],
+  "attacks": [
+    "same_pos_transplant",
+    "cross_pos_transplant",
+    "collage",
+    "keyless_reembed",
+    "key_compromise_forgery"
+  ],
+  "results": {
+    "W1": {
+      "same_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 100,
+        "acceptance_rate": {
+          "k": 100,
+          "n": 100,
+          "rate": 1.0,
+          "ci_low": 0.9630065017930143,
+          "ci_high": 1.0
+        },
+        "mean_flagged_fraction": 0.0
+      },
+      "cross_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.00390625
+      },
+      "collage": {
+        "n_trials": 100,
+        "accepted_count": 100,
+        "acceptance_rate": {
+          "k": 100,
+          "n": 100,
+          "rate": 1.0,
+          "ci_low": 0.9630065017930143,
+          "ci_high": 1.0
+        },
+        "mean_flagged_fraction": 0.0
+      },
+      "keyless_reembed": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 1.0
+      },
+      "key_compromise_forgery": {
+        "n_trials": 100,
+        "accepted_count": 100,
+        "acceptance_rate": {
+          "k": 100,
+          "n": 100,
+          "rate": 1.0,
+          "ci_low": 0.9630065017930143,
+          "ci_high": 1.0
+        },
+        "mean_flagged_fraction": 0.0
+      }
+    },
+    "W2": {
+      "same_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 100,
+        "acceptance_rate": {
+          "k": 100,
+          "n": 100,
+          "rate": 1.0,
+          "ci_low": 0.9630065017930143,
+          "ci_high": 1.0
+        },
+        "mean_flagged_fraction": 0.0
+      },
+      "cross_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.00390625
+      },
+      "collage": {
+        "n_trials": 100,
+        "accepted_count": 100,
+        "acceptance_rate": {
+          "k": 100,
+          "n": 100,
+          "rate": 1.0,
+          "ci_low": 0.9630065017930143,
+          "ci_high": 1.0
+        },
+        "mean_flagged_fraction": 0.0
+      },
+      "keyless_reembed": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 1.0
+      },
+      "key_compromise_forgery": {
+        "n_trials": 100,
+        "accepted_count": 100,
+        "acceptance_rate": {
+          "k": 100,
+          "n": 100,
+          "rate": 1.0,
+          "ci_low": 0.9630065017930143,
+          "ci_high": 1.0
+        },
+        "mean_flagged_fraction": 0.0
+      }
+    },
+    "W3": {
+      "same_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.16328125
+      },
+      "cross_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.2330078125
+      },
+      "collage": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 1.0
+      },
+      "keyless_reembed": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 1.0
+      },
+      "key_compromise_forgery": {
+        "n_trials": 100,
+        "accepted_count": 100,
+        "acceptance_rate": {
+          "k": 100,
+          "n": 100,
+          "rate": 1.0,
+          "ci_low": 0.9630065017930143,
+          "ci_high": 1.0
+        },
+        "mean_flagged_fraction": 0.0
+      }
+    },
+    "A2": {
+      "same_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.0
+      },
+      "cross_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.00390625
+      },
+      "collage": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.0
+      },
+      "keyless_reembed": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.0
+      },
+      "key_compromise_forgery": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.0
+      }
+    },
+    "B": {
+      "same_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.223046875
+      },
+      "cross_pos_transplant": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.2728515625
+      },
+      "collage": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 1.0
+      },
+      "keyless_reembed": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 1.0
+      },
+      "key_compromise_forgery": {
+        "n_trials": 100,
+        "accepted_count": 0,
+        "acceptance_rate": {
+          "k": 0,
+          "n": 100,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.03699349820698568
+        },
+        "mean_flagged_fraction": 0.0
+      }
+    }
+  },
+  "_metadata": {
+    "code_fingerprint": "8e966f4eac2e45e1522a5dc551028a60f6688cb626d3456e986f1c9c061aedb2",
+    "utc_timestamp": "2026-12-13T18:36:49.762260+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 9100,
+    "mode": "classical"
+  }
+}
