@@ -1,0 +1,90 @@
+{
+  "phase": "phase1_1",
+  "code_fingerprint": "db2d38b5e6ff0b8fefa1dc30e600c62bb473c7e4425bbd433b4cd20b37b09325",
+  "files_created_or_modified": {
+    "modified": {
+      "tests_v2/test_crypto.py": "f0019511b9026579bceafa840e74d8c5c5e490cb8cd71aef993efe9da3e394be"
+    },
+    "created": {
+      "phase1_1/run_phase1_1.py": "f3cb7c9d99c6b16535b8d94ba4810c8b43f57a70453bfb54d68f37275ac8cc14",
+      "results_v2/phase1_1/report.json": "9469d8e7a60d5c7999df4447b1d88175c49c8dd4f2303ec2ef23fd8ac87c398b"
+    },
+    "verified_unchanged": {
+      "requirements_v2.txt": "e0d55b50904559620901026b8ed5addc25c107bcbfe3d88bc6f28f70e6294e59",
+      "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b"
+    }
+  },
+  "acceptance_checks": {
+    "A_verify_locked": {
+      "status": "PASS",
+      "hashes_verified": 490
+    },
+    "B_pytest_tests_v2": {
+      "status": "PASS",
+      "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 15 items\n\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [  6%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [ 13%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 20%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 26%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 33%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 40%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [ 46%]\ntests_v2/test_crypto.py::test_block_sites_all_blocks_5_keys_overlap PASSED [ 53%]\ntests_v2/test_crypto.py::test_block_payload_bits_layout_and_global_reconstruction PASSED [ 60%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts PASSED [ 66%]\ntests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence PASSED [ 73%]\ntests_v2/test_crypto.py::test_permutation_uniformity_n4_24000_trials PASSED [ 80%]\ntests_v2/test_crypto.py::test_negative_tamper_single_bit_kem_and_dsa PASSED [ 86%]\ntests_v2/test_crypto.py::test_nist_acvp_vectors_ml_kem_512_and_ml_dsa_44 PASSED [ 93%]\ntests_v2/test_crypto.py::test_crypto_shape_and_dtype_validation PASSED   [100%]\n\n============================= 15 passed in 4.02s ==============================\n"
+    },
+    "C_pytest_tests_orig": {
+      "status": "PASS",
+      "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 2.00s ==============================\n"
+    },
+    "D_requirements_v2_matches_pip_freeze": {
+      "status": "PASS",
+      "diffs": []
+    },
+    "E_items_2a_to_2f_passing_tests": {
+      "status": "PASS",
+      "tests": [
+        "test_block_sites_all_blocks_5_keys_overlap",
+        "test_block_payload_bits_layout_and_global_reconstruction",
+        "test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts",
+        "test_keystream_fresh_encapsulation_independence",
+        "test_permutation_uniformity_n4_24000_trials",
+        "test_negative_tamper_single_bit_kem_and_dsa"
+      ]
+    },
+    "F_allowed_folders_only": {
+      "status": "PASS",
+      "files": {
+        "modified": {
+          "tests_v2/test_crypto.py": "f0019511b9026579bceafa840e74d8c5c5e490cb8cd71aef993efe9da3e394be"
+        },
+        "created": {
+          "phase1_1/run_phase1_1.py": "f3cb7c9d99c6b16535b8d94ba4810c8b43f57a70453bfb54d68f37275ac8cc14",
+          "results_v2/phase1_1/report.json": "9469d8e7a60d5c7999df4447b1d88175c49c8dd4f2303ec2ef23fd8ac87c398b"
+        },
+        "verified_unchanged": {
+          "requirements_v2.txt": "e0d55b50904559620901026b8ed5addc25c107bcbfe3d88bc6f28f70e6294e59",
+          "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b"
+        }
+      }
+    },
+    "G_report_and_summary_metadata": {
+      "status": "PASS"
+    }
+  },
+  "deviations": [
+    "pip freeze without --disable-pip-version-check stalled after printing all 36 lines in the offline sandbox; --disable-pip-version-check exited 0 with identical 36 lines.",
+    "Original pytest tests/ used LOCALAPPDATA pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "db2d38b5e6ff0b8fefa1dc30e600c62bb473c7e4425bbd433b4cd20b37b09325",
+    "utc_timestamp": "2026-12-13T09:01:20.196275+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 110,
+    "mode": "phase1_1"
+  }
+}

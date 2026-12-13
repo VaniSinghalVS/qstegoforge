@@ -1,0 +1,1699 @@
+{
+  "seeds": {
+    "master_seed": 210,
+    "kem_keygen": 2000,
+    "task3_embed_seeds": [
+      710,
+      711,
+      712
+    ],
+    "task3_pos_seeds": [
+      720,
+      721,
+      722
+    ],
+    "task4_embed_seed": 601,
+    "task5_wrong_dk_seed": 2300,
+    "task6_embed_seed": 2100
+  },
+  "input_images": [
+    {
+      "name": "celeba/001.png",
+      "rel_path": "datasets/celeba/001.png",
+      "file_sha256": "e77488ea8962960ac73b06c5b857738906ee2a75c2f8c3eaa4fa03c06248c32c",
+      "pixel_sha256": "33cfd177e2c98d537ef189792f332ce07f78d6ddd46f1128ba72992754c4231e"
+    },
+    {
+      "name": "coco/001.png",
+      "rel_path": "datasets/coco/001.png",
+      "file_sha256": "d11b72027a3afe3340b1f883651b7597ed7d77286d1e1f1781dbf442935a4242",
+      "pixel_sha256": "13b307e6c69f6ce18197f366727c4ce21be4735a6fdf7fc9dbef459b3903a81a"
+    },
+    {
+      "name": "documents/001.png",
+      "rel_path": "datasets/documents/001.png",
+      "file_sha256": "a223e4e2dbc21960dfbaf35f8e14946a448e7792f8fd4cd8d65d5e03399c05bb",
+      "pixel_sha256": "7febe05d4f38da1fd71b2e9076962fdcf4a63d7f5a01f603973432c48185411b"
+    },
+    {
+      "name": "synthetic_rng777",
+      "seed": 777,
+      "file_sha256": null,
+      "pixel_sha256": "5eea723760da15790d927b8f07c242e320e7485d44ade195fd120df9a01e22dd"
+    },
+    {
+      "name": "celeba/002.png",
+      "rel_path": "datasets/celeba/002.png",
+      "file_sha256": "264cc5986fd1ef020c997fe15571a276a236ad0b79931ffea04a59fa818691df",
+      "pixel_sha256": "58d27e454480f421b62afa29169a77b019f8e357960b6cf844aa62896da961fd"
+    }
+  ],
+  "task1_verify_semantics": "Flagged iff any of 32 sub-digest bits mismatch; mismatch_counts in 0..32; tamper_score = mismatch_counts/32; dbit_mismatch_map and dbit_mismatch_total diagnostic only.",
+  "task2_loader_equivalence": {
+    "total": 50,
+    "equal": 50,
+    "not_equal": 0,
+    "diffs": [],
+    "returncode": 0,
+    "scheme_py_loader": "Accepts np.ndarray directly (no file I/O)",
+    "phase2_run_phase2_loader": "PIL.Image.open(path) -> np.asarray(im, dtype=np.uint8)"
+  },
+  "task3_tamper_smoke": {
+    "evaluated_count": 21,
+    "excluded_count": 0,
+    "all_exact_equality": true,
+    "phase2_comparison": {
+      "phase2_aligned_flagged": 139,
+      "phase2_straddle_flagged": 125
+    },
+    "cases": [
+      {
+        "image": "celeba/001.png",
+        "case": "aligned_32x32",
+        "params": {
+          "rect": [
+            32,
+            64,
+            48,
+            80
+          ]
+        },
+        "embed_seed": 710,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.4375,
+          0.4375,
+          0.59375,
+          0.4375
+        ],
+        "dbit_mismatch_total": 133
+      },
+      {
+        "image": "celeba/001.png",
+        "case": "straddle_16x16",
+        "params": {
+          "rect": [
+            40,
+            56,
+            40,
+            56
+          ]
+        },
+        "embed_seed": 710,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.6875,
+          0.5,
+          0.3125,
+          0.5
+        ],
+        "dbit_mismatch_total": 131
+      },
+      {
+        "image": "celeba/001.png",
+        "case": "random_8x8",
+        "params": {
+          "rect": [
+            244,
+            252,
+            54,
+            62
+          ],
+          "pos_seed": 720
+        },
+        "embed_seed": 710,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            15,
+            3
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            15,
+            3
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.5625
+        ],
+        "dbit_mismatch_total": 130
+      },
+      {
+        "image": "celeba/001.png",
+        "case": "random_24x24",
+        "params": {
+          "rect": [
+            188,
+            212,
+            22,
+            46
+          ],
+          "pos_seed": 720
+        },
+        "embed_seed": 710,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            2
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.4375,
+          0.40625,
+          0.375,
+          0.53125,
+          0.375,
+          0.46875
+        ],
+        "dbit_mismatch_total": 116
+      },
+      {
+        "image": "celeba/001.png",
+        "case": "blackout_64x64",
+        "params": {
+          "rect": [
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        "embed_seed": 710,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.46875,
+          0.53125,
+          0.65625,
+          0.4375,
+          0.53125,
+          0.5625,
+          0.5,
+          0.4375,
+          0.375,
+          0.40625,
+          0.34375,
+          0.5625,
+          0.46875,
+          0.40625,
+          0.71875,
+          0.53125
+        ],
+        "dbit_mismatch_total": 122
+      },
+      {
+        "image": "celeba/001.png",
+        "case": "single_pixel_bit3",
+        "params": {
+          "pixel": [
+            146,
+            99
+          ],
+          "pos_seed": 720
+        },
+        "embed_seed": 710,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            9,
+            6
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            9,
+            6
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.53125
+        ],
+        "dbit_mismatch_total": 127
+      },
+      {
+        "image": "celeba/001.png",
+        "case": "copy_move_32x32",
+        "params": {
+          "src": [
+            16,
+            48,
+            16,
+            48
+          ],
+          "dst": [
+            160,
+            192,
+            160,
+            192
+          ]
+        },
+        "embed_seed": 710,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.5625,
+          0.375,
+          0.40625,
+          0.65625
+        ],
+        "dbit_mismatch_total": 145
+      },
+      {
+        "image": "coco/001.png",
+        "case": "aligned_32x32",
+        "params": {
+          "rect": [
+            32,
+            64,
+            48,
+            80
+          ]
+        },
+        "embed_seed": 711,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.4375,
+          0.375,
+          0.5625,
+          0.71875
+        ],
+        "dbit_mismatch_total": 126
+      },
+      {
+        "image": "coco/001.png",
+        "case": "straddle_16x16",
+        "params": {
+          "rect": [
+            40,
+            56,
+            40,
+            56
+          ]
+        },
+        "embed_seed": 711,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.625,
+          0.5,
+          0.5,
+          0.53125
+        ],
+        "dbit_mismatch_total": 136
+      },
+      {
+        "image": "coco/001.png",
+        "case": "random_8x8",
+        "params": {
+          "rect": [
+            149,
+            157,
+            93,
+            101
+          ],
+          "pos_seed": 721
+        },
+        "embed_seed": 711,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            9,
+            5
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            9,
+            5
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.5,
+          0.59375
+        ],
+        "dbit_mismatch_total": 131
+      },
+      {
+        "image": "coco/001.png",
+        "case": "random_24x24",
+        "params": {
+          "rect": [
+            147,
+            171,
+            54,
+            78
+          ],
+          "pos_seed": 721
+        },
+        "embed_seed": 711,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            9,
+            3
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            4
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            9,
+            3
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            4
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.5,
+          0.53125,
+          0.5,
+          0.625
+        ],
+        "dbit_mismatch_total": 137
+      },
+      {
+        "image": "coco/001.png",
+        "case": "blackout_64x64",
+        "params": {
+          "rect": [
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        "embed_seed": 711,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.375,
+          0.65625,
+          0.6875,
+          0.34375,
+          0.46875,
+          0.59375,
+          0.40625,
+          0.5625,
+          0.375,
+          0.46875,
+          0.4375,
+          0.59375,
+          0.59375,
+          0.5,
+          0.5,
+          0.59375
+        ],
+        "dbit_mismatch_total": 132
+      },
+      {
+        "image": "coco/001.png",
+        "case": "single_pixel_bit3",
+        "params": {
+          "pixel": [
+            106,
+            242
+          ],
+          "pos_seed": 721
+        },
+        "embed_seed": 711,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            6,
+            15
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            6,
+            15
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.5625
+        ],
+        "dbit_mismatch_total": 111
+      },
+      {
+        "image": "coco/001.png",
+        "case": "copy_move_32x32",
+        "params": {
+          "src": [
+            16,
+            48,
+            16,
+            48
+          ],
+          "dst": [
+            160,
+            192,
+            160,
+            192
+          ]
+        },
+        "embed_seed": 711,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.6875,
+          0.53125,
+          0.46875,
+          0.59375
+        ],
+        "dbit_mismatch_total": 118
+      },
+      {
+        "image": "documents/001.png",
+        "case": "aligned_32x32",
+        "params": {
+          "rect": [
+            32,
+            64,
+            48,
+            80
+          ]
+        },
+        "embed_seed": 712,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.59375,
+          0.59375,
+          0.625,
+          0.53125
+        ],
+        "dbit_mismatch_total": 130
+      },
+      {
+        "image": "documents/001.png",
+        "case": "straddle_16x16",
+        "params": {
+          "rect": [
+            40,
+            56,
+            40,
+            56
+          ]
+        },
+        "embed_seed": 712,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.40625,
+          0.40625,
+          0.46875,
+          0.6875
+        ],
+        "dbit_mismatch_total": 137
+      },
+      {
+        "image": "documents/001.png",
+        "case": "random_8x8",
+        "params": {
+          "rect": [
+            99,
+            107,
+            117,
+            125
+          ],
+          "pos_seed": 722
+        },
+        "embed_seed": 712,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            6,
+            7
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            6,
+            7
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.5
+        ],
+        "dbit_mismatch_total": 122
+      },
+      {
+        "image": "documents/001.png",
+        "case": "random_24x24",
+        "params": {
+          "rect": [
+            40,
+            64,
+            208,
+            232
+          ],
+          "pos_seed": 722
+        },
+        "embed_seed": 712,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            2,
+            13
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            3,
+            14
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            2,
+            13
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            3,
+            14
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.5,
+          0.40625,
+          0.53125,
+          0.71875
+        ],
+        "dbit_mismatch_total": 129
+      },
+      {
+        "image": "documents/001.png",
+        "case": "blackout_64x64",
+        "params": {
+          "rect": [
+            64,
+            128,
+            64,
+            128
+          ]
+        },
+        "embed_seed": 712,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.4375,
+          0.5625,
+          0.34375,
+          0.625,
+          0.5625,
+          0.59375,
+          0.53125,
+          0.53125,
+          0.4375,
+          0.34375,
+          0.5,
+          0.59375,
+          0.5,
+          0.53125,
+          0.375,
+          0.625
+        ],
+        "dbit_mismatch_total": 130
+      },
+      {
+        "image": "documents/001.png",
+        "case": "single_pixel_bit3",
+        "params": {
+          "pixel": [
+            75,
+            107
+          ],
+          "pos_seed": 722
+        },
+        "embed_seed": 712,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            4,
+            6
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            4,
+            6
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.4375
+        ],
+        "dbit_mismatch_total": 146
+      },
+      {
+        "image": "documents/001.png",
+        "case": "copy_move_32x32",
+        "params": {
+          "src": [
+            16,
+            48,
+            16,
+            48
+          ],
+          "dst": [
+            160,
+            192,
+            160,
+            192
+          ]
+        },
+        "embed_seed": 712,
+        "excluded": false,
+        "gt_blocks": [
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "flagged_blocks": [
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            11
+          ]
+        ],
+        "exact_equality": true,
+        "misses": [],
+        "false_flags": [],
+        "flagged_tamper_scores": [
+          0.59375,
+          0.4375,
+          0.4375,
+          0.4375
+        ],
+        "dbit_mismatch_total": 120
+      }
+    ]
+  },
+  "task4_site_flips": {
+    "image": "celeba/002.png",
+    "subdigest_site_flip": {
+      "block": [
+        0,
+        0
+      ],
+      "site_index": 0,
+      "offset": 33,
+      "authentic_global": true,
+      "authentic_strict": false,
+      "n_flagged": 1,
+      "flagged_blocks": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dbit_mismatch_total": 0
+    },
+    "dbit_site_flip": {
+      "block": [
+        0,
+        0
+      ],
+      "site_index": 32,
+      "offset": 236,
+      "authentic_global": false,
+      "authentic_strict": false,
+      "n_flagged": 0,
+      "flagged_blocks": [],
+      "dbit_mismatch_total": 1
+    },
+    "non_site_flip": {
+      "block": [
+        0,
+        0
+      ],
+      "offset": 0,
+      "authentic_global": true,
+      "authentic_strict": true,
+      "n_flagged": 0,
+      "dbit_mismatch_total": 0
+    }
+  },
+  "task5_wrong_dk_and_clean": {
+    "clean": [
+      {
+        "image": "celeba/001.png",
+        "n_flagged": 0,
+        "dbit_mismatch_total": 0,
+        "authentic_global": true,
+        "authentic_strict": true
+      },
+      {
+        "image": "coco/001.png",
+        "n_flagged": 0,
+        "dbit_mismatch_total": 0,
+        "authentic_global": true,
+        "authentic_strict": true
+      },
+      {
+        "image": "documents/001.png",
+        "n_flagged": 0,
+        "dbit_mismatch_total": 0,
+        "authentic_global": true,
+        "authentic_strict": true
+      },
+      {
+        "image": "synthetic_rng777",
+        "n_flagged": 0,
+        "dbit_mismatch_total": 0,
+        "authentic_global": true,
+        "authentic_strict": true
+      }
+    ],
+    "wrong_dk": [
+      {
+        "image": "celeba/001.png",
+        "n_flagged": 256,
+        "dbit_mismatch_total": 107,
+        "authentic_global": false,
+        "authentic_strict": false
+      },
+      {
+        "image": "coco/001.png",
+        "n_flagged": 256,
+        "dbit_mismatch_total": 114,
+        "authentic_global": false,
+        "authentic_strict": false
+      },
+      {
+        "image": "documents/001.png",
+        "n_flagged": 256,
+        "dbit_mismatch_total": 130,
+        "authentic_global": false,
+        "authentic_strict": false
+      },
+      {
+        "image": "synthetic_rng777",
+        "n_flagged": 256,
+        "dbit_mismatch_total": 125,
+        "authentic_global": false,
+        "authentic_strict": false
+      }
+    ]
+  },
+  "task6_quantum_celeba001": {
+    "image": "celeba/001.png",
+    "embed_seed": 2100,
+    "embed_bit_identical": true,
+    "verify_clean_fields_equal": true,
+    "verify_clean_n_flagged": 0,
+    "verify_clean_dbit_mismatch_total": 0,
+    "verify_tampered_aligned_32x32_fields_equal": true,
+    "verify_tampered_n_flagged": 4,
+    "verify_tampered_flagged_blocks": [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "verify_tampered_dbit_mismatch_total": 137
+  },
+  "_metadata": {
+    "code_fingerprint": "348d63e98c3908cd75d6d796d20c2f4ddb7e916bcb9e29ee423457f205f7fd09",
+    "utc_timestamp": "2026-12-13T09:58:44.264694+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 210,
+    "mode": "phase2_1"
+  }
+}

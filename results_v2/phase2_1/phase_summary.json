@@ -1,0 +1,230 @@
+{
+  "phase": "phase2_1",
+  "code_fingerprint": "348d63e98c3908cd75d6d796d20c2f4ddb7e916bcb9e29ee423457f205f7fd09",
+  "files_created_or_modified": {
+    "modified": {
+      "qsf2/scheme.py": "b8cfa7d82935759832cb2f47052d40605d66d8ccc68aaa17454b98393e76c987",
+      "tests_v2/test_crypto.py": "499a7a8640f44207cb60dad0937410f5a979d6a43a34a1322aa49f7cdf9c7b8d",
+      "tests_v2/test_scheme.py": "39446929e0eab173f282969f15abfe82a9bc3bfcde0d2da3b92fc03c0149fc89"
+    },
+    "created": {
+      "phase2_1/run_phase2_1.py": "f848f1a6dd59f1d0cf2b050e4f651cb4e7e26d5a75c9899796481f4981dd769e",
+      "phase2_1/run_quantum_equiv_all.py": "9188df3593649032e1521d7100fe243c931bd66796120b29329265f0c63b343d",
+      "results_v2/phase2_1/report.json": "e5803425a5ad72cb84c398332f566223d648c7ab489ab607fe96ddda1acb10a8"
+    }
+  },
+  "acceptance_checks": {
+    "A_verify_locked": {
+      "status": "PASS",
+      "hashes_verified": 490
+    },
+    "B_phase2_and_crypto_quantum_unchanged": {
+      "status": "PASS",
+      "hashes": {
+        "results_v2/phase2/report.json": "18b1a7de97b311b5eae88ed377aa597fc1d353751f45e1d629ac73bb457ba9d7",
+        "results_v2/phase2/phase_summary.json": "865414701733d7bd78a7fcc4131b68f709840110535905f93276b423275a9ba3",
+        "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+        "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b"
+      }
+    },
+    "C_task2_loader_counts": {
+      "status": "PASS",
+      "task2": {
+        "total": 50,
+        "equal": 50,
+        "not_equal": 0,
+        "diffs": [],
+        "returncode": 0,
+        "scheme_py_loader": "Accepts np.ndarray directly (no file I/O)",
+        "phase2_run_phase2_loader": "PIL.Image.open(path) -> np.asarray(im, dtype=np.uint8)"
+      }
+    },
+    "D_pytest_suites": {
+      "status": "PASS",
+      "tests_v2_returncode": 0,
+      "tests_v2_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 28 items\n\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [  3%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [  7%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 10%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 14%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 17%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 21%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [ 25%]\ntests_v2/test_crypto.py::test_block_sites_all_blocks_5_keys_overlap PASSED [ 28%]\ntests_v2/test_crypto.py::test_block_payload_bits_layout_and_global_reconstruction PASSED [ 32%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts PASSED [ 35%]\ntests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence PASSED [ 39%]\ntests_v2/test_crypto.py::test_permutation_uniformity_n4_24000_trials PASSED [ 42%]\ntests_v2/test_crypto.py::test_negative_tamper_single_bit_kem_and_dsa PASSED [ 46%]\ntests_v2/test_crypto.py::test_nist_acvp_vectors_ml_kem_512_and_ml_dsa_44 PASSED [ 50%]\ntests_v2/test_crypto.py::test_crypto_shape_and_dtype_validation PASSED   [ 53%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_kem_encaps_decaps_roundtrip PASSED [ 57%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_sig_sign_passes_unseeded_library_verify PASSED [ 60%]\ntests_v2/test_quantum_equiv.py::test_neqr_decode_raises_on_invalid_state_count PASSED [ 64%]\ntests_v2/test_quantum_equiv.py::test_quantum_equals_classical_embed_and_verify_clean_and_tampered PASSED [ 67%]\ntests_v2/test_scheme.py::test_verify_signature_has_no_pk PASSED          [ 71%]\ntests_v2/test_scheme.py::test_image_validation_no_resize_or_pad PASSED   [ 75%]\ntests_v2/test_scheme.py::test_substitution_semantics_and_non_site_untouched PASSED [ 78%]\ntests_v2/test_scheme.py::test_clean_roundtrip_all_4_images_classical PASSED [ 82%]\ntests_v2/test_scheme.py::test_seeded_determinism_and_reembed_digest PASSED [ 85%]\ntests_v2/test_scheme.py::test_wrong_dk_fails_verification PASSED         [ 89%]\ntests_v2/test_scheme.py::test_tamper_smoke_aligned_and_straddling_blackouts PASSED [ 92%]\ntests_v2/test_scheme.py::test_documented_lsb_limitations PASSED          [ 96%]\ntests_v2/test_scheme.py::test_tamper_suite_exact_equality_three_images PASSED [100%]\n\n======================= 28 passed in 199.89s (0:03:19) ========================\n",
+      "tests_orig_returncode": 0,
+      "tests_orig_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 1.65s ==============================\n"
+    },
+    "E_task3_exact_equality": {
+      "status": "PASS",
+      "evaluated": 21,
+      "excluded": 0
+    },
+    "F_task4_site_flips": {
+      "status": "PASS",
+      "task4": {
+        "image": "celeba/002.png",
+        "subdigest_site_flip": {
+          "block": [
+            0,
+            0
+          ],
+          "site_index": 0,
+          "offset": 33,
+          "authentic_global": true,
+          "authentic_strict": false,
+          "n_flagged": 1,
+          "flagged_blocks": [
+            [
+              0,
+              0
+            ]
+          ],
+          "dbit_mismatch_total": 0
+        },
+        "dbit_site_flip": {
+          "block": [
+            0,
+            0
+          ],
+          "site_index": 32,
+          "offset": 236,
+          "authentic_global": false,
+          "authentic_strict": false,
+          "n_flagged": 0,
+          "flagged_blocks": [],
+          "dbit_mismatch_total": 1
+        },
+        "non_site_flip": {
+          "block": [
+            0,
+            0
+          ],
+          "offset": 0,
+          "authentic_global": true,
+          "authentic_strict": true,
+          "n_flagged": 0,
+          "dbit_mismatch_total": 0
+        }
+      }
+    },
+    "G_task5_wrong_dk_and_clean": {
+      "status": "PASS",
+      "task5": {
+        "clean": [
+          {
+            "image": "celeba/001.png",
+            "n_flagged": 0,
+            "dbit_mismatch_total": 0,
+            "authentic_global": true,
+            "authentic_strict": true
+          },
+          {
+            "image": "coco/001.png",
+            "n_flagged": 0,
+            "dbit_mismatch_total": 0,
+            "authentic_global": true,
+            "authentic_strict": true
+          },
+          {
+            "image": "documents/001.png",
+            "n_flagged": 0,
+            "dbit_mismatch_total": 0,
+            "authentic_global": true,
+            "authentic_strict": true
+          },
+          {
+            "image": "synthetic_rng777",
+            "n_flagged": 0,
+            "dbit_mismatch_total": 0,
+            "authentic_global": true,
+            "authentic_strict": true
+          }
+        ],
+        "wrong_dk": [
+          {
+            "image": "celeba/001.png",
+            "n_flagged": 256,
+            "dbit_mismatch_total": 107,
+            "authentic_global": false,
+            "authentic_strict": false
+          },
+          {
+            "image": "coco/001.png",
+            "n_flagged": 256,
+            "dbit_mismatch_total": 114,
+            "authentic_global": false,
+            "authentic_strict": false
+          },
+          {
+            "image": "documents/001.png",
+            "n_flagged": 256,
+            "dbit_mismatch_total": 130,
+            "authentic_global": false,
+            "authentic_strict": false
+          },
+          {
+            "image": "synthetic_rng777",
+            "n_flagged": 256,
+            "dbit_mismatch_total": 125,
+            "authentic_global": false,
+            "authentic_strict": false
+          }
+        ]
+      }
+    },
+    "H_task6_quantum_celeba001": {
+      "status": "PASS",
+      "task6": {
+        "image": "celeba/001.png",
+        "embed_seed": 2100,
+        "embed_bit_identical": true,
+        "verify_clean_fields_equal": true,
+        "verify_clean_n_flagged": 0,
+        "verify_clean_dbit_mismatch_total": 0,
+        "verify_tampered_aligned_32x32_fields_equal": true,
+        "verify_tampered_n_flagged": 4,
+        "verify_tampered_flagged_blocks": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "verify_tampered_dbit_mismatch_total": 137
+      }
+    },
+    "I_metadata_and_hashes": {
+      "status": "PASS"
+    },
+    "J_allowed_folders_only": {
+      "status": "PASS"
+    }
+  },
+  "deviations": [
+    "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "348d63e98c3908cd75d6d796d20c2f4ddb7e916bcb9e29ee423457f205f7fd09",
+    "utc_timestamp": "2026-12-13T09:58:46.208836+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 210,
+    "mode": "phase2_1"
+  }
+}

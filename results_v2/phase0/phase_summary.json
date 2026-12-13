@@ -1,0 +1,69 @@
+{
+  "phase": "phase0",
+  "code_fingerprint": "fa4ebea1c8e5f67014fc3397b8caa0adb7988620baeb72f75e7b4a6c2c7e020e",
+  "files_created_or_modified": {
+    "created": {
+      "verify_locked.py": "d502cad4606b5b0caf343fffa379dcae4376959ab4c91fc01e29abdd9af507bc",
+      "io_utils.py": "2973ea1737c556cd09b1f80adfdf2ae4d31b073c949da66c45debcc1619e452c",
+      "phase0_run.py": "28b19d5175c848a08085dd8f916d3c533949a2922b6e445354aa91789c305e50"
+    },
+    "modified": {
+      "config.py": "972d687160e2f08f4b17ba6b8ac36eeebb5b4b552a79fb9d59a7b10da44a0ac7",
+      "build_dataset.py": "1b5ee4b58207e28b3bbc8761955bd84de06ec2fb70cdcb74163508f91044f70d",
+      "rebuild_coco.py": "8360128c76d7fce480960ee5b3cd1e639d6f35c469e4816eeb3f03bc07edba1e"
+    },
+    "backup_dir": "results_locked_backup/ (490 copied files + MANIFEST.json, read-only)"
+  },
+  "json_files_written": {
+    "results_locked_backup/MANIFEST.json": "f0289ce1d6c47271754f841f34bf60fa655e3c95326037309f2675b5e8bf3a59",
+    "results_v2/phase0/dataset_hashes.json": "b403c0e23b94185e794a50570b00f9280ad6091efb8a8c2f5c38731403c35ca6",
+    "results_v2/phase0/env.json": "b7d968ccc45eddab36fb3c6ac9559a83c725d969d9d3e80aa734fdfcbf653bfd",
+    "results_v2/phase0/baseline_tests.json": "304415167be7717fd9e1fc6d7cc78b31837e64c7a9ed1d197e09ea96f720218c",
+    "results_v2/phase0/old_pipeline_snapshot.json": "6d08ef6f75ea78348fd766ab8126913b4e834559a526a88fd90090dd11d8d355"
+  },
+  "acceptance_checks": {
+    "A_no_git": {
+      "status": "PASS",
+      "git_exists": false
+    },
+    "B_verify_locked": {
+      "status": "PASS",
+      "hashes_verified": 490
+    },
+    "C_write_json_guards": {
+      "status": "PASS",
+      "outside_results_v2": "ValueError: Refusing to write outside results_v2/: results/x.json (resolved: D:\\VIT\\DWS project\\qstegoforge_v2\\results\\x.json)",
+      "existing_without_overwrite": "FileExistsError: Refusing to overwrite existing file without overwrite=True: D:\\VIT\\DWS project\\qstegoforge_v2\\results_v2\\phase0\\env.json"
+    },
+    "D_phase0_files_and_counts": {
+      "status": "PASS",
+      "manifest_count": 50,
+      "dataset_hashes_entry_count": 50
+    }
+  },
+  "deviations": [
+    "pytest was not installed in .venv; installed pytest 9.2.0 into .venv to run the existing tests/ suite. Running pytest without a target path collects liboqs/tests/ (C library tests requiring build/ and yaml), so baseline_tests.json ran pytest tests/ -v matching out_tests.txt (6 tests, 6 passed).",
+    "In the sandbox environment, LOCALAPPDATA was pointed to a writable scratch directory when invoking qiskit transpiler/stevedore so stevedore plugin cache file creation would not stall."
+  ],
+  "_metadata": {
+    "code_fingerprint": "fa4ebea1c8e5f67014fc3397b8caa0adb7988620baeb72f75e7b4a6c2c7e020e",
+    "utc_timestamp": "2026-12-12T17:25:55.876385+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 42,
+    "mode": "phase0"
+  }
+}

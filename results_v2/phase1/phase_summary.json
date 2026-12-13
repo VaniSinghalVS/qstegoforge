@@ -1,0 +1,122 @@
+{
+  "phase": "phase1",
+  "code_fingerprint": "b34a70869a8c92ab831c2ebc6d324998e425b81c67562b0b26598506e5534a6b",
+  "files_created_or_modified": {
+    "created": {
+      "requirements_v2.txt": "22197d63f41af2926a9e1eabc9dc2481d4c4eca9a0d5ef5e6f875a9dcc5b72aa",
+      "qsf2/__init__.py": "8537674316f10e56b1cafd36959b166a1b2f79d0d118f32b94ed02ef20f8d346",
+      "qsf2/crypto.py": "bab745691f2b189a228c28d450eaba9e40ee627e8aa15045d2c9f6a040f934ff",
+      "tests_v2/test_crypto.py": "31f1ebdb17761b0477756077e13ca3b3888ec0cdd89690c866a905160278de9c",
+      "phase1/run_phase1.py": "454f9ca2124917fa2d2af023d217346b85fc36bed98039b5bc2885f5a1722d00",
+      "phase1/check_phase1.py": "f17356463477e6dfa404b61a2b41125283b7b870c8efa72b54445c30ae7ac781"
+    },
+    "modified": {},
+    "venv_installed": [
+      "dilithium-py==1.5.1",
+      "pycryptodome==4.7.0"
+    ]
+  },
+  "json_files_written": {
+    "results_v2/phase1/crypto_report.json": "9110ab73013d203a0d6e04d2bc5bd4ba80c065eb4974e0842ace4dcf825e991b"
+  },
+  "acceptance_checks": {
+    "A_protected_py_unchanged": {
+      "status": "PASS",
+      "checked_count": 35,
+      "missing": [],
+      "extra": [],
+      "mismatched": []
+    },
+    "B_verify_locked": {
+      "status": "PASS",
+      "hashes_verified": 490
+    },
+    "C_pytest_suites": {
+      "status": "PASS",
+      "tests_v2_returncode": 0,
+      "tests_v2_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 7 items\n\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [ 14%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [ 28%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 42%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 57%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 71%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 85%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [100%]\n\n============================== 7 passed in 1.39s ==============================\n",
+      "tests_orig_returncode": 0,
+      "tests_orig_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 2.12s ==============================\n",
+      "tests_orig_env_workaround": "LOCALAPPDATA pointed to writable scratch directory for stevedore/qiskit transpiler cache"
+    },
+    "D_crypto_report_fields": {
+      "status": "PASS",
+      "missing_fields": [],
+      "missing_timings": [],
+      "cpu_name": "12th Gen Intel(R) Core(TM) i5-12500H"
+    },
+    "E_printed_sizes": {
+      "status": "PASS",
+      "ml_kem_512": {
+        "ek_bytes": 800,
+        "dk_bytes": 1632,
+        "ct_bytes": 768,
+        "K_bytes": 32
+      },
+      "ml_dsa_44": {
+        "pk_bytes": 1312,
+        "sk_bytes": 2560,
+        "signature_bytes": 2420
+      }
+    },
+    "F_fingerprint_and_files": {
+      "status": "PASS",
+      "code_fingerprint": "b34a70869a8c92ab831c2ebc6d324998e425b81c67562b0b26598506e5534a6b"
+    },
+    "G_deterministic_seeding": {
+      "status": "PASS",
+      "comparison": {
+        "kem_keygen_same_ek_eq": true,
+        "kem_keygen_same_dk_eq": true,
+        "kem_keygen_diff_ek_ne": true,
+        "kem_keygen_diff_dk_ne": true,
+        "kem_encaps_same_ct_eq": true,
+        "kem_encaps_same_K_eq": true,
+        "kem_encaps_diff_ct_ne": true,
+        "kem_encaps_diff_K_ne": true,
+        "sig_keygen_same_pk_eq": true,
+        "sig_keygen_same_sk_eq": true,
+        "sig_keygen_diff_pk_ne": true,
+        "sig_keygen_diff_sk_ne": true,
+        "sig_sign_same_eq": true,
+        "sig_sign_diff_ne": true,
+        "sample_hex_prefixes": {
+          "ek_777": "153166ab7304b8761eb11aba",
+          "ek_778": "fb983e5c509157476d81a08e",
+          "ct_888": "52a816678c35c1a7e70d405b",
+          "ct_889": "d18f4e564a4df80ea45d160e",
+          "K_888": "c019b0eaf793eff3b7f9025e",
+          "K_889": "bba3b6bae1dfc7f85243eae9",
+          "pk_999": "d4e4606adfcee3ff2d27dc20",
+          "pk_1000": "9bf8b14a2cfbca42ead4e968",
+          "sig_555": "a3ad7caf044d12b00c5ba222",
+          "sig_556": "a59bb1ab4ba0990a2736505d"
+        }
+      }
+    }
+  },
+  "deviations": [
+    "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory in the sandbox so stevedore (qiskit transpiler) could write its entry-point cache without stalling."
+  ],
+  "_metadata": {
+    "code_fingerprint": "b34a70869a8c92ab831c2ebc6d324998e425b81c67562b0b26598506e5534a6b",
+    "utc_timestamp": "2026-12-13T08:54:33.789631+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 100,
+    "mode": "phase1"
+  }
+}

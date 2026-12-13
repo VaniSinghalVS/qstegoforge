@@ -1,0 +1,479 @@
+{
+  "manifest_path": "datasets/dataset_manifest.json",
+  "manifest_count": 50,
+  "entry_count": 50,
+  "missing_count": 0,
+  "entries": [
+    {
+      "dataset": "celeba",
+      "filename": "001.png",
+      "rel_path": "datasets/celeba/001.png",
+      "source_file": "20952.jpg",
+      "sha256": "e77488ea8962960ac73b06c5b857738906ee2a75c2f8c3eaa4fa03c06248c32c",
+      "size_bytes": 28745,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "002.png",
+      "rel_path": "datasets/celeba/002.png",
+      "source_file": "03648.jpg",
+      "sha256": "264cc5986fd1ef020c997fe15571a276a236ad0b79931ffea04a59fa818691df",
+      "size_bytes": 38177,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "003.png",
+      "rel_path": "datasets/celeba/003.png",
+      "source_file": "00819.jpg",
+      "sha256": "ddd99c0e086e8635c5fce8879a4c439427977e427abc127aa32e2d06b8566bc5",
+      "size_bytes": 31407,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "004.png",
+      "rel_path": "datasets/celeba/004.png",
+      "source_file": "24299.jpg",
+      "sha256": "118c0f42ab5f26d6a5937d22099fe7aaa0ca8c6cbaef2301f9db71c6ce2d2d7e",
+      "size_bytes": 29068,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "005.png",
+      "rel_path": "datasets/celeba/005.png",
+      "source_file": "09012.jpg",
+      "sha256": "8e458db23e179f299a83d1eee785c4d3571efbead157ec57a8c194a30972195f",
+      "size_bytes": 31995,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "006.png",
+      "rel_path": "datasets/celeba/006.png",
+      "source_file": "08024.jpg",
+      "sha256": "972fefe87c860b72fa69422373243c8d105ee6b113f6046789837f59d0fd91b0",
+      "size_bytes": 34909,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "007.png",
+      "rel_path": "datasets/celeba/007.png",
+      "source_file": "07314.jpg",
+      "sha256": "668037cd12e6aedbe9626d1bd8544dfa87b9d42f035f0fc4ca351e0c9accb86a",
+      "size_bytes": 32068,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "008.png",
+      "rel_path": "datasets/celeba/008.png",
+      "source_file": "04572.jpg",
+      "sha256": "b294f486c6d613423d425372127cb5ab47647aaa05d4f25de6a721b4312cfa80",
+      "size_bytes": 32333,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "009.png",
+      "rel_path": "datasets/celeba/009.png",
+      "source_file": "24132.jpg",
+      "sha256": "515215244a6d072a38d5a3bbf1c1ec407857d0c934d39dc7c424dbb7fe7bfe24",
+      "size_bytes": 29677,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "010.png",
+      "rel_path": "datasets/celeba/010.png",
+      "source_file": "03358.jpg",
+      "sha256": "e804e27eea72e75015e5a2e1fdd2ebd9f3b633debef31779113806b5a82c57f8",
+      "size_bytes": 30400,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "011.png",
+      "rel_path": "datasets/celeba/011.png",
+      "source_file": "22174.jpg",
+      "sha256": "8755d1102bff510f5556bcb7907deeb38c3f6a19ca449d417f20c315f976714a",
+      "size_bytes": 36607,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "012.png",
+      "rel_path": "datasets/celeba/012.png",
+      "source_file": "24270.jpg",
+      "sha256": "ccf51d166ac9f427b872cfcd55d29279d1a3ad88e653ce46ce6166b365d5614f",
+      "size_bytes": 33805,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "013.png",
+      "rel_path": "datasets/celeba/013.png",
+      "source_file": "29234.jpg",
+      "sha256": "704599a1978eeb35a2530a9687689b24630b9e3d34cad1af67db4953fb41dfc8",
+      "size_bytes": 31842,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "014.png",
+      "rel_path": "datasets/celeba/014.png",
+      "source_file": "17870.jpg",
+      "sha256": "1a3d2565b019205b40645e250ba74b678fdf5583368dc0b4ecbeee44f77910be",
+      "size_bytes": 34225,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "015.png",
+      "rel_path": "datasets/celeba/015.png",
+      "source_file": "02848.jpg",
+      "sha256": "e1434c66ad5205fb0e17c61abf17e17bbc735cd83d056f709b59e22fab024f8a",
+      "size_bytes": 35938,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "016.png",
+      "rel_path": "datasets/celeba/016.png",
+      "source_file": "19349.jpg",
+      "sha256": "f38b31a0f5db5e02da608a68208df0a0493c9230e0943f125b24ce6785abce2c",
+      "size_bytes": 33662,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "017.png",
+      "rel_path": "datasets/celeba/017.png",
+      "source_file": "13825.jpg",
+      "sha256": "a17d4c395485d9c2b29350f1ba377a0f4853e065694480d655866fb015aebd90",
+      "size_bytes": 39207,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "018.png",
+      "rel_path": "datasets/celeba/018.png",
+      "source_file": "01041.jpg",
+      "sha256": "49a8d0c5d1191d8444a8f7db315e523e5c78128aa2d2f062d797d5604996132c",
+      "size_bytes": 27092,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "019.png",
+      "rel_path": "datasets/celeba/019.png",
+      "source_file": "00976.jpg",
+      "sha256": "4d06f0d4ab699e2278e337d49badf9b6fb441760f3d1135ec8dbd3d0c5a8f8fa",
+      "size_bytes": 31458,
+      "status": "ok"
+    },
+    {
+      "dataset": "celeba",
+      "filename": "020.png",
+      "rel_path": "datasets/celeba/020.png",
+      "source_file": "03070.jpg",
+      "sha256": "1f4f7176950cebbea332a015a5d37b354083535da1f2ef1bdf2421d3633d492e",
+      "size_bytes": 33261,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "001.png",
+      "rel_path": "datasets/coco/001.png",
+      "source_file": "000000033638.jpg",
+      "sha256": "d11b72027a3afe3340b1f883651b7597ed7d77286d1e1f1781dbf442935a4242",
+      "size_bytes": 50046,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "002.png",
+      "rel_path": "datasets/coco/002.png",
+      "source_file": "000000271116.jpg",
+      "sha256": "8ee9416704faf95cefda9bf6f411169f1e66077f68ef9dcb2a4cfcf019d002d8",
+      "size_bytes": 51020,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "003.png",
+      "rel_path": "datasets/coco/003.png",
+      "source_file": "000000138954.jpg",
+      "sha256": "f5cdfff4d18c299d0dd742748269ee2be5a24c866fbb4fb8079bd5043a4d4d99",
+      "size_bytes": 50079,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "004.png",
+      "rel_path": "datasets/coco/004.png",
+      "source_file": "000000440336.jpg",
+      "sha256": "1dc56677d1fbe00911787d5860bf1c6366ba960295a35e04e3289720ef1b70fe",
+      "size_bytes": 46847,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "005.png",
+      "rel_path": "datasets/coco/005.png",
+      "source_file": "000000350607.jpg",
+      "sha256": "7c676e6d65dde69f122dff666f6e8703064e094b0302498bdb018e8a913a97a5",
+      "size_bytes": 28356,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "006.png",
+      "rel_path": "datasets/coco/006.png",
+      "source_file": "000000091921.jpg",
+      "sha256": "a6280abdbc0a6e56a4db5cab37cc1b57fa47a898499ba455bedf62154324d7f1",
+      "size_bytes": 45289,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "007.png",
+      "rel_path": "datasets/coco/007.png",
+      "source_file": "000000430377.jpg",
+      "sha256": "6db7030d309dd19f4862991650497d71970727ff8d8be01d8ce8b47ee93ce97b",
+      "size_bytes": 36558,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "008.png",
+      "rel_path": "datasets/coco/008.png",
+      "source_file": "000000570688.jpg",
+      "sha256": "833d405d83acb822954a39328372a7c21b7ba602704f858228fd3e52468916d3",
+      "size_bytes": 39458,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "009.png",
+      "rel_path": "datasets/coco/009.png",
+      "source_file": "000000471991.jpg",
+      "sha256": "fbbb9c0240779200f88a553bbce619f21ea0655886b76917d5f7a83fc3c17613",
+      "size_bytes": 36421,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "010.png",
+      "rel_path": "datasets/coco/010.png",
+      "source_file": "000000580294.jpg",
+      "sha256": "bec9b83cb32565b6e195c1b0e7653ef2a5f7471dc7d56cc9f4b535e3de58d73a",
+      "size_bytes": 39080,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "011.png",
+      "rel_path": "datasets/coco/011.png",
+      "source_file": "000000015751.jpg",
+      "sha256": "e26fed5d05adfc118efe70e5a2636beaff691431ba136d66a91cbdb5034a5efb",
+      "size_bytes": 44970,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "012.png",
+      "rel_path": "datasets/coco/012.png",
+      "source_file": "000000486046.jpg",
+      "sha256": "3ac8dd83b5c525f8aefb96bb083c5d889d5c9641e4ee12c9222642ea081c075f",
+      "size_bytes": 43258,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "013.png",
+      "rel_path": "datasets/coco/013.png",
+      "source_file": "000000410456.jpg",
+      "sha256": "8ad41c50308c0ffa31eefc89b3a2151c9bcf9a7c86c45455eadc7930c94eb901",
+      "size_bytes": 51009,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "014.png",
+      "rel_path": "datasets/coco/014.png",
+      "source_file": "000000550084.jpg",
+      "sha256": "8513aa986dc022aba2bbec14b28ae9e56a77be1e0953678c7281b0d6d8116b8e",
+      "size_bytes": 50875,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "015.png",
+      "rel_path": "datasets/coco/015.png",
+      "source_file": "000000353051.jpg",
+      "sha256": "d1776419f0cccf20fbd28f0cb6dcf4e5b5e84d0f244be0b397aec41af119dd96",
+      "size_bytes": 57151,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "016.png",
+      "rel_path": "datasets/coco/016.png",
+      "source_file": "000000519764.jpg",
+      "sha256": "2d6794187ef4650ebd632ab30511f118b828054e53db79cc70578251420af1ca",
+      "size_bytes": 37045,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "017.png",
+      "rel_path": "datasets/coco/017.png",
+      "source_file": "000000411754.jpg",
+      "sha256": "bb3d76a144d17ec67a648a30bb06c163d77f3e5990e86433a24083fb6cfd9580",
+      "size_bytes": 49477,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "018.png",
+      "rel_path": "datasets/coco/018.png",
+      "source_file": "000000372317.jpg",
+      "sha256": "a7e969dd7e5ae6cd4f9d541504bf7e689b64475a81c0a6650c548f94b8e2577e",
+      "size_bytes": 33317,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "019.png",
+      "rel_path": "datasets/coco/019.png",
+      "source_file": "000000167240.jpg",
+      "sha256": "576be9e0a8755a5c020c2bd580a39ad09346ccd36868a24571a24858cfbd3129",
+      "size_bytes": 46180,
+      "status": "ok"
+    },
+    {
+      "dataset": "coco",
+      "filename": "020.png",
+      "rel_path": "datasets/coco/020.png",
+      "source_file": "000000053505.jpg",
+      "sha256": "a1c9095fb323fcecde07d20b1492a03880b1ebbca400c706e9b790521cee0a83",
+      "size_bytes": 43298,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "001.png",
+      "rel_path": "datasets/documents/001.png",
+      "source_file": "g01-074-01-03.png",
+      "sha256": "a223e4e2dbc21960dfbaf35f8e14946a448e7792f8fd4cd8d65d5e03399c05bb",
+      "size_bytes": 15035,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "002.png",
+      "rel_path": "datasets/documents/002.png",
+      "source_file": "g06-050j-01-08.png",
+      "sha256": "0ee29ec09c3209b203e1f15e13d9b39fb3e517ffe7e9e952d50a8dd99d432970",
+      "size_bytes": 19813,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "003.png",
+      "rel_path": "datasets/documents/003.png",
+      "source_file": "g07-050-05-03.png",
+      "sha256": "aba82c5a75e79c96353c76613c68607a3d4a00043a410b1bf6ba624611ca3882",
+      "size_bytes": 22867,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "004.png",
+      "rel_path": "datasets/documents/004.png",
+      "source_file": "m01-032-07-04.png",
+      "sha256": "1f62e1dada1d85f741105919137872290ba11c19e2d9168b8eae674f4efa2af7",
+      "size_bytes": 24647,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "005.png",
+      "rel_path": "datasets/documents/005.png",
+      "source_file": "r03-090-05-11.png",
+      "sha256": "5a9e935fb416b7f1465328c2fc619cedcd4f6f5ef7c5ca35bb0137fc60f6fe38",
+      "size_bytes": 28440,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "006.png",
+      "rel_path": "datasets/documents/006.png",
+      "source_file": "b01-062-02-02.png",
+      "sha256": "a9a89a05c740f8c10242537de99fcc6e0b5525e69a53ed16eaf6e0b00143934c",
+      "size_bytes": 19932,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "007.png",
+      "rel_path": "datasets/documents/007.png",
+      "source_file": "c02-017-09-02.png",
+      "sha256": "86879a1f24d2a42f3bfa18f8fc32a9da69cfab38b6421cfcb70ecd986f36611a",
+      "size_bytes": 16789,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "008.png",
+      "rel_path": "datasets/documents/008.png",
+      "source_file": "f07-009-01-06.png",
+      "sha256": "d57a5ddf58db82e1a2cab8daf38c2b40d7a72f6acb4f94c40d27152170d663ba",
+      "size_bytes": 19030,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "009.png",
+      "rel_path": "datasets/documents/009.png",
+      "source_file": "c04-080-06-03.png",
+      "sha256": "8095d6af79a3a4f5d7344bb78955ceccfa8911120f222aed4c365fdb930e27e1",
+      "size_bytes": 19341,
+      "status": "ok"
+    },
+    {
+      "dataset": "documents",
+      "filename": "010.png",
+      "rel_path": "datasets/documents/010.png",
+      "source_file": "d06-104-03-00.png",
+      "sha256": "737c7ed247ee378eee503027389f4d924c31bbbe80a86869d42899bca0ea3bcd",
+      "size_bytes": 16123,
+      "status": "ok"
+    }
+  ],
+  "_metadata": {
+    "code_fingerprint": "fa4ebea1c8e5f67014fc3397b8caa0adb7988620baeb72f75e7b4a6c2c7e020e",
+    "utc_timestamp": "2026-12-12T17:24:54.487624+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 42,
+    "mode": "phase0"
+  }
+}

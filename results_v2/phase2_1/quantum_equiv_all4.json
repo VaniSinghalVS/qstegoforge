@@ -1,0 +1,61 @@
+{
+  "runs": [
+    {
+      "image": "celeba/001.png",
+      "file_sha256": "e77488ea8962960ac73b06c5b857738906ee2a75c2f8c3eaa4fa03c06248c32c",
+      "pixel_sha256": "33cfd177e2c98d537ef189792f332ce07f78d6ddd46f1128ba72992754c4231e",
+      "embed_seed": 2100,
+      "embed_eq": true,
+      "verify_clean_eq": true,
+      "verify_tampered_eq": true
+    },
+    {
+      "image": "coco/001.png",
+      "file_sha256": "d11b72027a3afe3340b1f883651b7597ed7d77286d1e1f1781dbf442935a4242",
+      "pixel_sha256": "13b307e6c69f6ce18197f366727c4ce21be4735a6fdf7fc9dbef459b3903a81a",
+      "embed_seed": 2101,
+      "embed_eq": true,
+      "verify_clean_eq": true,
+      "verify_tampered_eq": true
+    },
+    {
+      "image": "documents/001.png",
+      "file_sha256": "a223e4e2dbc21960dfbaf35f8e14946a448e7792f8fd4cd8d65d5e03399c05bb",
+      "pixel_sha256": "7febe05d4f38da1fd71b2e9076962fdcf4a63d7f5a01f603973432c48185411b",
+      "embed_seed": 2102,
+      "embed_eq": true,
+      "verify_clean_eq": true,
+      "verify_tampered_eq": true
+    },
+    {
+      "image": "synthetic_rng777",
+      "file_sha256": null,
+      "pixel_sha256": "5eea723760da15790d927b8f07c242e320e7485d44ade195fd120df9a01e22dd",
+      "embed_seed": 2103,
+      "embed_eq": true,
+      "verify_clean_eq": true,
+      "verify_tampered_eq": true
+    }
+  ],
+  "_metadata": {
+    "code_fingerprint": "348d63e98c3908cd75d6d796d20c2f4ddb7e916bcb9e29ee423457f205f7fd09",
+    "utc_timestamp": "2026-12-13T10:14:20.795233+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 2000,
+    "mode": "phase2_1_quantum_all4"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "seed": 42,
+  "selected_images": [
+    "celeba/001.png",
+    "coco/001.png",
+    "documents/001.png"
+  ],
+  "modes": [
+    "classical_spatial",
+    "classical_frequency"
+  ],
+  "runs": [
+    {
+      "domain": "celeba",
+      "filename": "001.png",
+      "embedding_mode": "classical_spatial",
+      "detection_rate": 1.0,
+      "is_authentic": true,
+      "psnr": 69.44714929847197
+    },
+    {
+      "domain": "celeba",
+      "filename": "001.png",
+      "embedding_mode": "classical_frequency",
+      "detection_rate": 0.984375,
+      "is_authentic": true,
+      "psnr": 47.656132100447046
+    },
+    {
+      "domain": "coco",
+      "filename": "001.png",
+      "embedding_mode": "classical_spatial",
+      "detection_rate": 1.0,
+      "is_authentic": true,
+      "psnr": 71.12364393541635
+    },
+    {
+      "domain": "coco",
+      "filename": "001.png",
+      "embedding_mode": "classical_frequency",
+      "detection_rate": 0.984375,
+      "is_authentic": true,
+      "psnr": 48.04809835452306
+    },
+    {
+      "domain": "documents",
+      "filename": "001.png",
+      "embedding_mode": "classical_spatial",
+      "detection_rate": 1.0,
+      "is_authentic": true,
+      "psnr": 68.57972810610354
+    },
+    {
+      "domain": "documents",
+      "filename": "001.png",
+      "embedding_mode": "classical_frequency",
+      "detection_rate": 0.984375,
+      "is_authentic": true,
+      "psnr": 47.739805689898915
+    }
+  ],
+  "locked_psnr_ssim_comparison": {
+    "classical_spatial": {
+      "count": 50,
+      "psnr_min": 68.38571816402794,
+      "psnr_max": 70.69653666455497
+    },
+    "classical_frequency": {
+      "count": 50,
+      "psnr_min": 47.20041703043759,
+      "psnr_max": 49.03420143283947
+    }
+  },
+  "_metadata": {
+    "code_fingerprint": "fa4ebea1c8e5f67014fc3397b8caa0adb7988620baeb72f75e7b4a6c2c7e020e",
+    "utc_timestamp": "2026-12-12T17:24:59.186572+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 42,
+    "mode": "classical_spatial+classical_frequency"
+  }
+}

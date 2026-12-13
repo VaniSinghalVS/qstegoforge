@@ -28,3 +28,11 @@ __pycache__/
 # External dependencies
 liboqs/
 
+# v2 work
+results_locked_backup/*
+!results_locked_backup/MANIFEST.json
+!results_locked_backup/results.json
+!results_locked_backup/psnr_ssim.json
+results_v2/**/*.png
+results_v2/**/*.npy
+results_v2/benchmark/images/

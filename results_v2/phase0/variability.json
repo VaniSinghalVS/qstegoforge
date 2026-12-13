@@ -1,0 +1,1715 @@
+{
+  "images": [
+    "celeba/001.png",
+    "coco/001.png",
+    "documents/001.png"
+  ],
+  "modes": [
+    "classical_spatial",
+    "classical_frequency"
+  ],
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029
+  ],
+  "runs_per_entry": 30,
+  "kyber_deterministic_seeding": false,
+  "kyber_seeding_note": "Kyber512.set_drbg_seed requires pycryptodome (Crypto.Cipher.AES), not installed: No module named 'Crypto'",
+  "sd_definition": "sample standard deviation (ddof=1)",
+  "entry_count": 6,
+  "entries": [
+    {
+      "domain": "celeba",
+      "filename": "001.png",
+      "embedding_mode": "classical_spatial",
+      "n_runs": 30,
+      "psnr_stats": {
+        "mean": 69.7641465394776,
+        "sd": 0.3547815877172184,
+        "min": 69.18597172496334,
+        "max": 70.54372446563949
+      },
+      "ssim_stats": {
+        "mean": 0.9999423033507515,
+        "sd": 5.933682686952334e-06,
+        "min": 0.9999250363392065,
+        "max": 0.9999530953812381
+      },
+      "detection_rate_stats": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "locked": {
+        "psnr": 69.67747605954348,
+        "ssim": 0.9999471544541748
+      },
+      "snapshot": {
+        "psnr": 69.44714929847197,
+        "detection_rate": 1.0
+      },
+      "runs": [
+        {
+          "seed": 1000,
+          "private_key_sha256": "8cb45061a15e3c9a3007a542b25a2581469628415a8e95bde182e5e0e7ff717f",
+          "ciphertext_sha256": "766a44f645d03bec5ce281e3ca5bd23920aa791f22b108946193f0e0bb07befb",
+          "psnr": 69.34078615001413,
+          "ssim": 0.9999445335132741,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1001,
+          "private_key_sha256": "8d2cfc12e54ee980aa9f7327ea265c2b15e8f5af5dc3b95329503dddb4c3df67",
+          "ciphertext_sha256": "0fe32caec26658e7c6a38d25f13b5d9d9eba70903d3c5a7bfcc20c12f722a121",
+          "psnr": 69.43818552889346,
+          "ssim": 0.9999384930364593,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1002,
+          "private_key_sha256": "f6472e59581d626c3382d34d55502367dca842e322fa48ee481dc5470cf75e60",
+          "ciphertext_sha256": "452c95ffaf96373554c5c8f52ff6c9fa775a9ac70e1553644ab4f63faef0561d",
+          "psnr": 70.09424236517852,
+          "ssim": 0.9999428905497715,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1003,
+          "private_key_sha256": "9cd2fcda142133d547cbc14984f8468d7f3a6dd75350ab39051d287cbc24eb32",
+          "ciphertext_sha256": "2476a8bf14491c90d964512f16fa9dc97f86a4211ea899ab5763fb8c538b1b3e",
+          "psnr": 69.54699150753798,
+          "ssim": 0.999936286168011,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1004,
+          "private_key_sha256": "88824ff13e74cf241635ee79e82b0f24f320c48f1bdd1c3488555a3b6611f603",
+          "ciphertext_sha256": "f4d3313045f0eba74e996c3e9b6df98963d6667dd2dd93f1e15a25231940a5c3",
+          "psnr": 69.95083021330878,
+          "ssim": 0.9999473705897618,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1005,
+          "private_key_sha256": "13aa0b93873a4b671c5ea34bbaa750dfc69fac62c4a5825224764eb4e8fc057e",
+          "ciphertext_sha256": "c8131a3444eb0aeecb2cb79b967146be6a1fbd89c73921a02f0975bfd03f5f60",
+          "psnr": 69.65859366101961,
+          "ssim": 0.9999370845015673,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1006,
+          "private_key_sha256": "69562df27da1720e17783ab2a3717d59492dca5d39498458437e198d7cee99ae",
+          "ciphertext_sha256": "78e92d9a3f9615b0d4eeac4fdd1b0d058a4a17347c7dff0e5f22131bf8af0d59",
+          "psnr": 70.1890012840173,
+          "ssim": 0.9999485391152193,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1007,
+          "private_key_sha256": "23faca8c2a753e73b2041d7323ea4bba183925d47482cfe4f6221879afd84a97",
+          "ciphertext_sha256": "161fb113ff827c7f1db89713a5f6ac388f71da0935a3064a2fca83a3d282bbfc",
+          "psnr": 69.69644091421759,
+          "ssim": 0.9999389761455988,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1008,
+          "private_key_sha256": "401242bb9f231d8ea913c02bad0dfcfa2905e8999bc1def81a41528c66d88908",
+          "ciphertext_sha256": "0b612c46a667e89f2ec388183e662bd55c8bec555f32f4c142eda48a52a36942",
+          "psnr": 69.69644091421759,
+          "ssim": 0.9999478572456241,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1009,
+          "private_key_sha256": "416334427af86373cd3bcaf4ad3ea0879deb6a5765aa60f4b3b78d1eb2956af8",
+          "ciphertext_sha256": "74adb8962af4b7bc2c44943de246178e4ace57b6d7499885f9ad73126c7e35a6",
+          "psnr": 70.16776434771873,
+          "ssim": 0.9999483101102697,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1010,
+          "private_key_sha256": "2d89cb25be568227543924457e5b05d751cb5380700e367c0633f666197af89d",
+          "ciphertext_sha256": "19f3033811ac19400e14edda43c020b8023c2adab382b07b69ac5435cef895ce",
+          "psnr": 69.63042310936729,
+          "ssim": 0.99994291761966,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1011,
+          "private_key_sha256": "9eac49b5554d24160426e4f2f4304101571bd2b214728ebe0d3d9701167b1fbc",
+          "ciphertext_sha256": "2da1889f99ca00e51ab8946f30e5b8debf905e9be8e23c10be752fb87d66f86b",
+          "psnr": 69.71548894834497,
+          "ssim": 0.9999455478102118,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1012,
+          "private_key_sha256": "c290f92d87305acc1e499863258e6068aa8f1b777913df0bf967273000ba5f1c",
+          "ciphertext_sha256": "882a57a8ad42b0039f4fa149ee2c18ed448470fba2f27ea9e23be8be91b1b3f7",
+          "psnr": 69.95083021330878,
+          "ssim": 0.9999463864224821,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1013,
+          "private_key_sha256": "53927b49f201fcafd3967b54fe7861eda5953bf968f092bde60992f939da0d43",
+          "ciphertext_sha256": "0943a977f5647731b10c337020c286b9f880434bbb63a06f938afc870d10c180",
+          "psnr": 70.3849568446511,
+          "ssim": 0.9999484344780033,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1014,
+          "private_key_sha256": "58a80ef86d88aba79118cff6933c20ad4dc18f058059f29f15d5e4336be92450",
+          "ciphertext_sha256": "2d01501d537dff36e1e6d5362b688c559686b2dac78f9b7053f0628dfb39b0b6",
+          "psnr": 69.86107615005422,
+          "ssim": 0.9999509962998713,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1015,
+          "private_key_sha256": "a4f596eecf7fdbb13f8f1a1c39090116224bd2a90a21b1c2bdf908e34a510439",
+          "ciphertext_sha256": "397573b33a3ecfab7fefdaa4a0a23fe7274ca9a3c5c7029792498fe9f91e06c2",
+          "psnr": 69.63979300473656,
+          "ssim": 0.9999439524200558,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1016,
+          "private_key_sha256": "6df820bc30b36dcabb17986abe756e7471c33af39c7eb584d61b455030217113",
+          "ciphertext_sha256": "aa6fd6d8c56266c77274f8c55e573df0d277beb8212c2d0edc14c2de69312b1e",
+          "psnr": 70.54372446563949,
+          "ssim": 0.9999530953812381,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1017,
+          "private_key_sha256": "2daac87fb668ffb4b1779f6bad800895682a8c4235ea17896dc794c4a3a123e7",
+          "ciphertext_sha256": "4b1f15fcb4b11d4d81cb886d87074517cbb1bce09b9fb9362f3e7520c71dff07",
+          "psnr": 69.7538374961365,
+          "ssim": 0.9999416067506356,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1018,
+          "private_key_sha256": "58b0c9ae1e56426f54482505aa231ae1d0de7259b05163c4ae479bb0d5cd8d1c",
+          "ciphertext_sha256": "ffae1c9f0bf47e19b6edc3241f267dea230e6a31da367eef629b37b5b6b7c50a",
+          "psnr": 69.7538374961365,
+          "ssim": 0.9999417177145733,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1019,
+          "private_key_sha256": "d3617f1863a2c413325af19526858f7686cc3ad47eacf493683619ce9fc2aca4",
+          "ciphertext_sha256": "8a132f0593fff7e70ab496ed212591437d03c67526662535b6bd75d61ca86fa7",
+          "psnr": 69.55618292857521,
+          "ssim": 0.9999414024493949,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1020,
+          "private_key_sha256": "c01b068f0a665894cb02f9240c9f2ac8c558c5a20d33c8d1c350fc509c28c2c6",
+          "ciphertext_sha256": "365f44e14dd95d1519ac24ac2bb56e6bf5fd5193004a55329ac33484a2c277e6",
+          "psnr": 69.60243410925497,
+          "ssim": 0.9999367865136396,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1021,
+          "private_key_sha256": "1589d806d05724604a4be51bb2e822f5b02a6763b0a3109f091a9208d087ee08",
+          "ciphertext_sha256": "04bded5cec6f0537d645100fb5f7cde1da4f959f115479732295b97238263956",
+          "psnr": 69.18597172496334,
+          "ssim": 0.9999356977072106,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1022,
+          "private_key_sha256": "f65e012d5cd4bed8adaa7946ea08391f7fd50fa5f14223dde2b5140b5d74a1af",
+          "ciphertext_sha256": "873c4cbe871c1822072e69933f232fb71cc294bbbc594837045db1bf61e8e26a",
+          "psnr": 69.24552332158274,
+          "ssim": 0.9999347306301313,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1023,
+          "private_key_sha256": "efe4d1af538e711040289c72ab52276a9d3886c71fb0d3cee4734791afd5f5af",
+          "ciphertext_sha256": "7d9160115e50b97c312c0002d09ea02379f1af0c71105ce336392a5b84477d40",
+          "psnr": 70.35167741116183,
+          "ssim": 0.9999459849559597,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1024,
+          "private_key_sha256": "8bb789927bcd002dc0a40301fa1e351b8287f83b42b5b938b59e8c2fe9aedc73",
+          "ciphertext_sha256": "98b2d270b161c7d77e6a88376b042526b94f9deb2f87c725180bd38caadf110e",
+          "psnr": 69.51041912451495,
+          "ssim": 0.9999378202069304,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1025,
+          "private_key_sha256": "7336ce5e62645b7885a362b73db1a083186c4e54adbea4e969452da53c9a1329",
+          "ciphertext_sha256": "fae8bdcb554b1b6a710c7224cd12dffbefa19ed20d935966915a2bd5e00fc0e4",
+          "psnr": 69.19442926379793,
+          "ssim": 0.9999250363392065,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1026,
+          "private_key_sha256": "0e1d6b40ad911464de2a15bbc6f80f559d299c6386436504da9aa654792dd82b",
+          "ciphertext_sha256": "fc5f7a9a735c3210f601811eb8eae2df4bdd21f4282a4bc745b41afcd1d825d6",
+          "psnr": 69.56539384362713,
+          "ssim": 0.9999452855608745,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1027,
+          "private_key_sha256": "c49e39b2b58f648e419d4bdea27b03cd9f24576b79bbb246d5ef67edad5bf0c0",
+          "ciphertext_sha256": "739e5a7450b6ac4a8385f0af25430aceafaceeb5d8ed38af4906d572fad278d4",
+          "psnr": 69.78282277493466,
+          "ssim": 0.9999362308924926,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1028,
+          "private_key_sha256": "bbbbe5caecd8757ae2677ebedae239a9a3a11d66faf55453f6972412f84db4ce",
+          "ciphertext_sha256": "5551505c5780c62897e15ea46daf810c2026da4429946037501b17aca66a8582",
+          "psnr": 69.63042310936729,
+          "ssim": 0.9999390628179018,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1029,
+          "private_key_sha256": "3c6d4fbb0a719b9eedf80e229ef2855e8ef75bc4e9f1764857de1697403f5a15",
+          "ciphertext_sha256": "124b27e915a11664e34abdb56d2912b6efa1a73c95255837ac4ac1204a493bce",
+          "psnr": 70.28587395804861,
+          "ssim": 0.9999460665765146,
+          "detection_rate": 1.0
+        }
+      ]
+    },
+    {
+      "domain": "celeba",
+      "filename": "001.png",
+      "embedding_mode": "classical_frequency",
+      "n_runs": 30,
+      "psnr_stats": {
+        "mean": 47.760891639168456,
+        "sd": 0.4047551182683688,
+        "min": 46.98199054446747,
+        "max": 48.83190797084835
+      },
+      "ssim_stats": {
+        "mean": 0.9930160608168854,
+        "sd": 0.0008920662442160777,
+        "min": 0.9910691188624602,
+        "max": 0.995177638793356
+      },
+      "detection_rate_stats": {
+        "mean": 0.9947916666666666,
+        "sd": 0.009476225544736292,
+        "min": 0.96875,
+        "max": 1.0
+      },
+      "locked": {
+        "psnr": 47.5044146440854,
+        "ssim": 0.9924462812242322
+      },
+      "snapshot": {
+        "psnr": 47.656132100447046,
+        "detection_rate": 0.984375
+      },
+      "runs": [
+        {
+          "seed": 1000,
+          "private_key_sha256": "f033f0b4363f0dd111a24f9536d7114a5db858b13ff6b573d951722ede6b84a5",
+          "ciphertext_sha256": "bba20cf55477ac3570a416922c0edb2a8f0255096f4393f32029f76b18d99e67",
+          "psnr": 47.732060586042806,
+          "ssim": 0.9931917820392423,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1001,
+          "private_key_sha256": "aef220042865dd753a2ed60cf78de368426c1afd66b4d29262188e485be50a03",
+          "ciphertext_sha256": "f3268f00aa960ab6f5ca2e65649fab14b2fd142925d79b8c264f19b41b8dd69e",
+          "psnr": 47.55107466380818,
+          "ssim": 0.9927407981171431,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1002,
+          "private_key_sha256": "62b6b274f6fd03e90edd93b67092be179196dfe85b74d1f4d26072244f2caa60",
+          "ciphertext_sha256": "d97c54afe6fa0e9f39c4a26f862f20ab6f383d3548fb607f6ea0391c6e157ce1",
+          "psnr": 47.1730102649964,
+          "ssim": 0.9918153905903644,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1003,
+          "private_key_sha256": "99434e58d1e189b2e439fadc21abff862063aedcd4ed60c17e811baeda1dd9d4",
+          "ciphertext_sha256": "2fef60e2dbe2e74d7390096197728e7736742aadd63bfeeadb36627ae5e16f48",
+          "psnr": 47.551306618453886,
+          "ssim": 0.9929499977378985,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1004,
+          "private_key_sha256": "e722fad1daecd197aaba15e80502a077915ae2d1fadb14932afeb23207ec7c8c",
+          "ciphertext_sha256": "399e8079fe46fbaaf38506a25ced05b43556eae4e25b2f05dd50424ecf40f318",
+          "psnr": 47.79760192286585,
+          "ssim": 0.9934016631081386,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1005,
+          "private_key_sha256": "2ab049deddd5d85793da6e768075bb53408446980c64066dbbc5ef47a8f3bed6",
+          "ciphertext_sha256": "8c0afc4c3a6c445d858a1222c046eecbcc0f67f9378069123bcc587df7c5b2dd",
+          "psnr": 48.309579803952545,
+          "ssim": 0.9942940494693439,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1006,
+          "private_key_sha256": "0a4a903328121442031f65be0948ef994be1c95b2ef21fb7dc5abab529b6ef08",
+          "ciphertext_sha256": "c9998a99713b6fa47381f5c8c91cb8fbe462dfcf8e25c13ff5805e3bf43323d0",
+          "psnr": 47.56129240600784,
+          "ssim": 0.9924181124563601,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1007,
+          "private_key_sha256": "1322a8fa92ea148c49bde714d00b241e3560a9d9b888eea3b685b62a86ea7330",
+          "ciphertext_sha256": "baf53b087843948ab8d113e3ea3707a8f3f04253967e99cc8c52b1920923cc95",
+          "psnr": 48.520174793888756,
+          "ssim": 0.9946848388714078,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1008,
+          "private_key_sha256": "1be929b1b32d24c6d91bee53fc982d674cab525c30bea127bdaf99d7004d5b2e",
+          "ciphertext_sha256": "b52af192a21edecf55acf682a575ae9536993476346e7b986e16ab12f404ff06",
+          "psnr": 47.833531159504396,
+          "ssim": 0.9935546531260803,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1009,
+          "private_key_sha256": "ea81c5ee6ca5619c8a2f17e4cfaa12654ee903b7cb0e75e963bdd3fafe96c44c",
+          "ciphertext_sha256": "0bc40a2252246ef02cf171f61a4a0b79fec86e148cfb7279bcb0c8eab4f5b47b",
+          "psnr": 47.66564762867751,
+          "ssim": 0.9924175114219279,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1010,
+          "private_key_sha256": "499d13f9733542422bf803174b57cfcda2930f9f9551f89ad3984828b4d04055",
+          "ciphertext_sha256": "9a56e68b66e39dfbf5ba1739103447aade1baf9b4ed2c4d38ea70dd15d93c84d",
+          "psnr": 47.60692592626867,
+          "ssim": 0.9924352071346431,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1011,
+          "private_key_sha256": "0f475a6ccd0bffac5742c55362d70fb29a17543165ffaebde09dfe39839e255a",
+          "ciphertext_sha256": "2f805a3743bd91045a8abc37988f3f239213bd790a8106c71fbdd6912871bac2",
+          "psnr": 47.78522204270993,
+          "ssim": 0.993245890452917,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1012,
+          "private_key_sha256": "952a1e366fce338c30d4396084647b3564d00e96c2ab3407a8c7e3cf648810f5",
+          "ciphertext_sha256": "58a47e834fd757967bb5b6bca5084f72c84f11bb4df27a4eb3de8b40629c14cb",
+          "psnr": 48.02883080114821,
+          "ssim": 0.9933684158769301,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1013,
+          "private_key_sha256": "9b26f5921eb3d2b42765eed8f06e0cc16887a6e7670194c09328565a02b532f2",
+          "ciphertext_sha256": "0c985ecf0a3249d4480f36b984dd438816f07280585d605c796cf40aa184d9cd",
+          "psnr": 48.83190797084835,
+          "ssim": 0.995177638793356,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1014,
+          "private_key_sha256": "fee2362aa8b6960412da2dd5893294e8eac62d468130f89fbd1d9bbe4488e493",
+          "ciphertext_sha256": "c317472bd7aae7e6fbf4a49f4a0f963523a33a46d23c0844d391f83979ced8ae",
+          "psnr": 47.438542609383944,
+          "ssim": 0.9923693076553434,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1015,
+          "private_key_sha256": "dc562e39fd37856e6d10a7fe39ea647139df0088b94a4c663fbb6ab8a58bd741",
+          "ciphertext_sha256": "968eff005a6176f5249d7ad1a600bb3b3987e43b0964740c020abad01929c5f3",
+          "psnr": 47.54140159640072,
+          "ssim": 0.9924484194246889,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1016,
+          "private_key_sha256": "c80f8aa50d37e794c75c99733b5d4386b1f89b8c68cc2139613f31150229efe5",
+          "ciphertext_sha256": "6cc69d1c4ac9e5c4764eb739dda09c9db88487e2aa8a5065c0d4cbbeae186c57",
+          "psnr": 47.77623505532706,
+          "ssim": 0.9927663135922525,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1017,
+          "private_key_sha256": "136ae16fc676f20d3249727eeaa9bbf8a14907fc941aea7ab9062c0f712cb223",
+          "ciphertext_sha256": "0eac4720af6d86339ea55a8ee5c8d900260459c9f3264f6fa8d370167bf19649",
+          "psnr": 47.70926862039923,
+          "ssim": 0.9925404525318821,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1018,
+          "private_key_sha256": "fa5d12e81bea24855708f149a5f60689109220f606cb942ffea1ad1b6cdf047e",
+          "ciphertext_sha256": "3069341b2ea530f5b1b09cf4bd530e5ee97815897d55cb8cb27c82350277dc53",
+          "psnr": 47.532211887865756,
+          "ssim": 0.9926501142442229,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1019,
+          "private_key_sha256": "84292c95accd7553ec9a1fd9523e4b804565cd227082748adcfb881c1fe9a844",
+          "ciphertext_sha256": "3b1f3eb1278e35562b628e4a60df49cda264843e5446bcddf3e09c2a5ff7c9fe",
+          "psnr": 47.78155163810318,
+          "ssim": 0.9929873942289141,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1020,
+          "private_key_sha256": "7c98c57dc04f91c6a198e47b01628587d17d9efe5c2bda8c50a9d6e4592db41b",
+          "ciphertext_sha256": "bfe19e3dae5a14471f59dd770ea710b6b2d311fdccaa925491e057e35a5fd952",
+          "psnr": 47.602053435135446,
+          "ssim": 0.9927104557538979,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1021,
+          "private_key_sha256": "6a78821b58492d187c5d545974833624faa11d03b848f86264ab13efb0aee54d",
+          "ciphertext_sha256": "0ee6e7df89316e0af00c1ebfc4dcac1b8d2f700f48212845a4f205675d28dc8f",
+          "psnr": 47.76026339780729,
+          "ssim": 0.9928124679058051,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1022,
+          "private_key_sha256": "800a3e4f6b5507662759c942e8a1f93c7a838d228dcb4f9067289f5f112af536",
+          "ciphertext_sha256": "71139d0145e74184f3d0a8225f698d530ef5079838ac16b0d59c1f756b03ca41",
+          "psnr": 47.38413261042838,
+          "ssim": 0.991853355249558,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1023,
+          "private_key_sha256": "ab81b39fc24be479e3230bb9aa70216208fb5cd02804d7622afb65a886494822",
+          "ciphertext_sha256": "06b9259b0cfc37ed823ec3b8f3d3a1dbb020e38a65d0181f2839436997ca2156",
+          "psnr": 47.760506798898504,
+          "ssim": 0.99309264698521,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1024,
+          "private_key_sha256": "ca29cc985ca597e1f354a31f849471b910b5627f4b869f4605ed7294f6345be3",
+          "ciphertext_sha256": "94d5888a171bc2de5ed65d40d1a1ab372e22949d4c1a6b0f7713b0409393293f",
+          "psnr": 47.627828013250436,
+          "ssim": 0.9928134569518564,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1025,
+          "private_key_sha256": "34d2235b3fc8e3a74d5dab96f920114366ac5aad246549152c287cbde2ae67d6",
+          "ciphertext_sha256": "dd6a683014497652ba492141b8b10420790febc90d7fbbf14cd8e4c1def0c56e",
+          "psnr": 47.31328906978513,
+          "ssim": 0.992486317884382,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1026,
+          "private_key_sha256": "98669d1b5e5c35e889fca81698f1cacbe52051d86da7dabbe10b1869b4ee2bbb",
+          "ciphertext_sha256": "ea8c31eb48e11f55ae30fca9dbc280e205eabfa65b1f511793541ab315316150",
+          "psnr": 48.06079541432097,
+          "ssim": 0.9937585070818141,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1027,
+          "private_key_sha256": "740505ee58da0984d7195df3ebdd8fc3c74823094071af674dbc731f8f644287",
+          "ciphertext_sha256": "a3ff5f2498c2ea5748c276966612a1b07bcc705df4fbefd53c5b3389fd069170",
+          "psnr": 46.98199054446747,
+          "ssim": 0.9910691188624602,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1028,
+          "private_key_sha256": "f73cf6b0fad6982805766206eec981a4cec0d29b7e7797f46117e20edb69443c",
+          "ciphertext_sha256": "8b265464066ba4c93c155ca99ea20f1e069f0cce403fc7ccdab31c663037ca53",
+          "psnr": 47.94351832470544,
+          "ssim": 0.9936767939476074,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1029,
+          "private_key_sha256": "1cfb88dbed2d73f5360631e71994bd90624491a26bc5cdfbb2c22a4ce3151cfa",
+          "ciphertext_sha256": "a7a9b135a105fe7f354ce9c904f106bf023a76004ac802e301dce3b0b251bcaf",
+          "psnr": 48.664993569601606,
+          "ssim": 0.9947507530109178,
+          "detection_rate": 1.0
+        }
+      ]
+    },
+    {
+      "domain": "coco",
+      "filename": "001.png",
+      "embedding_mode": "classical_spatial",
+      "n_runs": 30,
+      "psnr_stats": {
+        "mean": 69.76513969015888,
+        "sd": 0.3981421116491665,
+        "min": 69.01206509470381,
+        "max": 70.8673486453243
+      },
+      "ssim_stats": {
+        "mean": 0.9999765811086488,
+        "sd": 4.315873370479248e-06,
+        "min": 0.9999664215395021,
+        "max": 0.9999839328539646
+      },
+      "detection_rate_stats": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "locked": {
+        "psnr": 69.27992306435682,
+        "ssim": 0.999975357994836
+      },
+      "snapshot": {
+        "psnr": 71.12364393541635,
+        "detection_rate": 1.0
+      },
+      "runs": [
+        {
+          "seed": 1000,
+          "private_key_sha256": "e7f713103c8d9538c95f60465427a5c3ed2adb3fe9d42e96e1bfb034b41cdba1",
+          "ciphertext_sha256": "ce6438cf5da3366105a56ec7d73c042459fbdae928e9f82c6278e901a84493b1",
+          "psnr": 69.28856574346591,
+          "ssim": 0.9999718770387943,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1001,
+          "private_key_sha256": "af13231351035644b983f4ea5f84f14427f738f8452f7fcc90b16ee5a5907588",
+          "ciphertext_sha256": "8104c10e4dcae556aea993d8d4f8ddb3671bdb85d790295ea463fc4faa41adfe",
+          "psnr": 70.1571846961554,
+          "ssim": 0.9999731510839932,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1002,
+          "private_key_sha256": "e204ced4dda93c13bf66120e4139d8404a000e2387f3565410b4e33cac6ce502",
+          "ciphertext_sha256": "78e3837433d0fa6891415931ede41d790f93d2fa17f26236eb02746028b8b67b",
+          "psnr": 69.99132416466585,
+          "ssim": 0.999980587056576,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1003,
+          "private_key_sha256": "ebc4ac3f12155c540eab21e852b472ad1c713880a339dd50b099a90a92ab0dfb",
+          "ciphertext_sha256": "899d48d136912515e096e3962f6fdc49d69126167d2747cf5494165c5fbbc86f",
+          "psnr": 69.6117437480161,
+          "ssim": 0.9999804808286541,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1004,
+          "private_key_sha256": "1a9134ff6945489eb5f90abaccdaf78c9330a2cf58584c2ea0f1a66203fc8819",
+          "ciphertext_sha256": "89d893f4eee80e957f7dfb1219fd0b0549373d8be0104ee30dc2470c9d2b7513",
+          "psnr": 69.32330948731891,
+          "ssim": 0.999980406371057,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1005,
+          "private_key_sha256": "bca202c2908155f5ffdc1664e4f5bda5eadcf921b473a41d35a7e107c8fe61bf",
+          "ciphertext_sha256": "797d5f240fe29678ed0ccc1c2d2e7bd58af6ab862345d69b204af258e8c51e0e",
+          "psnr": 69.97102999306885,
+          "ssim": 0.9999759410652863,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1006,
+          "private_key_sha256": "231f5f88cd750a8976d1ad8cbb5dce27a75c26e48cf8097c7e0b7604b147e2f4",
+          "ciphertext_sha256": "ce4ed04ce070f90e5f08dd888bd961a917cf167a75a3fbe9102d26967578c903",
+          "psnr": 70.12559950370711,
+          "ssim": 0.9999731511055311,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1007,
+          "private_key_sha256": "80fe4f2cdf4fbf7b4a8d247280f68e5f9182667d157106b8b4ee0917de0996f0",
+          "ciphertext_sha256": "fabd60d0d9c7a582168c43f2e2c8d258b241f22620f8b11f22c80b507b01e2c7",
+          "psnr": 69.91071034536972,
+          "ssim": 0.9999745181012191,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1008,
+          "private_key_sha256": "f74cce51de4148b99719036bf8a23cb0776a4322789009655f475a4ed990de5b",
+          "ciphertext_sha256": "15ed9a401137ce6ed14b4d16db7a078364b92fd34a7154789c49e80042c55481",
+          "psnr": 69.76347777716266,
+          "ssim": 0.9999806374901367,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1009,
+          "private_key_sha256": "913f2b2813655a5fd9450427d21f0e30c67591be19c35f50725796400dafc635",
+          "ciphertext_sha256": "b6774778c195cdd462fda460d9dfc07a220e5c5bdc14e31ca09f52af83dc3c5f",
+          "psnr": 70.29677219417921,
+          "ssim": 0.999977416645018,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1010,
+          "private_key_sha256": "ad7bccec33008077c3def22132ea8822e25058577581eefe1f98d4e0294d6930",
+          "ciphertext_sha256": "7c18762c65e6db40016bf268bc9ac38e43a5d3487396350178776a16e15ed714",
+          "psnr": 69.81200280510679,
+          "ssim": 0.9999810485346642,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1011,
+          "private_key_sha256": "980a3d27a91b11086346f52e532cd864f96ae9aad5617742d871c174d1dda7b5",
+          "ciphertext_sha256": "bcde7c0ccc675b9e60076adc3d57495430f422de8eaeac94e4b058e9cfad31f9",
+          "psnr": 69.43818552889346,
+          "ssim": 0.9999747687385975,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1012,
+          "private_key_sha256": "b8eaec5fdd37f63587613a7dc251a6fa1b7a8580972401a3c6ffcdaf7905bc3c",
+          "ciphertext_sha256": "129a2069f39b4c95f6f09d9bc346fe9fa90049180fd3403bf03427cd7f112e6e",
+          "psnr": 69.58387448776526,
+          "ssim": 0.9999817675839906,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1013,
+          "private_key_sha256": "3c133347fb8587b5ebd717d0eec9dc2b04cad7e7eacb6028da9ad6550d9e9561",
+          "ciphertext_sha256": "936e4e36bc4425fb38ae23921b05556ddfb7f99a701f23c9391748a20ef8a110",
+          "psnr": 69.3145974586822,
+          "ssim": 0.9999721037745081,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1014,
+          "private_key_sha256": "64399b85c3477cd68871f86b37935814d57f10b57473b4148a224d0e4e45e38e",
+          "ciphertext_sha256": "b683db2e9ca135d3f0743c6ec5fc4966b8f7c1cbf66e801c349da263b0cd43a6",
+          "psnr": 70.08384009716575,
+          "ssim": 0.9999727233308199,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1015,
+          "private_key_sha256": "5b80eb3b71418ba700503d9bf09db33de80eac978428c3c4dffe833bf8b1dee0",
+          "ciphertext_sha256": "c2057ebc0dc9497dd230a42a11c67eb6bdc1cabb25076a04b9c331f736f0a4fd",
+          "psnr": 69.28856574346591,
+          "ssim": 0.9999683895054218,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1016,
+          "private_key_sha256": "c7571d1a58ce9fc3a96b94a492a2cd9c2eea5954a30e90e1678fc5c3c164a4b5",
+          "ciphertext_sha256": "a2258d05fb3a2556bbd0b511712814be2e826a1b83c8cc3122b96365c6df703e",
+          "psnr": 70.37383534095743,
+          "ssim": 0.9999780788132698,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1017,
+          "private_key_sha256": "34cc20914c41d723b26e52d4809ba20c642f68e394e8a819c2f459632648c77a",
+          "ciphertext_sha256": "b95f26ee750f5bb3d83726fe01dc5eebaec46c3a13563391cd40575ddd8e47c9",
+          "psnr": 69.42031330276974,
+          "ssim": 0.9999778001723292,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1018,
+          "private_key_sha256": "726c4e45e86462a5dee3e106515cc9c78b25c5786f5244e12bd5aaaf928f8c43",
+          "ciphertext_sha256": "d5248d2e9e0a40eb62d4feb0875f9a60c969ba3138c4d72a68bb47fb34057938",
+          "psnr": 69.2540977465181,
+          "ssim": 0.9999700084033091,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1019,
+          "private_key_sha256": "3a2f7a3cb04248860a643343d21d4deaaa455f5b56b9eda40be534b64b0aa567",
+          "ciphertext_sha256": "6757055fe74699f697da8d74b1c324e56fd759ac1338312bb4540976ebe560f5",
+          "psnr": 70.8673486453243,
+          "ssim": 0.9999839328539646,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1020,
+          "private_key_sha256": "6aafa56a2a49d8756545ac4ddbac4ac9d2f2cf344ef60d004b8c6957e30b13e4",
+          "ciphertext_sha256": "08f27608c209fba6d59669e2d24d5b350b7ac3cd58558f24e7786b62e91bf79f",
+          "psnr": 69.67747605954348,
+          "ssim": 0.9999764206833608,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1021,
+          "private_key_sha256": "342bce0e35df76961fbde42418bbbf3570ccf6fec5fd78187c774c0cb9066c15",
+          "ciphertext_sha256": "05c26eaeaf534463f126b452a52df2d768c49b9e088439fb98a04d381907534e",
+          "psnr": 69.51953338771116,
+          "ssim": 0.9999755195705289,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1022,
+          "private_key_sha256": "fecc4a83f75ddcd6b8d05fd60f2de7a049751a05928b9509010917e8f095c0eb",
+          "ciphertext_sha256": "1052414ee0f9628467d3bceff7dc2f78953784acb0a4cf73f54b2d1431e657b9",
+          "psnr": 69.98116522478438,
+          "ssim": 0.9999792326462137,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1023,
+          "private_key_sha256": "567756f1ad43d6d06635327a37c268a1f0e760fe0b817c8b05000b89e6c49d00",
+          "ciphertext_sha256": "44afc7b260b6314c06441e90fa67ddf216947ee1c72fbdc67593205512c20d8e",
+          "psnr": 69.73462089478778,
+          "ssim": 0.9999764756926807,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1024,
+          "private_key_sha256": "01e77356d75a9b111d894e2906531297fd4798efcc6b7baefee84bfdb67ab100",
+          "ciphertext_sha256": "bb61015dd34adc61f2c564733f4c97a78767ffe0138c96887aa9de9075171611",
+          "psnr": 69.920705619791,
+          "ssim": 0.9999813315149075,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1025,
+          "private_key_sha256": "e943a444923c3c39c0f696bc13d8155c513ae56fb87fccd61801acc75573a2a0",
+          "ciphertext_sha256": "5c350acbae5d074b8531d2624c51094157a08f2725379f2ff1e07b3a190f2678",
+          "psnr": 69.73462089478778,
+          "ssim": 0.999976732841008,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1026,
+          "private_key_sha256": "ad9d81a89d065b106e334c7f784366b784d11f7bf4e471f53bf2cef4f6ea40b2",
+          "ciphertext_sha256": "d1643f0d3bcff8a02cd8815a3ff5b89b0cef8d7e4b414ec27b5399bed1a0050a",
+          "psnr": 69.01206509470381,
+          "ssim": 0.9999664215395021,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1027,
+          "private_key_sha256": "4c162d80aa213fba927aa3c7c0fddca0a3b1a6ae2f6b8f30a32b5f733dd885f6",
+          "ciphertext_sha256": "36bc3f068ca4823955201af42a7f2040f4307475efb9c472b0ada5862c80b54e",
+          "psnr": 69.56539384362713,
+          "ssim": 0.999975149812864,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1028,
+          "private_key_sha256": "d60f7df70cd7ad1ad99b9523169e8501114a897e33bee0362e659eee4d112802",
+          "ciphertext_sha256": "5befe38f45a52460d70230faa76268b4b8ba3db9f3e419fe2ab7bf3db9be3c7c",
+          "psnr": 69.93072395138243,
+          "ssim": 0.9999792650105636,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1029,
+          "private_key_sha256": "00ac57dfde0618079fb27881952f2e5b034febdf8b99f88f1cfbee80f2e1284c",
+          "ciphertext_sha256": "7be3c85cfbd7193602a7470e13c8946bafa7a567aaa063405172ea41f5408b84",
+          "psnr": 70.00150692388891,
+          "ssim": 0.9999820954506933,
+          "detection_rate": 1.0
+        }
+      ]
+    },
+    {
+      "domain": "coco",
+      "filename": "001.png",
+      "embedding_mode": "classical_frequency",
+      "n_runs": 30,
+      "psnr_stats": {
+        "mean": 47.69764642580389,
+        "sd": 0.30890968396937357,
+        "min": 46.87770681479043,
+        "max": 48.255504168645096
+      },
+      "ssim_stats": {
+        "mean": 0.9971778035114459,
+        "sd": 0.00036380627648193955,
+        "min": 0.9963183515927055,
+        "max": 0.9980284774516696
+      },
+      "detection_rate_stats": {
+        "mean": 0.9927083333333333,
+        "sd": 0.00982515976296651,
+        "min": 0.96875,
+        "max": 1.0
+      },
+      "locked": {
+        "psnr": 47.94161460976721,
+        "ssim": 0.9971905020048055
+      },
+      "snapshot": {
+        "psnr": 48.04809835452306,
+        "detection_rate": 0.984375
+      },
+      "runs": [
+        {
+          "seed": 1000,
+          "private_key_sha256": "5c0c6b55c438bf6328e3bfb2c5031d9e10dbfff32b08701f0c5112703120af75",
+          "ciphertext_sha256": "83c91c299da3ac1480edfde46e91f071f7b4bd83957c7adcfef1762f7f7cf810",
+          "psnr": 47.55182856170691,
+          "ssim": 0.9968674744844197,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1001,
+          "private_key_sha256": "dc0569d2d883c10c319e7f95af98d6fa0013d7b8be6e22bcfc5d863163b03b36",
+          "ciphertext_sha256": "5c52ff2b0ce9ab5055ea8777c398561690b41751115baba0fdb4823ab79a8f7e",
+          "psnr": 47.6888097375683,
+          "ssim": 0.997156030892192,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1002,
+          "private_key_sha256": "f764f8bfc055f9c5a07653e5d6372e56e65fc3d4f67df1c95419efe46c68be90",
+          "ciphertext_sha256": "571dbb6a9299b642c34e20590cc53245b077bb02ca687d48f9d6ba1a68cc0ba7",
+          "psnr": 47.61739383446036,
+          "ssim": 0.9974203402694896,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1003,
+          "private_key_sha256": "7858a1fbb6a9eae5e25d24e1879eceae5195dc1fcc62524d981315afb2faaee1",
+          "ciphertext_sha256": "34c0e3cc1a12e360a059e81942ee36852f75d6cc906e0e4c6534c4dc8fdb234f",
+          "psnr": 47.82913962914492,
+          "ssim": 0.9969667525676917,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1004,
+          "private_key_sha256": "377899b70181c14aef39b7484b4da0a9a904380aedcd9995cfaf3a3c744273f2",
+          "ciphertext_sha256": "867d0dc56a385ea48c9e40d5a35bbf08866176d5b319cbae6d48e2f3b4b0c1ca",
+          "psnr": 48.02404340431889,
+          "ssim": 0.997491641732917,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1005,
+          "private_key_sha256": "fee641510e465c158957c527e01a5cb55ebb6369a56e6fc3a192bf3066bf4834",
+          "ciphertext_sha256": "f2e6cc1efc7e01ac3de0be6a7d3151d521f38b64cc2c18451a72e569fabcf02c",
+          "psnr": 48.01545227267632,
+          "ssim": 0.9974664466923708,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1006,
+          "private_key_sha256": "80bafdbe40cbd3500dd4f726ce593710a5063f57fc601692acf7661b305fea68",
+          "ciphertext_sha256": "a981a5a6120cc9d0361af1da54e98bcde226bdb6a3aadd87ff367fcc6b8d99ed",
+          "psnr": 48.05323781930543,
+          "ssim": 0.9980284774516696,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1007,
+          "private_key_sha256": "962e9e29d6ef7dc24446d5438848cc987696d004eea0efd480faf3dd2868c453",
+          "ciphertext_sha256": "d742f70a0157a4a637158c01d18992d0d31ff585d5abc78978e3e5982f0d78dd",
+          "psnr": 46.87770681479043,
+          "ssim": 0.9963183515927055,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1008,
+          "private_key_sha256": "677c617f1986471e6a88d5ac1afdb58de75050e061da51bbde7d0437f54c59d5",
+          "ciphertext_sha256": "dfb8cc0fa93bef6a94a8b3c680d0e347258306d44b56baf05da403f2903e65db",
+          "psnr": 47.28800017531975,
+          "ssim": 0.9969393430220244,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1009,
+          "private_key_sha256": "114d7fc6e1bf24882eef2236011772ff1e682fa4635ad6b1e9204020e673f28e",
+          "ciphertext_sha256": "0662b6c952d36d8798017c15e6a8e98259fd3fad8a810d7bc7c9b9214bc71b84",
+          "psnr": 47.739381772313564,
+          "ssim": 0.997302581601137,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1010,
+          "private_key_sha256": "2e831209d349455a7c5571c32ce6b4e1b15bcf97a3e574838fc10c79ed3c1ca9",
+          "ciphertext_sha256": "d8483d0a98d7f9fc727777ef7e766667ed018c9fd5ae5b0b4c212ea84b9e970e",
+          "psnr": 47.69803730039587,
+          "ssim": 0.9969851708823706,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1011,
+          "private_key_sha256": "3396c47e57b6701a46db3c722326f6b5cf4ee149c989efb777c7f4f18e6275f9",
+          "ciphertext_sha256": "a156e4d26e3016a07dd5f3ac2977d7abfd3e1cb430520b53bf36fc43a9ea19c7",
+          "psnr": 47.86601760040156,
+          "ssim": 0.997257414953688,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1012,
+          "private_key_sha256": "fbb34ce71228c8a660c95a6f8a9f7a2965cbbbdc8ed1baee6fbfa8dac2061085",
+          "ciphertext_sha256": "3edf97e0c6bd4d532f2ae17076a573ee6300bde21f602ff1538f269a3d9859d6",
+          "psnr": 47.928944458063825,
+          "ssim": 0.9973933583125577,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1013,
+          "private_key_sha256": "60778792f0960127cf2dead12329427da1dbb2c0d2b77acd8aee68f39d4d3c4d",
+          "ciphertext_sha256": "7e74ce7dc63891fc9972996f6e643d956f5ea15768847e5a0137b04a0e425afc",
+          "psnr": 48.004045257014944,
+          "ssim": 0.997650768905643,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1014,
+          "private_key_sha256": "5780bf39ca89fde869f693ccbca944f1c743773c77e5668856a642539a60816d",
+          "ciphertext_sha256": "f9bf4f14b98b8edaade2a76d83b3b8e0439f6e1ad2eba5a91f530240f8c5f343",
+          "psnr": 47.07754206455468,
+          "ssim": 0.9964795125811848,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1015,
+          "private_key_sha256": "f10632b92db316b94529ab48736979f0143a49e39c92b4a3b91932e1f24b8a12",
+          "ciphertext_sha256": "b03801a473f87eb3e02476853ed23b660e9306c0e6f93d2252e1d5fcf0740abc",
+          "psnr": 47.535388518501335,
+          "ssim": 0.9969415355682778,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1016,
+          "private_key_sha256": "9fe668e1aa93bc02cde7eddf192038c331d36901c5e73b99eaf36812c4c679b7",
+          "ciphertext_sha256": "2e5f8388b7c46aa9f9a018adfbc2c12f348442868c259a5dd401485563fac23b",
+          "psnr": 47.97620165924226,
+          "ssim": 0.9973728396968801,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1017,
+          "private_key_sha256": "d96ad7943444a38f7733fe54f4ae0c2c35cb6b86133d71847b57184b6f99f50c",
+          "ciphertext_sha256": "870bb18a40e7b6695e322822d36d06d9caf0c6b8f474865041dcf944af421cd2",
+          "psnr": 47.63485720182669,
+          "ssim": 0.9970254577585888,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1018,
+          "private_key_sha256": "0c7815641a3a47b07809af0632a02f51a79002edbb4e42065e3f69d5d016c2c3",
+          "ciphertext_sha256": "b756ae0c3a7cff99d4f6f43e4b593ce237a92eac4feddf9960ecd34543a38900",
+          "psnr": 47.50384100755271,
+          "ssim": 0.9971470822078897,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1019,
+          "private_key_sha256": "9bdd6678b57e43983fcc8365f41d519c927bf251f455c1fabddfa791a6c4be27",
+          "ciphertext_sha256": "21caa29fbe73ab9653b8103c66948d47662477d7cba2ff83ef0236eeb695df3d",
+          "psnr": 47.450991287764374,
+          "ssim": 0.9967071486994238,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1020,
+          "private_key_sha256": "0246ee598650ffbeec0b0da0d85bb61695ed1fe74259dbdada2153be58e7c6ad",
+          "ciphertext_sha256": "77bbdaf10529b3999ee8f9f3ea0cd3b41cd32ed7c267187a6d79535f2d222062",
+          "psnr": 47.67828790314023,
+          "ssim": 0.9971172913352625,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1021,
+          "private_key_sha256": "ff1b0d316f0ca418291e11d70656586b823c78767f762e1de889a419ff1b7ddf",
+          "ciphertext_sha256": "c2d2151258382d4b3bddf19ffbc0fd59267b732c57364469f49cf80c51bb1963",
+          "psnr": 47.441481805573304,
+          "ssim": 0.997318863359482,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1022,
+          "private_key_sha256": "0eeff02f9a7e45b8d353a1596870b956826ebc36715f35bedb277ef850b2aae6",
+          "ciphertext_sha256": "d59c3d30cd21d75bbdeaee3bc7e73a7ff9e92a7c8bfa13b3e77d9d1cbf6ef7e4",
+          "psnr": 47.975562200966316,
+          "ssim": 0.9977148541654492,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1023,
+          "private_key_sha256": "a8dea7922890f62852c815d1c36a0125ded90fe390c0a952cd1c58a54d9011d4",
+          "ciphertext_sha256": "bac6ec58a0724db3d535dacd4ba20cdfc774aa178c8620588bceb552c62cd438",
+          "psnr": 47.68761278996222,
+          "ssim": 0.9971649398139609,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1024,
+          "private_key_sha256": "3855a390d5f95e8c796e9e70b094d01f9aa90a5be9af33f9c158e47227757d03",
+          "ciphertext_sha256": "1d2cdd515928299ff2a6279978efcbc9c60bd5cea47b7e0ba684a29f404560f6",
+          "psnr": 48.255504168645096,
+          "ssim": 0.9976602099928851,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1025,
+          "private_key_sha256": "b1af4ea0cc475dabecfab391f4809f232e99f09c5fbd3cc6966467a864062b78",
+          "ciphertext_sha256": "f0a6e4f65f0ebf3d769f6c0f613962c3d294ddf06da00a2bf2ce5f7a07992b4a",
+          "psnr": 47.780451121341095,
+          "ssim": 0.9971007087497991,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1026,
+          "private_key_sha256": "cee2ae7376d3eab4d440afae3e4cfdcfcf68ef83e2af0eda734f4fa561f3b876",
+          "ciphertext_sha256": "c384d818334de505a09cef0ded5aab4ac9b194c6a3dafedd89125c5ffc112faf",
+          "psnr": 47.61521584274636,
+          "ssim": 0.9969752717663699,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1027,
+          "private_key_sha256": "1e5d1de97031645051461860cd2c3bb411a6bf113914d883153ef400804a5548",
+          "ciphertext_sha256": "a6ca6d4fcb441264afca3c2100e246e05229799e8f303778eecb1a01a873b5a9",
+          "psnr": 48.097334986474685,
+          "ssim": 0.9971249774620842,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1028,
+          "private_key_sha256": "f9321ef06b150f1d2ea8d376217918def0aecbce2016fda120db9c097f894b29",
+          "ciphertext_sha256": "44a7ecbaa19acbb9f6639cb95cf9a9bd7ecdd4ba144eb98267ac06ce55287b0f",
+          "psnr": 47.728072407525744,
+          "ssim": 0.9974191889770627,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1029,
+          "private_key_sha256": "c0245f8a34a9bfd4fb27acc54c19d39582e3aadca6a2876e0b8b47def1be426d",
+          "ciphertext_sha256": "40b221e4539b83be4ed83c19b55d05b298b0253a491f9fe0818abab2376909b9",
+          "psnr": 47.30900917081862,
+          "ssim": 0.9968200698478972,
+          "detection_rate": 1.0
+        }
+      ]
+    },
+    {
+      "domain": "documents",
+      "filename": "001.png",
+      "embedding_mode": "classical_spatial",
+      "n_runs": 30,
+      "psnr_stats": {
+        "mean": 69.2455079381088,
+        "sd": 0.39528665115368583,
+        "min": 68.34375701809185,
+        "max": 69.93072395138243
+      },
+      "ssim_stats": {
+        "mean": 0.9999018742255122,
+        "sd": 1.0910329836916888e-05,
+        "min": 0.9998849285115962,
+        "max": 0.999920851491177
+      },
+      "detection_rate_stats": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "locked": {
+        "psnr": 68.38571816402794,
+        "ssim": 0.999876860392691
+      },
+      "snapshot": {
+        "psnr": 68.57972810610354,
+        "detection_rate": 1.0
+      },
+      "runs": [
+        {
+          "seed": 1000,
+          "private_key_sha256": "c116cee513035869b765556ec54ee68e57a939ad472146a0ff754c94020b374c",
+          "ciphertext_sha256": "fb924f5f49422be14f7824b5554151fcd17c31891be7eeb7ae5f65e37e271ec6",
+          "psnr": 69.16069748397666,
+          "ssim": 0.9998984606897695,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1001,
+          "private_key_sha256": "a03a8115bdfe73a32c5c42d5bc6d095525bfa1a1df901164b90109ce654d15cb",
+          "ciphertext_sha256": "3e3b696f8f50a9164288ea0759cba7214e80b3948a030ba4b35234e4c4f9b70d",
+          "psnr": 69.20290330515779,
+          "ssim": 0.9998913417550384,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1002,
+          "private_key_sha256": "c4a8d34652b65461cf5bb80d21501365401013e9b79fab9837ee689901dce9c0",
+          "ciphertext_sha256": "edfe64137c24ebe19466230eb30412d225e68e759792962619f4254ba29edb4b",
+          "psnr": 69.0446577041014,
+          "ssim": 0.9999012076306352,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1003,
+          "private_key_sha256": "48c65f1a9d7d847c55a2c1c97b1f4890bbccc11a4b6c44b8fed0054fdd81685d",
+          "ciphertext_sha256": "087d100f1b046e14813c0f640caa8bf60cfc0df6949a4393a9aafe1847ba792c",
+          "psnr": 68.91572965158178,
+          "ssim": 0.9999027318155034,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1004,
+          "private_key_sha256": "c0e6452ee389c749e7b9fe43a67dcb3b3d85ebbe7765a202ab634f934ab3b4b9",
+          "ciphertext_sha256": "6f36eb62e90003db30b26b5b4f1f849fdd5be2d1c5c1b48c2accce9c7d3ae30c",
+          "psnr": 69.89078854521188,
+          "ssim": 0.9999076157881682,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1005,
+          "private_key_sha256": "43d38fad752df3bbc9c25f42abb8600f1e714b6bace59b78d18c8b9eb2b6bff6",
+          "ciphertext_sha256": "90682ad6ab0cbc6a810a9ce49d3c9d3a723fede0fedef02f83e5525cd0e6898b",
+          "psnr": 69.29722565624364,
+          "ssim": 0.9999164111424451,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1006,
+          "private_key_sha256": "5d0d7c17e7b96c4e3c9c9473c9285885f16877a67765bf534b3f9fca7c2d34e5",
+          "ciphertext_sha256": "2b8408c099ea0200db097c3e15210b274d7a8272df2f5415da8361fd464318e4",
+          "psnr": 68.97166531668641,
+          "ssim": 0.99989776652593,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1007,
+          "private_key_sha256": "256c4daf1b0d8a99ede8de7392bbe546ffe00b0d72ed7802238307701c68f096",
+          "ciphertext_sha256": "555d82a1b674c57e7f1599a4794319a117930e050a2e13017af40abfb4430001",
+          "psnr": 68.8137226448541,
+          "ssim": 0.9998865283002902,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1008,
+          "private_key_sha256": "9d90ef4157284abb961e358d0a4a9168e6c283b318007721cf0df2746d16d223",
+          "ciphertext_sha256": "d00dc5b445571f7ae72684d3d99d8b7e52010da9d232786d6357770a9fc85cd6",
+          "psnr": 69.28856574346591,
+          "ssim": 0.9999028894544036,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1009,
+          "private_key_sha256": "26976f76b64c6229f71d4663c0c69f8337e9c8b67e6d94bf96cfe40e03f8e414",
+          "ciphertext_sha256": "dc330fd2da306727a577b4c2912e5e54e98114a6cf4986c2752c4008268f4936",
+          "psnr": 69.48319054116023,
+          "ssim": 0.9999123201917178,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1010,
+          "private_key_sha256": "e63ea8cec3b9e4827dae5d79e57d83a7b55d627b9d0843e239d688ea24207587",
+          "ciphertext_sha256": "d8d0eaa02bcb3dc035229f9bd074df777d9ecc1dd1d219864e6be59937273ddd",
+          "psnr": 69.03648659196561,
+          "ssim": 0.9998943970784232,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1011,
+          "private_key_sha256": "47daa98bbeaaee0c4a93d2a3fa56e5baea53c82b45300999759bb281c14c8953",
+          "ciphertext_sha256": "197ec66dc2622145333d61df41b1e17b92d2fef5e75e7638510fdfb4c379358c",
+          "psnr": 68.34375701809185,
+          "ssim": 0.9998879255984594,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1012,
+          "private_key_sha256": "dda3a4e36e9d8d1181f1a94cf6ec3a396e0413cd19d599d212920004efca7520",
+          "ciphertext_sha256": "a5a54ef160f70c4fac8f92421840bef30b778b257453bbe75c50f7cdab2155ff",
+          "psnr": 68.95561004953223,
+          "ssim": 0.9998940407875049,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1013,
+          "private_key_sha256": "a7607da448564f78d3ae66dc47d60dbb5e3f09932c1a8e7218dfa9cc9696cbe0",
+          "ciphertext_sha256": "8f93843513df7d9bc5b0259de8e6f2afde8616017a8e5053a8019c0be2df27e4",
+          "psnr": 69.89078854521188,
+          "ssim": 0.999920851491177,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1014,
+          "private_key_sha256": "f26455dcb2a643021a278def616187d7933184faa2500043597186d817dd81a0",
+          "ciphertext_sha256": "533a39394408e001de039f55c69f517d02bd9489486280ad25f11b574af0dbca",
+          "psnr": 68.79051896640263,
+          "ssim": 0.9998941338836977,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1015,
+          "private_key_sha256": "52ee803974dce90350e6de833fe5ad04825dc084c9977dd0569f895676b91cdc",
+          "ciphertext_sha256": "1d3b4f098ca9f0f3d061965985a5e33b82b5ea7196e9b4d43ae73d55fc22c1bf",
+          "psnr": 69.76347777716266,
+          "ssim": 0.9999093004795206,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1016,
+          "private_key_sha256": "1fab174f2147b3bb984837a24aa88f555a1829bf52e3d2d8d1195a3289211b58",
+          "ciphertext_sha256": "3d74926e7271871a6df4f0138c48640e0e2b888a3028e17c5e7f7bd7dc443902",
+          "psnr": 69.93072395138243,
+          "ssim": 0.9999203550364092,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1017,
+          "private_key_sha256": "95b0af437995c5397f6b2e382878c116e92e35bbd8e092847baac08aa0633c3e",
+          "ciphertext_sha256": "471c12386f3eabbfe73b66040fa6bed652d94a3caf5d35decd33be5c20ea8b74",
+          "psnr": 69.00395501798839,
+          "ssim": 0.9998849285115962,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1018,
+          "private_key_sha256": "a6d1b5b22f28f37e73f2d71f0c7fc3aa434bb09f13e0e2ea7ab76d017caa66a2",
+          "ciphertext_sha256": "b86af84e6931978e4c9e87d3a40436e9232a30ab9ee5d784190e573d62899c53",
+          "psnr": 69.46513253252759,
+          "ssim": 0.9999139898164037,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1019,
+          "private_key_sha256": "ddf1f810ef5ef82b8200ae1aa778186b815c5e510433427d6346f82401ee43aa",
+          "ciphertext_sha256": "4ebd5095ff65db44980a6889d3da575ff51302e5aab5a81557f4365e5f78ddb3",
+          "psnr": 69.17753062450419,
+          "ssim": 0.9998912684436879,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1020,
+          "private_key_sha256": "09676d9775e6ce92426cbcdfd75784100f66f4b1109c1c44c9915ae67f34b3e5",
+          "ciphertext_sha256": "4e13c1335d6fd0427685e5da49fc2bad4a53064567028ea3a595ceda3a8cef1a",
+          "psnr": 69.76347777716266,
+          "ssim": 0.9999104223777265,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1021,
+          "private_key_sha256": "48e90a41a6ac2310f1fde44cd25a63cde6fa3c66b04ceae61c9211062e3bc70f",
+          "ciphertext_sha256": "a83f0dd5ecab476ca1a2df4ffe004b894b2795da064d631940331be8f5c42c7b",
+          "psnr": 69.47415215117778,
+          "ssim": 0.9999024639008134,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1022,
+          "private_key_sha256": "a006fce626b1fdffd6f65670ecabe2e01f32f4f8c6973cf7bcb401bcb2cf0c5a",
+          "ciphertext_sha256": "8228d19618fee1ecdd298160bd3eb82112bbbca35dcda157d738b6a1f55a1839",
+          "psnr": 69.0446577041014,
+          "ssim": 0.9998904613836692,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1023,
+          "private_key_sha256": "65755814c0bb3340e6439f5914c9a3ede923fc448af1c2834a268f1f7ded2083",
+          "ciphertext_sha256": "75fcface76bd22252d8679fdd9288dacbdfac7f4d5d0e58439efa4a98894f564",
+          "psnr": 68.6314744437921,
+          "ssim": 0.9998879935860533,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1024,
+          "private_key_sha256": "3b336cce57517cd4e30f36830234a3da83570939225fe2d8fcf4d0498a54e269",
+          "ciphertext_sha256": "06f882c99fce0a1960a0e0e97d5f35ad9f8f3fc64222c5648c0f1d64ff377162",
+          "psnr": 69.41140469488899,
+          "ssim": 0.9999077070129422,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1025,
+          "private_key_sha256": "e6229756129301d2402a269e7ecf5361f96fbc37c5aa45c82069cfaadeba8b7c",
+          "ciphertext_sha256": "c782158e79f1f63a470def76be0fb88c2d4e5bd42ccfc494ed154b7833d09223",
+          "psnr": 69.32330948731891,
+          "ssim": 0.9999041101215443,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1026,
+          "private_key_sha256": "eedb84eb80f8fc60c65f715b65b64bf0720a8e80e790848e345aa87cc3275d5f",
+          "ciphertext_sha256": "59acff11340ff21b7476351d648d0d91828d54a3fe0fdeefac3d22b0088052ea",
+          "psnr": 68.89987947041517,
+          "ssim": 0.9998885050154026,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1027,
+          "private_key_sha256": "7dcc9cf7062fbee58c250086e516b46c9a9572d7bb9a06a14cf6bf1d89344abc",
+          "ciphertext_sha256": "3569e29fad0474656305d25b691b347ef6a3d5365771b5c44ebdc2fa833de97e",
+          "psnr": 69.2369657920769,
+          "ssim": 0.9999187718837746,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1028,
+          "private_key_sha256": "f88ee548c578519d66a609aef48111de5690f0e97b611bf90a9b7157646e22ca",
+          "ciphertext_sha256": "f77cbdde5e865fa2d3e740fcb0be6007a61783839e603a776d089662f866c661",
+          "psnr": 69.34078615001413,
+          "ssim": 0.9999034371506551,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1029,
+          "private_key_sha256": "d2fef0684b091d4b81b30dc8a0062112999b38a01e357f63c85fe29c105fcd21",
+          "ciphertext_sha256": "46e59dfcb266cbb0218ccfaa3a112af42c68e8406a5eddc21452cf03c8622887",
+          "psnr": 69.81200280510679,
+          "ssim": 0.9999138899120004,
+          "detection_rate": 1.0
+        }
+      ]
+    },
+    {
+      "domain": "documents",
+      "filename": "001.png",
+      "embedding_mode": "classical_frequency",
+      "n_runs": 30,
+      "psnr_stats": {
+        "mean": 48.03835721395062,
+        "sd": 0.2577047762174827,
+        "min": 47.67112851286497,
+        "max": 48.70542486525886
+      },
+      "ssim_stats": {
+        "mean": 0.9919853133580752,
+        "sd": 0.000517925909843089,
+        "min": 0.9911632930268727,
+        "max": 0.993064708557117
+      },
+      "detection_rate_stats": {
+        "mean": 0.9697916666666667,
+        "sd": 0.016885240613468102,
+        "min": 0.9375,
+        "max": 1.0
+      },
+      "locked": {
+        "psnr": 48.25680013233645,
+        "ssim": 0.992495968644285
+      },
+      "snapshot": {
+        "psnr": 47.739805689898915,
+        "detection_rate": 0.984375
+      },
+      "runs": [
+        {
+          "seed": 1000,
+          "private_key_sha256": "6b0319c74ba9ddcce4610359251428d9cdfb760190396be437d0bc0310596dd4",
+          "ciphertext_sha256": "77f910ffd73f6d2634c6c99dc0f2550d8e7a66e3ffb67341150948214edf0da5",
+          "psnr": 48.09174903553976,
+          "ssim": 0.9921129320216809,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1001,
+          "private_key_sha256": "973e29e676daafacfd6da2c718d150810449567a84da23eb71a697d0186bc4a7",
+          "ciphertext_sha256": "c7a2ca061c27615ea25bad11a21f65218893718d7f2e1e9de2f8a06d75bd08f0",
+          "psnr": 47.8443743535884,
+          "ssim": 0.9914750533872265,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1002,
+          "private_key_sha256": "dd9e11b31dd19343c6a9e227f375d8e488080c8fca8d5357353053b89da21dae",
+          "ciphertext_sha256": "84d691a64a5699e7ae49be34f42db13448cf429cc2d53d51fc85f36ec4d93f51",
+          "psnr": 47.9360351885193,
+          "ssim": 0.9917140390978777,
+          "detection_rate": 0.953125
+        },
+        {
+          "seed": 1003,
+          "private_key_sha256": "f7002cd830d023c71602ddf2efa94050a3c099f0b7bb4a84991eee5c2b2f434d",
+          "ciphertext_sha256": "641d72e6d9c5e2eff9a46d1a8376f034ef186daa41c1163276a8ed3759427479",
+          "psnr": 48.3821356584545,
+          "ssim": 0.9926498563145127,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1004,
+          "private_key_sha256": "17ad79268cdeaf17c8f1b9ff7774ef476e1744ff0ef863ff4aadfac01fdb8097",
+          "ciphertext_sha256": "8af8a27fc36982903a4b59f520cce9b40904c03471eb59a648b477372f13a99c",
+          "psnr": 48.19139575185268,
+          "ssim": 0.9924038580707976,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1005,
+          "private_key_sha256": "f4d9c3f1645276b02a2cc30557c2a8929a0770526170f9247297d2443caa8b92",
+          "ciphertext_sha256": "37c8bd981700849c31a273ea3c13c55083818a5b9a50f9a4e16dff754a78bed9",
+          "psnr": 48.08971359302682,
+          "ssim": 0.9921526813601353,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1006,
+          "private_key_sha256": "cb08bc675962d214ffef9dfa24c38df6465364949789dd3ea0112259ad7885f6",
+          "ciphertext_sha256": "9ca9a64c62c4033a2cc5a3dde9804c9b737da79790a4de46dea41ed6a4c2e7d7",
+          "psnr": 48.12596873118422,
+          "ssim": 0.9922203226777149,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1007,
+          "private_key_sha256": "c8e864b332538634f00d25e27269ba139c7ee16cd86f680e92cdd402fe098c88",
+          "ciphertext_sha256": "f09a6747db8042c52e552d4aae8ce1c3c0fc6ff9cf24d5eb990dff41538dfc46",
+          "psnr": 47.94148772510373,
+          "ssim": 0.9918844766822138,
+          "detection_rate": 0.953125
+        },
+        {
+          "seed": 1008,
+          "private_key_sha256": "aaf34e7879c6744cac13ac6d4c7292aefdded8d5c01db0d7f650442776d63ef1",
+          "ciphertext_sha256": "73f1b1cafa432b6f80157c07ea542efa2e112dbdd64ea52c1014a79adde02b08",
+          "psnr": 47.733814126338984,
+          "ssim": 0.9913559443230878,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1009,
+          "private_key_sha256": "0feef62635efeb6d45e9dc0d2539287646ee8ea1948e7e57a5c865d02eb691ee",
+          "ciphertext_sha256": "b3d3ae30c5a42a5e05f7efe2354c9c15ca3ac24ce6f6557af8e6681c9a3665ee",
+          "psnr": 48.27765686582702,
+          "ssim": 0.9924835332730431,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1010,
+          "private_key_sha256": "464754af73e9e29aa847f5be5cf91e177ffdc89bd7320cc8f88d2582cbc7ecab",
+          "ciphertext_sha256": "26463495433ebb235836b78f5960228b21767b924729007bfda3ed6df2d0562b",
+          "psnr": 48.08938538517022,
+          "ssim": 0.9922169949898055,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1011,
+          "private_key_sha256": "bff12ee12bf8e445a664e71d7383ba10ce0ed6058dbcc7e75ddae49eda0057a7",
+          "ciphertext_sha256": "9075bb7f39b7be1efcf13d5e633bb985a560716fb6c09e25f04701ae9e797b6f",
+          "psnr": 48.368185056568606,
+          "ssim": 0.9926268769256955,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1012,
+          "private_key_sha256": "fd9e02661726b4ebdceb73fe219f8360002449c69699e435082c401387478df7",
+          "ciphertext_sha256": "f3d49ecd14ae53c4b55a6410951416124e328f8f74bb7ddcf11e88d2b1043086",
+          "psnr": 47.74944583634151,
+          "ssim": 0.9913785445878899,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1013,
+          "private_key_sha256": "51a14936e5d8f5556503e837c44e031703af76e1731672eebdc3308c07a1afa5",
+          "ciphertext_sha256": "cd823b2dd398c42bdee86801019875ee4511991f967adddd6c86f64f0f09570e",
+          "psnr": 47.67112851286497,
+          "ssim": 0.9911632930268727,
+          "detection_rate": 0.953125
+        },
+        {
+          "seed": 1014,
+          "private_key_sha256": "63868020fac75a9d4bb36e361492252c1b458819795a9da3e43063e48422e129",
+          "ciphertext_sha256": "ec5a48080fde40ff27ca1e4db69073d13b57f507fae23d0b841f901d505d0750",
+          "psnr": 47.94345485409448,
+          "ssim": 0.9918017693059399,
+          "detection_rate": 0.953125
+        },
+        {
+          "seed": 1015,
+          "private_key_sha256": "4e62b9822fc3341341c73e8b6149d40363c99c84683c2e7fa7bbbee6911d832e",
+          "ciphertext_sha256": "93e809bfa159e142cea365eff92a2a6b513b005f353bd0cb500561a70485e4c5",
+          "psnr": 48.33409358907594,
+          "ssim": 0.9924866041181416,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1016,
+          "private_key_sha256": "445006f0c0f8c01b03ac2f4fced707e4077ff4f0a1c197e85591fa01ed00b168",
+          "ciphertext_sha256": "fa0de5ec88541bacc0c5ce09a8f247e3d2d7ac3fbb811e625cb11c57252cb1e4",
+          "psnr": 47.725536381281984,
+          "ssim": 0.9913074837030673,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1017,
+          "private_key_sha256": "a7404c8fd0a09531b60e3afe61e36d54408759378a79ca3d060f6e0009c28749",
+          "ciphertext_sha256": "c3cf6e2ddf62687a6b0fb00274e542064adc525257ab4f5d31b4c0ee1f75c909",
+          "psnr": 47.75789095179191,
+          "ssim": 0.9913715335270902,
+          "detection_rate": 0.9375
+        },
+        {
+          "seed": 1018,
+          "private_key_sha256": "6e26822c90294b58d8902e226ba90b7a60669967c921d52c3a4b9af0cabc74d3",
+          "ciphertext_sha256": "996ace9ba10cb34fd87bd0c03faa30bc7e956768a1b3b9e8162fcdf3608d3861",
+          "psnr": 47.99632869401404,
+          "ssim": 0.9918931822883916,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1019,
+          "private_key_sha256": "7a4fddb762661dd528b07211513343bd3f7b6c20200978dd8a2c3c18f55ce147",
+          "ciphertext_sha256": "a354da04a068289744abb9797393c43bc976489d30768fa3e9311bbff7fb9b70",
+          "psnr": 48.473098880126734,
+          "ssim": 0.9929086030073385,
+          "detection_rate": 0.953125
+        },
+        {
+          "seed": 1020,
+          "private_key_sha256": "2feaf57f1eb19a565d5b9fd6b158550b6b2d8363071c5179838d156146d2bf8d",
+          "ciphertext_sha256": "b829e13e66a00eb1e1df9494fbe0305ad205140e5ec9547cd4951dc2352c3c3c",
+          "psnr": 47.81038650740963,
+          "ssim": 0.9916696337296816,
+          "detection_rate": 1.0
+        },
+        {
+          "seed": 1021,
+          "private_key_sha256": "b0586c846788060d162cf8b65d5102e35a40c7a84676a170b2d5145576b01a4b",
+          "ciphertext_sha256": "9971409f6bbdd72ade00959f0ff0e5124ea8ed53595d2b2dac0c8f0f5fb41f43",
+          "psnr": 47.830623593333414,
+          "ssim": 0.9916175010100458,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1022,
+          "private_key_sha256": "9278b77f2e12f2f986d67d75de28c3e19db1a3b6092531ad41a29c219c2e06dd",
+          "ciphertext_sha256": "51840b1067c08f91b9ce595104af899051861309d904c456d0b0b09ee964d409",
+          "psnr": 47.79477963751294,
+          "ssim": 0.9914101707371366,
+          "detection_rate": 0.9375
+        },
+        {
+          "seed": 1023,
+          "private_key_sha256": "e19935020e1ab5dccefd75b19d1e79e3034ac25ef9ec942dcd3388d56b3a4625",
+          "ciphertext_sha256": "714f230bde1c63cd5b69255d58f0c5c760685204cfa68cfb657f7f78d1644204",
+          "psnr": 47.89153056737172,
+          "ssim": 0.9917594594162424,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1024,
+          "private_key_sha256": "41b5332c8e64fabc9e8d744fef7f354e7fb7f328985f1081762c0ab3ab893479",
+          "ciphertext_sha256": "3abe557ac2cb693651d4732953ecbd6aa6a6e10132b6f2101680b5a7bb66da5f",
+          "psnr": 48.70542486525886,
+          "ssim": 0.993064708557117,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1025,
+          "private_key_sha256": "12f9609952a93735c7d09b0076693a12369035cd4028006ba1f181170c493664",
+          "ciphertext_sha256": "7cd963171ceeb0ec03d86da74563fb62db5d35b096511dbd7128656ecd450495",
+          "psnr": 47.97492283683081,
+          "ssim": 0.9918766996818564,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1026,
+          "private_key_sha256": "22b7ae88bcb126e29b28dd71d85e7950cf5f25ee22d4cc6a72835a30426ea191",
+          "ciphertext_sha256": "d3339c537ff6397f49dfb66db70eb74d41f5419e2abdde75d186bd027a825fe9",
+          "psnr": 47.957186090278334,
+          "ssim": 0.991802543434214,
+          "detection_rate": 0.984375
+        },
+        {
+          "seed": 1027,
+          "private_key_sha256": "b7e6584842f697252dae01a2b6602a6d0dac101bdcb226229466c7b0c62de308",
+          "ciphertext_sha256": "2a797e53e86cfdfd3e3579ee912c61181a48144fded2cdf08d1da6ad8831894f",
+          "psnr": 47.90579044282652,
+          "ssim": 0.9916889908350606,
+          "detection_rate": 0.96875
+        },
+        {
+          "seed": 1028,
+          "private_key_sha256": "05ecffba89a7d9594d20be3b6d86cd3b68dc9c5ca3cec6ae975ad883bc0a3ae7",
+          "ciphertext_sha256": "0c0f42a6767cb0d6a2ad534cf037727bf35e4dfc5cdbd4cff073190ec8d7d6c0",
+          "psnr": 48.331524928835535,
+          "ssim": 0.9927215892338944,
+          "detection_rate": 0.953125
+        },
+        {
+          "seed": 1029,
+          "private_key_sha256": "16de0eb98cca7bb8118e5e0f68e629273d9d6ef5cffd10cdd2278f0145e100a5",
+          "ciphertext_sha256": "5e1aa88db9b0987f949b2a16a828abba712a3f4f94c3949823280d0dc7922ff2",
+          "psnr": 48.22566777809502,
+          "ssim": 0.992340521418479,
+          "detection_rate": 0.953125
+        }
+      ]
+    }
+  ],
+  "_metadata": {
+    "code_fingerprint": "5edee57dd849f6a5c44fea2d6dfee3b1d77cd48c8492aee9f7816f4f149f0716",
+    "utc_timestamp": "2026-12-13T08:33:26.184938+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 1000,
+    "mode": "classical_spatial+classical_frequency"
+  }
+}

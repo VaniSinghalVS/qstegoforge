@@ -1,0 +1,220 @@
+{
+  "library_versions": {
+    "kyber-py": "1.2.0",
+    "dilithium-py": "1.5.1",
+    "pycryptodome": "4.7.0",
+    "cryptography": "51.0.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4"
+  },
+  "seeding_mechanism": "qsf2.crypto uses ML_KEM_512.key_derive, ML_KEM_512._encaps_internal, ML_DSA_44.key_derive, and ML_DSA_44._sign_internal with SHAKE-256-derived tokens when an integer seed is supplied, without mutating process-wide set_drbg_seed state; OS randomness is used when seed=None.",
+  "seeds": {
+    "master_seed": 100,
+    "size_check": {
+      "kem_keygen": 1000,
+      "kem_encaps": 1001,
+      "sig_keygen": 1002,
+      "sig_sign": 1003
+    },
+    "timing_kem_keygen_range": [
+      2000,
+      2099
+    ],
+    "timing_kem_encaps_range": [
+      3000,
+      3099
+    ],
+    "timing_sig_keygen_range": [
+      4000,
+      4099
+    ],
+    "timing_sig_sign_range": [
+      5000,
+      5099
+    ],
+    "digest_invariance_rng_seed": 12345,
+    "wrong_key_decryption": {
+      "image_seed": 54321,
+      "ek_seed": 42,
+      "right_encaps_seed": 43,
+      "wrong_encaps_seeds_range": [
+        1000,
+        1049
+      ]
+    },
+    "permutation_uniformity": {
+      "ek_seed": 6000,
+      "encaps_seed": 6001
+    }
+  },
+  "ml_kem_512_sizes": {
+    "ek_bytes": 800,
+    "dk_bytes": 1632,
+    "ct_bytes": 768,
+    "K_bytes": 32
+  },
+  "ml_dsa_44_sizes": {
+    "pk_bytes": 1312,
+    "sk_bytes": 2560,
+    "signature_bytes": 2420
+  },
+  "timings_ms": {
+    "cpu_name": "12th Gen Intel(R) Core(TM) i5-12500H",
+    "repetitions": 100,
+    "kem_keygen": {
+      "mean_ms": 1.9479899998987094,
+      "sd_ms": 0.38830011452101654,
+      "min_ms": 1.755800003593322,
+      "max_ms": 3.7995000020600855
+    },
+    "kem_encaps": {
+      "mean_ms": 2.7394230005302234,
+      "sd_ms": 0.5462442250400713,
+      "min_ms": 2.5154999966616742,
+      "max_ms": 5.894299996725749
+    },
+    "kem_decaps": {
+      "mean_ms": 3.8156610001897207,
+      "sd_ms": 0.6640233715324404,
+      "min_ms": 3.556900002877228,
+      "max_ms": 8.352100005140528
+    },
+    "sig_keygen": {
+      "mean_ms": 5.9683619999850634,
+      "sd_ms": 1.1333061103221203,
+      "min_ms": 5.46780000149738,
+      "max_ms": 11.986400000751019
+    },
+    "sig_sign": {
+      "mean_ms": 36.07258900010493,
+      "sd_ms": 24.403215775347718,
+      "min_ms": 14.015499997185543,
+      "max_ms": 111.26840000360971
+    },
+    "sig_verify": {
+      "mean_ms": 7.248281000283896,
+      "sd_ms": 1.4079629903678852,
+      "min_ms": 6.557599997904617,
+      "max_ms": 14.196999996784143
+    }
+  },
+  "digest_invariance": {
+    "seed": 12345,
+    "trials": 200,
+    "lsb_global_unchanged": 200,
+    "lsb_all_blocks_unchanged": 200,
+    "msb_global_changed": 200,
+    "msb_target_block_changed": 200,
+    "msb_other_blocks_unchanged": 200
+  },
+  "wrong_key_decryption": {
+    "image_seed": 54321,
+    "ek_seed": 42,
+    "right_encaps_seed": 43,
+    "wrong_encaps_seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036,
+      1037,
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1048,
+      1049
+    ],
+    "n_wrong_keys": 50,
+    "mean_bit_accuracy": 0.5003598484848486,
+    "sd_bit_accuracy": 0.00469298954169426
+  },
+  "permutation_uniformity": {
+    "n": 16,
+    "trials": 20000,
+    "ek_seed": 6000,
+    "encaps_seed": 6001,
+    "expected_count_per_position": 1250.0,
+    "element_0_position_counts": [
+      1259,
+      1290,
+      1243,
+      1261,
+      1180,
+      1239,
+      1270,
+      1255,
+      1282,
+      1212,
+      1218,
+      1289,
+      1281,
+      1242,
+      1244,
+      1235
+    ],
+    "chi2_statistic": 10.8768,
+    "p_value": 0.7612779099408628
+  },
+  "_metadata": {
+    "code_fingerprint": "9b89f9c8f212d77d214ddc2b8714bfdd8d8bf4edcfe6b9dda6e8dbb7bbb6882b",
+    "utc_timestamp": "2026-12-13T08:54:00.173212+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 100,
+    "mode": "phase1"
+  }
+}
