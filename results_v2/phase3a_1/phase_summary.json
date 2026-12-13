@@ -1,0 +1,127 @@
+{
+  "phase": "3a.1",
+  "status": "completed",
+  "benchmark_json": "results_v2/phase3a_1/benchmark.json",
+  "n_localized_cases": 7000,
+  "n_clean_verifications": 1000,
+  "n_control_cases": 450,
+  "timing": {
+    "embed_n": 1000,
+    "embed_mean_ms": 81.4204766000912,
+    "embed_sd_ms": 11.161128588664258,
+    "verify_n": 8450,
+    "verify_mean_ms": 54.460577479282605,
+    "verify_sd_ms": 24.66238100412279
+  },
+  "clean_verification": {
+    "n_images": 50,
+    "n_seeds_per_image": 20,
+    "n_verifications": 1000,
+    "false_positive_global": {
+      "k": 0,
+      "n": 1000,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0038267584855551234
+    },
+    "false_positive_strict": {
+      "k": 0,
+      "n": 1000,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0038267584855551234
+    },
+    "total_flagged_blocks": 0
+  },
+  "extra_flag_totals": {
+    "class_i": 1480,
+    "class_ii": 0,
+    "class_iii": 0
+  },
+  "overall_gt_content": {
+    "n_cases": 7000,
+    "n_empty_gt": 63,
+    "n_nonempty_gt": 6937,
+    "detection_rate": {
+      "k": 6937,
+      "n": 6937,
+      "rate": 1.0,
+      "ci_low": 0.9994465427796492,
+      "ci_high": 1.0
+    },
+    "false_accept_rate": {
+      "k": 0,
+      "n": 6937,
+      "rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.000553457220350747
+    },
+    "exact_equality_rate": {
+      "k": 6742,
+      "n": 6937,
+      "rate": 0.9718898659362837,
+      "ci_low": 0.9677314349872936,
+      "ci_high": 0.9755259551782482
+    },
+    "mean_block_precision": 0.9916242255826847,
+    "mean_block_recall": 1.0,
+    "mean_block_f1": 0.9945823025570096,
+    "mean_block_iou": 0.9916242255826847,
+    "mean_pixel_iou": 0.4196210460396279,
+    "mean_resolution_bound_iou": 0.42214680765535895
+  },
+  "overall_gt_pixel": {
+    "n_cases": 7000,
+    "n_empty_gt": 0,
+    "n_nonempty_gt": 7000,
+    "detection_rate": {
+      "k": 6984,
+      "n": 7000,
+      "rate": 0.9977142857142857,
+      "ci_low": 0.9962900738268041,
+      "ci_high": 0.9985925260961914
+    },
+    "false_accept_rate": {
+      "k": 16,
+      "n": 7000,
+      "rate": 0.002285714285714286,
+      "ci_low": 0.0014074739038085061,
+      "ci_high": 0.0037099261731956793
+    },
+    "exact_equality_rate": {
+      "k": 6867,
+      "n": 7000,
+      "rate": 0.981,
+      "ci_low": 0.9775279583146729,
+      "ci_high": 0.9839444050437446
+    },
+    "mean_block_precision": 1.0,
+    "mean_block_recall": 0.9977858265757802,
+    "mean_block_f1": 0.9987654314029062,
+    "mean_block_iou": 0.9977858265757802,
+    "lsb_only_miss_count": 179,
+    "gt_pixel_blocks_total": 82398,
+    "lsb_only_miss_fraction": 0.0021723828248258453
+  },
+  "_metadata": {
+    "code_fingerprint": "3a1fcacc4f354e51a1ecff7d96d72f77ac89d3872a89f4ce2d66efec04fd3cb1",
+    "utc_timestamp": "2026-12-13T12:36:56.592396+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 3100,
+    "mode": "classical"
+  }
+}

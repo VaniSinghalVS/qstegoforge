@@ -3,12 +3,12 @@ import random
 from pathlib import Path
 from PIL import Image
 
-ROOT = Path(r"D:\VIT\DWS project\qstegoforge")
+import config
 
-COCO_DIR = ROOT / r"raw_datasets\coco\val2017"
-ANNOTATIONS = ROOT / r"raw_datasets\coco\annotations\instances_val2017.json"
+COCO_DIR = Path(config.COCO_RAW_DIR)
+ANNOTATIONS = Path(config.COCO_ANNOTATIONS_FILE)
 
-OUTPUT = ROOT / r"datasets\coco"
+OUTPUT = Path(config.DATASETS_DIR) / "coco"
 OUTPUT.mkdir(exist_ok=True)
 
 # Clear existing files

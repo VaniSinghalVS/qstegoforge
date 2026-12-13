@@ -4,13 +4,13 @@ import random
 from pathlib import Path
 from PIL import Image
 
-ROOT = Path(r"D:\VIT\DWS project\qstegoforge")
+import config
 
-CELEBA_DIR = ROOT / r"raw_datasets\celeba\celeba_hq_256"
-COCO_DIR = ROOT / r"raw_datasets\coco\val2017"
-IAM_DIR = ROOT / r"raw_datasets\iam\iam_words"
+CELEBA_DIR = Path(config.CELEBA_RAW_DIR)
+COCO_DIR = Path(config.COCO_RAW_DIR)
+IAM_DIR = Path(config.IAM_RAW_DIR)
 
-OUTPUT = ROOT / "datasets"
+OUTPUT = Path(config.DATASETS_DIR)
 
 OUTPUT.mkdir(exist_ok=True)
 

@@ -21,7 +21,6 @@ from qsf2.crypto import (
     kem_decaps,
     kem_encaps,
 )
-from qsf2.quantum import embed_block_neqr, roundtrip_block_neqr
 
 BLOCKS_PER_SIDE = IMG // BLOCK  # 16x16 grid of 16x16 blocks, row-major
 
@@ -116,7 +115,11 @@ def embed(
     cipher_bits = encrypt_payload(payload_bits, K)
 
     watermarked = src.copy()
-    quantum_stats: list[dict[str, Any]] | None = [] if mode == "quantum" else None
+    quantum_stats: list[dict[str, Any]] | None = None
+    if mode == "quantum":
+        from qsf2.quantum import embed_block_neqr
+
+        quantum_stats = []
 
     for by in range(BLOCKS_PER_SIDE):
         y0, y1 = by * BLOCK, (by + 1) * BLOCK
@@ -168,6 +171,8 @@ def verify(
 
     quantum_stats: list[dict[str, Any]] | None = None
     if mode == "quantum":
+        from qsf2.quantum import roundtrip_block_neqr
+
         decoded_img = np.zeros_like(rx)
         quantum_stats = []
         for by in range(BLOCKS_PER_SIDE):

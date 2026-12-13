@@ -1,0 +1,39 @@
+{
+  "phase": "3b",
+  "status": "tooling_complete_awaiting_user_diffusion_run",
+  "files_created": {
+    "phase3b/__init__.py": "25a69256226d4eaf713fb5d682c9a42d14238af5d4a6497121243c4c1da36724",
+    "phase3b/generate_edits.py": "7eb44920ca874401fdf400c31e311f8fb7e6be256874414288a979eaf152c2a6",
+    "phase3b/ingest_edits.py": "57e38088817017c5958a7503c09081dd7c18f587b300bda24da9649232b42a9c",
+    "phase3b/composite.py": "26b9f53becbf76ef597341527d63f9c6a558fb722709c3f261bbb9680d89b7c6",
+    "tests_v2/test_diffusion_tools.py": "def788f00f39ecf37307b6c875a4c45a3593faa8a69af05588acfc3450d86b3c"
+  },
+  "stub_limit_4_verified": true,
+  "allowed_non_stdlib_imports": [
+    "PIL",
+    "diffusers",
+    "numpy",
+    "torch"
+  ],
+  "_metadata": {
+    "code_fingerprint": "533938518f5f9d01be2097635acf7bfde0128246ed389aa90a23c8756c184b9c",
+    "utc_timestamp": "2026-12-13T13:02:54.622050+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 5100,
+    "mode": "stub"
+  }
+}

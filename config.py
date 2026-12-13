@@ -7,6 +7,12 @@ WATERMARKED_DIR = os.path.join(BASE_DIR, "data", "watermarked")
 TAMPERED_DIR    = os.path.join(BASE_DIR, "data", "tampered")
 METRICS_DIR     = os.path.join(BASE_DIR, "results", "metrics")
 VIZ_DIR         = os.path.join(BASE_DIR, "results", "visualizations")
+RAW_DATASETS_DIR      = os.path.join(BASE_DIR, "raw_datasets")
+DATASETS_DIR          = os.path.join(BASE_DIR, "datasets")
+CELEBA_RAW_DIR        = os.path.join(RAW_DATASETS_DIR, "celeba", "celeba_hq_256")
+COCO_RAW_DIR          = os.path.join(RAW_DATASETS_DIR, "coco", "val2017")
+COCO_ANNOTATIONS_FILE = os.path.join(RAW_DATASETS_DIR, "coco", "annotations", "instances_val2017.json")
+IAM_RAW_DIR           = os.path.join(RAW_DATASETS_DIR, "iam", "iam_words")
 
 # ── Image settings ─────────────────────────────────────────────────────
 IMAGE_SIZE           = (64, 64)
