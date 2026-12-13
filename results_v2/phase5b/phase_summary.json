@@ -1,0 +1,1057 @@
+{
+  "phase": "5b",
+  "status": "completed",
+  "immutable_qsf2_hashes": {
+    "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+    "qsf2/scheme.py": "37efc7ef3a76261eeb5d4c742de4187f81c024fb965cabb618a35b13f7e63dcd",
+    "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b",
+    "qsf2/attacks.py": "2ab84909a86220bc2e0263411384cb84ed16a6d9164da1e2c2326d310bb54242",
+    "qsf2/metrics.py": "02c8a2e2f00a1a2b3c05fadf4ab51ed7ec06cfa115e7e39ae65224cbe1a1e252",
+    "qsf2/hybrid.py": "2cd47421458d379f7500d3d8532d0bd2c7d2b7d62a162ba7a000d61bcd69ade5",
+    "qsf2/hybrid_a2.py": "ed719cbb09111dddabb5821a32915a93ff817666bb07a3ef62ca5bc1fde5bd33",
+    "qsf2/baselines.py": "085950fb1607611583c55bb905b933cc59ce8ecec584a0060ba32b6ab4d8b647"
+  },
+  "created_files_sha256": {
+    "qsf2/sweep.py": "3e369d48c6d33e94bd060d8b44c116776a62b45d402e81bc42348639bb3964b4",
+    "phase5b/__init__.py": "b378e2c94018a14f0a116c02e13295706b96b6c82c7f91f4962e1ce5cbde2d3a",
+    "phase5b/run_sweep.py": "f1d20b0fd7d30be918941d28ae4c1b77c0a0c90d60f1039348ffa0ce8a5f29e3",
+    "tests_v2/test_sweep.py": "7d98f8aede9a133d69a9c12d6c7ee82dc89c7120b6662eee22f7b0e3a545f60f",
+    "results_v2/phase5b/sweep.json": "6c5dc1acbd3312ad0e7063bfaa0570afb1f324965dc683430905752f223b2ed2"
+  },
+  "configs": {
+    "s8_d8": {
+      "capacity": {
+        "s": 8,
+        "d": 8,
+        "n_blocks": 1024,
+        "sites_per_block": 27,
+        "total_bits": 27600,
+        "fraction_pixels_carrying_data": 0.421142578125,
+        "psnr": {
+          "mean": 54.882816598878854,
+          "sd": 0.030611476028693047,
+          "min": 54.825645342821446,
+          "max": 54.951281665957694
+        },
+        "ssim": {
+          "mean": 0.9985521781369144,
+          "sd": 0.0005188502026342059,
+          "min": 0.9977106425851555,
+          "max": 0.9998802557677764
+        },
+        "embed_ms": {
+          "mean": 48.27754600060871,
+          "sd": 16.968862771595095,
+          "min": 31.601399998180568,
+          "max": 128.215699995053
+        },
+        "verify_ms": {
+          "mean": 26.43851600092603,
+          "sd": 0.8195095681040243,
+          "min": 24.560600009863265,
+          "max": 27.97860000282526
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6137135085657917,
+        "mean_pixel_recall": 0.9955175396255299,
+        "mean_pixel_f1": 0.7433869343234369,
+        "mean_pixel_iou": 0.6118913086043192,
+        "mean_resolution_bound_iou": 0.6135361690406386
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9063058311014701,
+        "mean_pixel_iou": 0.8305708424568276,
+        "mean_resolution_bound_iou": 0.8319851488889657
+      }
+    },
+    "s8_d16": {
+      "capacity": {
+        "s": 8,
+        "d": 16,
+        "n_blocks": 1024,
+        "sites_per_block": 35,
+        "total_bits": 35792,
+        "fraction_pixels_carrying_data": 0.546142578125,
+        "psnr": {
+          "mean": 53.76459222730549,
+          "sd": 0.023360121307229646,
+          "min": 53.7073152089763,
+          "max": 53.81047559270709
+        },
+        "ssim": {
+          "mean": 0.9981497061639351,
+          "sd": 0.0006581637505565472,
+          "min": 0.9971134051410044,
+          "max": 0.9998402437416652
+        },
+        "embed_ms": {
+          "mean": 61.9688179998775,
+          "sd": 21.74498136946665,
+          "min": 37.82189999765251,
+          "max": 118.29869999201037
+        },
+        "verify_ms": {
+          "mean": 37.923677999933716,
+          "sd": 12.730166171555583,
+          "min": 28.970100000151433,
+          "max": 63.21599999500904
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6142935099782871,
+        "mean_pixel_recall": 0.9999624745629876,
+        "mean_pixel_f1": 0.7453157620602685,
+        "mean_pixel_iou": 0.6142888171423222,
+        "mean_resolution_bound_iou": 0.6140893701367898
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.907200870804916,
+        "mean_pixel_iou": 0.832127192099621,
+        "mean_resolution_bound_iou": 0.832127192099621
+      }
+    },
+    "s8_d24": {
+      "capacity": {
+        "s": 8,
+        "d": 24,
+        "n_blocks": 1024,
+        "sites_per_block": 43,
+        "total_bits": 43984,
+        "fraction_pixels_carrying_data": 0.671142578125,
+        "psnr": {
+          "mean": 52.864229571976885,
+          "sd": 0.02081439943545238,
+          "min": 52.801661905477424,
+          "max": 52.909643679147784
+        },
+        "ssim": {
+          "mean": 0.9977566608411941,
+          "sd": 0.000786033393935542,
+          "min": 0.996482916060544,
+          "max": 0.9998065342140315
+        },
+        "embed_ms": {
+          "mean": 56.96124399983091,
+          "sd": 14.255348451135562,
+          "min": 43.0320000014035,
+          "max": 121.55929999426007
+        },
+        "verify_ms": {
+          "mean": 36.43793600029312,
+          "sd": 1.299893261587433,
+          "min": 32.98759998870082,
+          "max": 39.82400000677444
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6145875632716014,
+        "mean_pixel_recall": 0.9999709831412362,
+        "mean_pixel_f1": 0.7456148140350116,
+        "mean_pixel_iou": 0.6145832786082548,
+        "mean_resolution_bound_iou": 0.6143827875312822
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9070779840423637,
+        "mean_pixel_iou": 0.8319285508991433,
+        "mean_resolution_bound_iou": 0.8319285508991433
+      }
+    },
+    "s8_d32": {
+      "capacity": {
+        "s": 8,
+        "d": 32,
+        "n_blocks": 1024,
+        "sites_per_block": 51,
+        "total_bits": 52176,
+        "fraction_pixels_carrying_data": 0.796142578125,
+        "psnr": {
+          "mean": 52.12470184085683,
+          "sd": 0.018247620664489417,
+          "min": 52.06789943455143,
+          "max": 52.16277295860789
+        },
+        "ssim": {
+          "mean": 0.9973803293070729,
+          "sd": 0.0009107313493975916,
+          "min": 0.9957350403262099,
+          "max": 0.9997682715792562
+        },
+        "embed_ms": {
+          "mean": 70.8962420001626,
+          "sd": 27.18584721009282,
+          "min": 48.062499990919605,
+          "max": 191.42590000410564
+        },
+        "verify_ms": {
+          "mean": 40.79879399883794,
+          "sd": 1.6630540412494639,
+          "min": 37.61450000456534,
+          "max": 44.04400000930764
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6148718781082254,
+        "mean_pixel_recall": 0.9999667626860158,
+        "mean_pixel_f1": 0.745884513891161,
+        "mean_pixel_iou": 0.614867666101033,
+        "mean_resolution_bound_iou": 0.6147020758518266
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9069539922095284,
+        "mean_pixel_iou": 0.8317306769510892,
+        "mean_resolution_bound_iou": 0.8317306769510892
+      }
+    },
+    "s16_d8": {
+      "capacity": {
+        "s": 16,
+        "d": 8,
+        "n_blocks": 256,
+        "sites_per_block": 84,
+        "total_bits": 21456,
+        "fraction_pixels_carrying_data": 0.327392578125,
+        "psnr": {
+          "mean": 55.97485267138995,
+          "sd": 0.035279715393241574,
+          "min": 55.90106512529873,
+          "max": 56.059375016126026
+        },
+        "ssim": {
+          "mean": 0.9988622526462713,
+          "sd": 0.0004144637956458149,
+          "min": 0.9981726283739342,
+          "max": 0.9999054360713064
+        },
+        "embed_ms": {
+          "mean": 43.658337999659125,
+          "sd": 17.839388086011645,
+          "min": 25.75079999223817,
+          "max": 105.01369999838062
+        },
+        "verify_ms": {
+          "mean": 20.171191999397706,
+          "sd": 1.4561531696976533,
+          "min": 17.88719999603927,
+          "max": 28.354699999908917
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.42598768818825666,
+        "mean_pixel_recall": 0.9962390190323802,
+        "mean_pixel_f1": 0.5729851588087924,
+        "mean_pixel_iou": 0.4252781802155291,
+        "mean_resolution_bound_iou": 0.4259473978658717
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.8230291876271265,
+        "mean_pixel_iou": 0.702887737770984,
+        "mean_resolution_bound_iou": 0.7040096852494855
+      }
+    },
+    "s16_d16": {
+      "capacity": {
+        "s": 16,
+        "d": 16,
+        "n_blocks": 256,
+        "sites_per_block": 92,
+        "total_bits": 23504,
+        "fraction_pixels_carrying_data": 0.358642578125,
+        "psnr": {
+          "mean": 55.58538920579236,
+          "sd": 0.028064159517554317,
+          "min": 55.53138324131016,
+          "max": 55.66414654384971
+        },
+        "ssim": {
+          "mean": 0.9987592690014178,
+          "sd": 0.0004501670709049654,
+          "min": 0.9980053752655643,
+          "max": 0.9998960476756168
+        },
+        "embed_ms": {
+          "mean": 52.27661400102079,
+          "sd": 25.645393829739916,
+          "min": 28.172099991934374,
+          "max": 154.4450999936089
+        },
+        "verify_ms": {
+          "mean": 21.25691600056598,
+          "sd": 0.9162842232417501,
+          "min": 19.60030000191182,
+          "max": 24.052200009464286
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.4261606211914867,
+        "mean_pixel_recall": 0.9999231438734739,
+        "mean_pixel_f1": 0.5738938300696088,
+        "mean_pixel_iou": 0.4261588056601429,
+        "mean_resolution_bound_iou": 0.42602986638720824
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.8238139470744702,
+        "mean_pixel_iou": 0.7039469682355967,
+        "mean_resolution_bound_iou": 0.7039469682355967
+      }
+    },
+    "s16_d24": {
+      "capacity": {
+        "s": 16,
+        "d": 24,
+        "n_blocks": 256,
+        "sites_per_block": 100,
+        "total_bits": 25552,
+        "fraction_pixels_carrying_data": 0.389892578125,
+        "psnr": {
+          "mean": 55.21601448232572,
+          "sd": 0.025072146934883053,
+          "min": 55.15917708719869,
+          "max": 55.28535351138914
+        },
+        "ssim": {
+          "mean": 0.9986541712453777,
+          "sd": 0.00048750543136841945,
+          "min": 0.9978445834726228,
+          "max": 0.9998893770117553
+        },
+        "embed_ms": {
+          "mean": 49.260389999253675,
+          "sd": 21.013627476353935,
+          "min": 29.07499999855645,
+          "max": 138.76649999292567
+        },
+        "verify_ms": {
+          "mean": 21.734802000282798,
+          "sd": 0.8067173237828674,
+          "min": 19.194799999240786,
+          "max": 23.24850000150036
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.4262825970102389,
+        "mean_pixel_recall": 0.9999362432285083,
+        "mean_pixel_f1": 0.574050654616413,
+        "mean_pixel_iou": 0.42628105724689996,
+        "mean_resolution_bound_iou": 0.42614220826156246
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.8238589633479104,
+        "mean_pixel_iou": 0.7040056303047841,
+        "mean_resolution_bound_iou": 0.7040056303047841
+      }
+    },
+    "s16_d32": {
+      "capacity": {
+        "s": 16,
+        "d": 32,
+        "n_blocks": 256,
+        "sites_per_block": 108,
+        "total_bits": 27600,
+        "fraction_pixels_carrying_data": 0.421142578125,
+        "psnr": {
+          "mean": 54.89321972392177,
+          "sd": 0.024767700595305087,
+          "min": 54.81914878989868,
+          "max": 54.93442448595133
+        },
+        "ssim": {
+          "mean": 0.9985567480831951,
+          "sd": 0.0005215642161150013,
+          "min": 0.9976969744836707,
+          "max": 0.9998765990200388
+        },
+        "embed_ms": {
+          "mean": 50.61493200046243,
+          "sd": 27.385538806762792,
+          "min": 29.785299993818626,
+          "max": 165.55079999670852
+        },
+        "verify_ms": {
+          "mean": 23.040262001450174,
+          "sd": 0.8275492019647374,
+          "min": 21.570500000962056,
+          "max": 24.81100001023151
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.42634430579151933,
+        "mean_pixel_recall": 0.9999471236487035,
+        "mean_pixel_f1": 0.5741198616614731,
+        "mean_pixel_iou": 0.4263427431955697,
+        "mean_resolution_bound_iou": 0.42619879096204044
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.8239127329894226,
+        "mean_pixel_iou": 0.7040790252057613,
+        "mean_resolution_bound_iou": 0.7040790252057613
+      }
+    },
+    "s32_d8": {
+      "capacity": {
+        "s": 32,
+        "d": 8,
+        "n_blocks": 64,
+        "sites_per_block": 312,
+        "total_bits": 19920,
+        "fraction_pixels_carrying_data": 0.303955078125,
+        "psnr": {
+          "mean": 56.29317478192999,
+          "sd": 0.03207539120012058,
+          "min": 56.21641900846011,
+          "max": 56.36565193060268
+        },
+        "ssim": {
+          "mean": 0.9989415717768311,
+          "sd": 0.000387411604910845,
+          "min": 0.9982891726287175,
+          "max": 0.9999122282611008
+        },
+        "embed_ms": {
+          "mean": 47.699971998808905,
+          "sd": 21.241515512359868,
+          "min": 24.5291999890469,
+          "max": 97.35060000093654
+        },
+        "verify_ms": {
+          "mean": 17.447152002132498,
+          "sd": 0.7000806254150276,
+          "min": 15.69680000829976,
+          "max": 18.984800000907853
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.25895454331057705,
+        "mean_pixel_recall": 0.9959325308450504,
+        "mean_pixel_f1": 0.3888533253023861,
+        "mean_pixel_iou": 0.25859142619146774,
+        "mean_resolution_bound_iou": 0.25900674777309124
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.6880959359309006,
+        "mean_pixel_iou": 0.5308295380627686,
+        "mean_resolution_bound_iou": 0.5311997612847222
+      }
+    },
+    "s32_d16": {
+      "capacity": {
+        "s": 32,
+        "d": 16,
+        "n_blocks": 64,
+        "sites_per_block": 320,
+        "total_bits": 20432,
+        "fraction_pixels_carrying_data": 0.311767578125,
+        "psnr": {
+          "mean": 56.181884381667,
+          "sd": 0.03543709529799135,
+          "min": 56.09945575800192,
+          "max": 56.25066953944335
+        },
+        "ssim": {
+          "mean": 0.9989159110819721,
+          "sd": 0.0003977469573862584,
+          "min": 0.9982363794391983,
+          "max": 0.9999106466137057
+        },
+        "embed_ms": {
+          "mean": 42.60499399912078,
+          "sd": 19.697829135631434,
+          "min": 25.91769999708049,
+          "max": 114.52699999790639
+        },
+        "verify_ms": {
+          "mean": 18.34635800041724,
+          "sd": 1.4537183939504288,
+          "min": 16.634800005704165,
+          "max": 26.991499995347112
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.25907084070133735,
+        "mean_pixel_recall": 0.999981977736048,
+        "mean_pixel_f1": 0.3894572090515901,
+        "mean_pixel_iou": 0.2590703882966891,
+        "mean_resolution_bound_iou": 0.25901260624218914
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.6883792483934611,
+        "mean_pixel_iou": 0.5311801215277778,
+        "mean_resolution_bound_iou": 0.5311801215277778
+      }
+    },
+    "s32_d24": {
+      "capacity": {
+        "s": 32,
+        "d": 24,
+        "n_blocks": 64,
+        "sites_per_block": 328,
+        "total_bits": 20944,
+        "fraction_pixels_carrying_data": 0.319580078125,
+        "psnr": {
+          "mean": 56.08282022087139,
+          "sd": 0.03137593634000502,
+          "min": 55.992844886023214,
+          "max": 56.15417929946604
+        },
+        "ssim": {
+          "mean": 0.9988900180078066,
+          "sd": 0.0004063355388120533,
+          "min": 0.9981990012010116,
+          "max": 0.9999038350350284
+        },
+        "embed_ms": {
+          "mean": 46.76716000074521,
+          "sd": 21.441021112132006,
+          "min": 25.710699992487207,
+          "max": 131.32430000405293
+        },
+        "verify_ms": {
+          "mean": 18.124872000480536,
+          "sd": 0.5651475850739254,
+          "min": 16.50080000399612,
+          "max": 19.317900005262345
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.2590712652272083,
+        "mean_pixel_recall": 0.9999961604134939,
+        "mean_pixel_f1": 0.3894542026310198,
+        "mean_pixel_iou": 0.25907094145229304,
+        "mean_resolution_bound_iou": 0.25903889915577977
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.6883732374486353,
+        "mean_pixel_iou": 0.5311800130208334,
+        "mean_resolution_bound_iou": 0.5311800130208334
+      }
+    },
+    "s32_d32": {
+      "capacity": {
+        "s": 32,
+        "d": 32,
+        "n_blocks": 64,
+        "sites_per_block": 336,
+        "total_bits": 21456,
+        "fraction_pixels_carrying_data": 0.327392578125,
+        "psnr": {
+          "mean": 55.98435686519324,
+          "sd": 0.02424372755365299,
+          "min": 55.92452658823682,
+          "max": 56.04869429136179
+        },
+        "ssim": {
+          "mean": 0.9988658544714881,
+          "sd": 0.00041518928381844124,
+          "min": 0.9981467563037465,
+          "max": 0.9999036089416181
+        },
+        "embed_ms": {
+          "mean": 44.706461999739986,
+          "sd": 16.290517882442096,
+          "min": 25.39180000894703,
+          "max": 88.36789999622852
+        },
+        "verify_ms": {
+          "mean": 20.434592000965495,
+          "sd": 4.7101938928455045,
+          "min": 16.569999992498197,
+          "max": 36.151099993730895
+        }
+      },
+      "localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.25902986638547465,
+        "mean_pixel_recall": 0.9999974744935867,
+        "mean_pixel_f1": 0.38939561328052213,
+        "mean_pixel_iou": 0.2590297865069814,
+        "mean_resolution_bound_iou": 0.25901504466902764
+      },
+      "diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.6883999551029932,
+        "mean_pixel_iou": 0.5312133608217592,
+        "mean_resolution_bound_iou": 0.5312133608217592
+      }
+    }
+  },
+  "hash_collisions": {
+    "d8": {
+      "d": 8,
+      "trials": 1000000,
+      "collisions": 3886,
+      "expected_rate": 0.00390625,
+      "wilson_95": {
+        "k": 3886,
+        "n": 1000000,
+        "rate": 0.003886,
+        "ci_low": 0.003765948940939106,
+        "ci_high": 0.004009862647421575
+      }
+    },
+    "d16": {
+      "d": 16,
+      "trials": 1000000,
+      "collisions": 18,
+      "expected_rate": 1.52587890625e-05,
+      "wilson_95": {
+        "k": 18,
+        "n": 1000000,
+        "rate": 1.8e-05,
+        "ci_low": 1.1386389236926e-05,
+        "ci_high": 2.8454916535032645e-05
+      }
+    },
+    "d24": {
+      "d": 24,
+      "trials": 1000000,
+      "collisions": 0,
+      "expected_rate": 5.960464477539063e-08,
+      "wilson_95": {
+        "k": 0,
+        "n": 1000000,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.841444063944942e-06
+      }
+    },
+    "d32": {
+      "d": 32,
+      "trials": 1000000,
+      "collisions": 0,
+      "expected_rate": 2.3283064365386963e-10,
+      "wilson_95": {
+        "k": 0,
+        "n": 1000000,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 3.841444063944942e-06
+      }
+    }
+  },
+  "end_to_end_misses": {
+    "s16_d8": {
+      "s": 16,
+      "d": 8,
+      "trials": 5000,
+      "misses": 26,
+      "expected_rate": 0.00390625,
+      "wilson_95": {
+        "k": 26,
+        "n": 5000,
+        "rate": 0.0052,
+        "ci_low": 0.003551168641804525,
+        "ci_high": 0.0076085492030240065
+      }
+    },
+    "s16_d16": {
+      "s": 16,
+      "d": 16,
+      "trials": 5000,
+      "misses": 0,
+      "expected_rate": 1.52587890625e-05,
+      "wilson_95": {
+        "k": 0,
+        "n": 5000,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0007677019450571244
+      }
+    }
+  },
+  "tests_removed_or_relaxed": [],
+  "deviations": [
+    "In tests_v2/test_sweep.py::test_non_site_lsb_flips_100_all_12_configs, d=8 allows genuine 8-bit hash collisions (expected 2^-8 per trial) verified by asserting the recomputed 8-bit M-digest equals the original 8-bit M-digest on any missed trial; d>=16 still asserts 100/100 detection.",
+    "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "f570cc73ef006f5df9c09a593216f7052613e5cf17f65b98ebe87142099f1745",
+    "utc_timestamp": "2026-12-13T19:30:31.511544+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 6300,
+    "mode": "classical"
+  }
+}
