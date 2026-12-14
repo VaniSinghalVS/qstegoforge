@@ -1,0 +1,329 @@
+{
+  "phase": "7",
+  "claim_boundary": "Representation and equivalence study only; flip decisions are classical; no quantum advantage claimed or implied.",
+  "seed_base": 9900,
+  "transpile_options": {
+    "basis_gates": [
+      "cx",
+      "rz",
+      "sx",
+      "x"
+    ],
+    "coupling_map": "all-to-all (None)",
+    "optimization_levels": [
+      0,
+      1
+    ],
+    "seed_transpiler": 9910
+  },
+  "memory": {
+    "qubits_per_block": 16,
+    "statevector_amplitudes": 65536,
+    "dtype": "complex128",
+    "bytes_per_amplitude": 16,
+    "statevector_bytes_per_block": 1048576,
+    "statevector_mib_per_block": 1.0
+  },
+  "sampled_blocks": [
+    {
+      "image": "celeba/001.png",
+      "block_index": 149,
+      "flip_sites_count": 50,
+      "logical": {
+        "qubits": 16,
+        "mcx_count": 1060,
+        "total_gates": 3486,
+        "gate_counts": {
+          "x": 2418,
+          "mcx": 1060,
+          "h": 8
+        },
+        "depth": 1661
+      },
+      "transpiled": {
+        "opt_0": {
+          "cx_count": 46840,
+          "total_gates": 198738,
+          "gate_counts": {
+            "rz": 113668,
+            "cx": 46840,
+            "sx": 27568,
+            "x": 10662
+          },
+          "depth": 143297,
+          "transpile_seconds": 0.15003669999987324
+        },
+        "opt_1": {
+          "cx_count": 24350,
+          "total_gates": 73032,
+          "gate_counts": {
+            "rz": 37710,
+            "cx": 24350,
+            "sx": 10286,
+            "x": 686
+          },
+          "depth": 61043,
+          "transpile_seconds": 0.9606771000007939
+        }
+      }
+    },
+    {
+      "image": "coco/001.png",
+      "block_index": 160,
+      "flip_sites_count": 55,
+      "logical": {
+        "qubits": 16,
+        "mcx_count": 1181,
+        "total_gates": 3683,
+        "gate_counts": {
+          "x": 2494,
+          "mcx": 1181,
+          "h": 8
+        },
+        "depth": 1789
+      },
+      "transpiled": {
+        "opt_0": {
+          "cx_count": 61002,
+          "total_gates": 222131,
+          "gate_counts": {
+            "rz": 127523,
+            "cx": 61002,
+            "sx": 30714,
+            "x": 2892
+          },
+          "depth": 206780,
+          "transpile_seconds": 0.17112710000037623
+        },
+        "opt_1": {
+          "cx_count": 59880,
+          "total_gates": 177976,
+          "gate_counts": {
+            "rz": 89102,
+            "cx": 59880,
+            "sx": 28262,
+            "x": 732
+          },
+          "depth": 171246,
+          "transpile_seconds": 1.2809815999999046
+        }
+      }
+    },
+    {
+      "image": "documents/001.png",
+      "block_index": 36,
+      "flip_sites_count": 53,
+      "logical": {
+        "qubits": 16,
+        "mcx_count": 2101,
+        "total_gates": 4551,
+        "gate_counts": {
+          "x": 2442,
+          "mcx": 2101,
+          "h": 8
+        },
+        "depth": 2704
+      },
+      "transpiled": {
+        "opt_0": {
+          "cx_count": 109182,
+          "total_gates": 393233,
+          "gate_counts": {
+            "rz": 226917,
+            "cx": 109182,
+            "sx": 54634,
+            "x": 2500
+          },
+          "depth": 374464,
+          "transpile_seconds": 0.3413878000001205
+        },
+        "opt_1": {
+          "cx_count": 109182,
+          "total_gates": 324875,
+          "gate_counts": {
+            "rz": 163015,
+            "cx": 109182,
+            "sx": 51954,
+            "x": 724
+          },
+          "depth": 314976,
+          "transpile_seconds": 0.5821359999999913
+        }
+      }
+    },
+    {
+      "image": "synthetic_rng777",
+      "block_index": 246,
+      "flip_sites_count": 65,
+      "logical": {
+        "qubits": 16,
+        "mcx_count": 1114,
+        "total_gates": 3674,
+        "gate_counts": {
+          "x": 2552,
+          "mcx": 1114,
+          "h": 8
+        },
+        "depth": 1741
+      },
+      "transpiled": {
+        "opt_0": {
+          "cx_count": 57768,
+          "total_gates": 209752,
+          "gate_counts": {
+            "rz": 120312,
+            "cx": 57768,
+            "sx": 28972,
+            "x": 2700
+          },
+          "depth": 196388,
+          "transpile_seconds": 0.1798306999999113
+        },
+        "opt_1": {
+          "cx_count": 57340,
+          "total_gates": 170820,
+          "gate_counts": {
+            "rz": 85508,
+            "cx": 57340,
+            "sx": 27200,
+            "x": 772
+          },
+          "depth": 164255,
+          "transpile_seconds": 1.3286659000004875
+        }
+      }
+    }
+  ],
+  "image_totals_256_blocks": {
+    "logical_mcx": {
+      "per_block_mean": 1364.0,
+      "per_block_min": 1060.0,
+      "per_block_max": 2101.0,
+      "image_total_256_blocks_computed": 349184.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "logical_total_gates": {
+      "per_block_mean": 3848.5,
+      "per_block_min": 3486.0,
+      "per_block_max": 4551.0,
+      "image_total_256_blocks_computed": 985216.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "logical_depth": {
+      "per_block_mean": 1973.75,
+      "per_block_min": 1661.0,
+      "per_block_max": 2704.0,
+      "image_total_256_blocks_computed": 505280.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "transpiled_opt_0_cx": {
+      "per_block_mean": 68698.0,
+      "per_block_min": 46840.0,
+      "per_block_max": 109182.0,
+      "image_total_256_blocks_computed": 17586688.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "transpiled_opt_0_total_gates": {
+      "per_block_mean": 255963.5,
+      "per_block_min": 198738.0,
+      "per_block_max": 393233.0,
+      "image_total_256_blocks_computed": 65526656.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "transpiled_opt_0_depth": {
+      "per_block_mean": 230232.25,
+      "per_block_min": 143297.0,
+      "per_block_max": 374464.0,
+      "image_total_256_blocks_computed": 58939456.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "transpiled_opt_1_cx": {
+      "per_block_mean": 62688.0,
+      "per_block_min": 24350.0,
+      "per_block_max": 109182.0,
+      "image_total_256_blocks_computed": 16048128.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "transpiled_opt_1_total_gates": {
+      "per_block_mean": 186675.75,
+      "per_block_min": 73032.0,
+      "per_block_max": 324875.0,
+      "image_total_256_blocks_computed": 47788992.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    },
+    "transpiled_opt_1_depth": {
+      "per_block_mean": 177880.0,
+      "per_block_min": 61043.0,
+      "per_block_max": 314976.0,
+      "image_total_256_blocks_computed": 45537280.0,
+      "image_total_note": "Computed by code as per_block_mean * 256 from sampled blocks"
+    }
+  },
+  "timing_per_image_d32": {
+    "rows": [
+      {
+        "image": "celeba/001.png",
+        "classical_embed_sec": 0.033179800000652904,
+        "quantum_embed_sec": 76.88281109999934,
+        "embed_ratio_q_over_c": 2317.1571588281563,
+        "classical_verify_sec": 0.050580799999806914,
+        "quantum_verify_sec": 72.0140336000004,
+        "verify_ratio_q_over_c": 1423.7424793652
+      },
+      {
+        "image": "coco/001.png",
+        "classical_embed_sec": 0.09936499999912485,
+        "quantum_embed_sec": 77.71926990000065,
+        "embed_ratio_q_over_c": 782.159411268406,
+        "classical_verify_sec": 0.054344299999684154,
+        "quantum_verify_sec": 69.37933659999999,
+        "verify_ratio_q_over_c": 1276.6626233184202
+      },
+      {
+        "image": "documents/001.png",
+        "classical_embed_sec": 0.09072649999961868,
+        "quantum_embed_sec": 92.13135659999989,
+        "embed_ratio_q_over_c": 1015.4845232692445,
+        "classical_verify_sec": 0.05719610000051034,
+        "quantum_verify_sec": 83.48164069999984,
+        "verify_ratio_q_over_c": 1459.568759045721
+      },
+      {
+        "image": "synthetic_rng777",
+        "classical_embed_sec": 0.07417140000052314,
+        "quantum_embed_sec": 82.50239519999923,
+        "embed_ratio_q_over_c": 1112.3208568183604,
+        "classical_verify_sec": 0.05936269999983779,
+        "quantum_verify_sec": 72.73040889999993,
+        "verify_ratio_q_over_c": 1225.1870096912485
+      }
+    ],
+    "quantum_embed_mean_sec": 82.30895819999978,
+    "classical_embed_mean_sec": 0.07436067499997989,
+    "embed_ratio_mean": 1306.780487546042,
+    "quantum_verify_mean_sec": 74.40135495000004,
+    "classical_verify_mean_sec": 0.0553709749999598,
+    "verify_ratio_mean": 1346.2902178551476
+  },
+  "_metadata": {
+    "code_fingerprint": "da4810cc40282aefeed69f4049996b6bbe45e8d5567ebf41e0ca3dbb0d248bbf",
+    "utc_timestamp": "2026-12-14T11:03:23.585770+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 9900,
+    "mode": "quantum"
+  }
+}
