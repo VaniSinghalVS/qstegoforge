@@ -1,0 +1,442 @@
+{
+  "phase": "6b",
+  "status": "completed",
+  "standin_label": "metadata_standin_NOT_C2PA",
+  "immutable_qsf2_hashes": {
+    "qsf2/__init__.py": "ce65182e4b05403adda11d70aa9788c77c6a9fc5646c32390f1d016ff85d0429",
+    "qsf2/a3.py": "cc59650bc7aa20564ad4f1494754d831d04591267b9d058f50dcc2f675cf07cb",
+    "qsf2/a3_quantum.py": "9e31816dc01cf7fe7059377523ea93cf868733b012931b94eaa44c490f8bb8cb",
+    "qsf2/attacks.py": "2ab84909a86220bc2e0263411384cb84ed16a6d9164da1e2c2326d310bb54242",
+    "qsf2/baselines.py": "085950fb1607611583c55bb905b933cc59ce8ecec584a0060ba32b6ab4d8b647",
+    "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+    "qsf2/hybrid.py": "2cd47421458d379f7500d3d8532d0bd2c7d2b7d62a162ba7a000d61bcd69ade5",
+    "qsf2/hybrid_a2.py": "ed719cbb09111dddabb5821a32915a93ff817666bb07a3ef62ca5bc1fde5bd33",
+    "qsf2/metrics.py": "02c8a2e2f00a1a2b3c05fadf4ab51ed7ec06cfa115e7e39ae65224cbe1a1e252",
+    "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b",
+    "qsf2/scheme.py": "37efc7ef3a76261eeb5d4c742de4187f81c024fb965cabb618a35b13f7e63dcd",
+    "qsf2/sweep.py": "3e369d48c6d33e94bd060d8b44c116776a62b45d402e81bc42348639bb3964b4"
+  },
+  "created_files_sha256": {
+    "phase6b/__init__.py": "4b229607caff99b7be44ca4dc6a3c7b6df2ae11ec0acda6e701c25bcdb250ad1",
+    "phase6b/ops.py": "dcec66a03c1d1e55f91d3d5aac5e23c33b21fc288c72a2a119fb77e5782b6f6d",
+    "phase6b/run_strip.py": "dc73fbe8bb1fee6b6fdfd2d8e9eab87cc572e4d8fd656c1606f1d30eeb7e1959",
+    "tests_v2/test_strip.py": "59a1f4573cc583a616a9003d546e8e3d2ddd24154b7f564a9cd94ab77aedcc5a",
+    "results_v2/phase6b/strip_report.json": "d37c550f56c39515747b707278ac99a2b8c54f259ceedd1b46fa47b3a134e315"
+  },
+  "operations": {
+    "L1": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL default PNG",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L2": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL PNG compress_level=9 optimize=True",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L3": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL PNG save(interlace=True); Pillow wrote IHDR interlace_method=0",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L4": {
+      "available": true,
+      "library": "opencv-python==5.1.0",
+      "note": "OpenCV imdecode/imencode PNG",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L5": {
+      "available": true,
+      "library": "scikit-image==0.26.0, imageio==2.38.2",
+      "note": "skimage.io/imageio PNG",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L6": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL WebP lossless=True",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L7_none": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL TIFF raw (no compression)",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L7_lzw": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL TIFF LZW",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L8": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL BMP",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L9": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL L->RGB->L, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L10": {
+      "available": true,
+      "library": "stdlib struct+zlib + Pillow==13.0.0",
+      "note": "Explicit ancillary-chunk strip (IHDR,PLTE,IDAT,IEND)",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L11": {
+      "available": true,
+      "library": "numpy==2.4.6 + Pillow==13.0.0",
+      "note": "8->16->8 round trip, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L12": {
+      "available": false,
+      "library": "ImageMagick",
+      "note": "magick not found on PATH"
+    },
+    "D1": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL JPEG quality=100",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D2": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL JPEG quality=95",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D3": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL JPEG quality=75",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D4": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL lossy WebP quality=95",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D5": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL 256->128->256 bilinear, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D6": {
+      "available": true,
+      "library": "numpy==2.4.6 + Pillow==13.0.0",
+      "note": "Gaussian noise sigma=1, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D7": {
+      "available": true,
+      "library": "numpy==2.4.6 + Pillow==13.0.0",
+      "note": "Single-pixel +1 change, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 0.00328125,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    }
+  },
+  "file_sizes_bytes": {
+    "n_images": 50,
+    "original_default_png_mean_bytes": 34249.06,
+    "original_compress9_png_mean_bytes": 32909.0,
+    "a3_default_png_mean_bytes": 37004.52,
+    "a3_compress9_png_mean_bytes": 35476.46,
+    "metadata_standin_png_mean_bytes": 39320.06,
+    "in_band_cost_default_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": 2755.46,
+      "ci_low_95": 2020.8780000000002,
+      "ci_high_95": 3531.3844999999997,
+      "bootstrap_seed": 9610,
+      "n_resamples": 10000
+    },
+    "in_band_cost_compress9_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": 2567.46,
+      "ci_low_95": 1899.764,
+      "ci_high_95": 3280.2969999999978,
+      "bootstrap_seed": 9611,
+      "n_resamples": 10000
+    },
+    "metadata_standin_cost_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": 5071.0,
+      "ci_low_95": 5071.0,
+      "ci_high_95": 5071.0,
+      "bootstrap_seed": 9612,
+      "n_resamples": 10000
+    },
+    "in_band_minus_metadata_default_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": -2315.54,
+      "ci_low_95": -3027.775,
+      "ci_high_95": -1550.2945,
+      "bootstrap_seed": 9613,
+      "n_resamples": 10000
+    }
+  },
+  "tests_removed_or_relaxed": [],
+  "deviations": [
+    "L12 (ImageMagick) is not installed (magick not found on PATH; C:\\WINDOWS\\system32\\convert.EXE is Windows FAT-to-NTFS utility) and was recorded as not available.",
+    "L3 (PIL PNG with interlace=True): Pillow 13.0.0 accepts interlace=True without error but writes IHDR interlace_method=0; recorded as observed.",
+    "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "02ddd88b4e11bf5cc34923fc96e1e3792f13fcb641830eb61ef0f72eaa21da8b",
+    "utc_timestamp": "2026-12-14T14:12:53.452379+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 9600,
+    "mode": "classical"
+  }
+}

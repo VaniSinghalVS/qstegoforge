@@ -1,0 +1,415 @@
+{
+  "phase": "6b",
+  "master_seed": 9600,
+  "standin_label": "metadata_standin_NOT_C2PA",
+  "operations": {
+    "L1": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL default PNG",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L2": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL PNG compress_level=9 optimize=True",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L3": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL PNG save(interlace=True); Pillow wrote IHDR interlace_method=0",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L4": {
+      "available": true,
+      "library": "opencv-python==5.1.0",
+      "note": "OpenCV imdecode/imencode PNG",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L5": {
+      "available": true,
+      "library": "scikit-image==0.26.0, imageio==2.38.2",
+      "note": "skimage.io/imageio PNG",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L6": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL WebP lossless=True",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L7_none": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL TIFF raw (no compression)",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L7_lzw": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL TIFF LZW",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L8": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL BMP",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L9": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL L->RGB->L, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L10": {
+      "available": true,
+      "library": "stdlib struct+zlib + Pillow==13.0.0",
+      "note": "Explicit ancillary-chunk strip (IHDR,PLTE,IDAT,IEND)",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L11": {
+      "available": true,
+      "library": "numpy==2.4.6 + Pillow==13.0.0",
+      "note": "8->16->8 round trip, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 50,
+      "a3_authentic_strict": {
+        "k": 50,
+        "n": 50,
+        "rate": 1.0,
+        "ci_low": 0.9286524008666414,
+        "ci_high": 1.0
+      },
+      "mean_flagged_fraction": 0.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "L12": {
+      "available": false,
+      "library": "ImageMagick",
+      "note": "magick not found on PATH"
+    },
+    "D1": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL JPEG quality=100",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D2": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL JPEG quality=95",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D3": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL JPEG quality=75",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D4": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL lossy WebP quality=95",
+      "wrote_temp_png": false,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D5": {
+      "available": true,
+      "library": "Pillow==13.0.0",
+      "note": "PIL 256->128->256 bilinear, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D6": {
+      "available": true,
+      "library": "numpy==2.4.6 + Pillow==13.0.0",
+      "note": "Gaussian noise sigma=1, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 1.0,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    },
+    "D7": {
+      "available": true,
+      "library": "numpy==2.4.6 + Pillow==13.0.0",
+      "note": "Single-pixel +1 change, re-saved with PIL default PNG writer",
+      "wrote_temp_png": true,
+      "n_images": 50,
+      "pixel_exact_count": 0,
+      "a3_authentic_strict": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.07134759913335872
+      },
+      "mean_flagged_fraction": 0.00328125,
+      "metadata_standin_chunk_survived_count": 0,
+      "metadata_standin_sig_valid_count": 0
+    }
+  },
+  "file_sizes_bytes": {
+    "n_images": 50,
+    "original_default_png_mean_bytes": 34249.06,
+    "original_compress9_png_mean_bytes": 32909.0,
+    "a3_default_png_mean_bytes": 37004.52,
+    "a3_compress9_png_mean_bytes": 35476.46,
+    "metadata_standin_png_mean_bytes": 39320.06,
+    "in_band_cost_default_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": 2755.46,
+      "ci_low_95": 2020.8780000000002,
+      "ci_high_95": 3531.3844999999997,
+      "bootstrap_seed": 9610,
+      "n_resamples": 10000
+    },
+    "in_band_cost_compress9_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": 2567.46,
+      "ci_low_95": 1899.764,
+      "ci_high_95": 3280.2969999999978,
+      "bootstrap_seed": 9611,
+      "n_resamples": 10000
+    },
+    "metadata_standin_cost_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": 5071.0,
+      "ci_low_95": 5071.0,
+      "ci_high_95": 5071.0,
+      "bootstrap_seed": 9612,
+      "n_resamples": 10000
+    },
+    "in_band_minus_metadata_default_bytes": {
+      "n": 50,
+      "mean_diff_A_minus_B": -2315.54,
+      "ci_low_95": -3027.775,
+      "ci_high_95": -1550.2945,
+      "bootstrap_seed": 9613,
+      "n_resamples": 10000
+    }
+  },
+  "_metadata": {
+    "code_fingerprint": "d0cc5b488ffce4293953b83445ac5fc74ea326ec28621e6feab78cb1a3a694ee",
+    "utc_timestamp": "2026-12-14T13:41:56.500456+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 9600,
+    "mode": "classical"
+  }
+}
