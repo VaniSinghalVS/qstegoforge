@@ -1,0 +1,309 @@
+{
+  "phase": "5c",
+  "master_seed": 6300,
+  "configs": {
+    "s16_d32": {
+      "a3_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.42636363217771406,
+        "mean_pixel_recall": 0.9999650979648305,
+        "mean_pixel_f1": 0.5741301953619777,
+        "mean_pixel_iou": 0.4263622326140121,
+        "mean_resolution_bound_iou": 0.4262089471851906
+      },
+      "a3_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.823904953707104,
+        "mean_pixel_iou": 0.7040679293659979,
+        "mean_resolution_bound_iou": 0.7040679293659979
+      },
+      "phase5b_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.42634430579151933,
+        "mean_pixel_recall": 0.9999471236487035,
+        "mean_pixel_f1": 0.5741198616614731,
+        "mean_pixel_iou": 0.4263427431955697,
+        "mean_resolution_bound_iou": 0.42619879096204044
+      },
+      "phase5b_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.8239127329894226,
+        "mean_pixel_iou": 0.7040790252057613,
+        "mean_resolution_bound_iou": 0.7040790252057613
+      },
+      "paired_diff_a3_minus_5b": {
+        "loc_det_rate_diff": 0.0,
+        "loc_pixel_f1_diff": 1.0333700504627785e-05,
+        "loc_pixel_iou_diff": 1.9489418442431017e-05,
+        "diff_pixel_f1_diff": -7.779282318542968e-06,
+        "diff_pixel_iou_diff": -1.109583976333095e-05
+      }
+    },
+    "s8_d8": {
+      "a3_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6138307370314819,
+        "mean_pixel_recall": 0.9964186920143226,
+        "mean_pixel_f1": 0.743683437918333,
+        "mean_pixel_iou": 0.6122570630965889,
+        "mean_resolution_bound_iou": 0.61347337026806
+      },
+      "a3_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9063014853655947,
+        "mean_pixel_iou": 0.830558947929907,
+        "mean_resolution_bound_iou": 0.8319703336514145
+      },
+      "phase5b_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6137135085657917,
+        "mean_pixel_recall": 0.9955175396255299,
+        "mean_pixel_f1": 0.7433869343234369,
+        "mean_pixel_iou": 0.6118913086043192,
+        "mean_resolution_bound_iou": 0.6135361690406386
+      },
+      "phase5b_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9063058311014701,
+        "mean_pixel_iou": 0.8305708424568276,
+        "mean_resolution_bound_iou": 0.8319851488889657
+      },
+      "paired_diff_a3_minus_5b": {
+        "loc_det_rate_diff": 0.0,
+        "loc_pixel_f1_diff": 0.00029650359489608036,
+        "loc_pixel_iou_diff": 0.0003657544922697209,
+        "diff_pixel_f1_diff": -4.345735875377343e-06,
+        "diff_pixel_iou_diff": -1.189452692051951e-05
+      }
+    },
+    "s8_d16": {
+      "a3_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6141446213117462,
+        "mean_pixel_recall": 0.9999556065042177,
+        "mean_pixel_f1": 0.7451693181818181,
+        "mean_pixel_iou": 0.6141394293560594,
+        "mean_resolution_bound_iou": 0.6139326876193192
+      },
+      "a3_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9071709766241411,
+        "mean_pixel_iou": 0.8320801740750084,
+        "mean_resolution_bound_iou": 0.8320801740750084
+      },
+      "phase5b_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6142935099782871,
+        "mean_pixel_recall": 0.9999624745629876,
+        "mean_pixel_f1": 0.7453157620602685,
+        "mean_pixel_iou": 0.6142888171423222,
+        "mean_resolution_bound_iou": 0.6140893701367898
+      },
+      "phase5b_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.907200870804916,
+        "mean_pixel_iou": 0.832127192099621,
+        "mean_resolution_bound_iou": 0.832127192099621
+      },
+      "paired_diff_a3_minus_5b": {
+        "loc_det_rate_diff": 0.0,
+        "loc_pixel_f1_diff": -0.00014644387845041962,
+        "loc_pixel_iou_diff": -0.00014938778626283344,
+        "diff_pixel_f1_diff": -2.9894180774814316e-05,
+        "diff_pixel_iou_diff": -4.701802461259952e-05
+      }
+    }
+  },
+  "_metadata": {
+    "code_fingerprint": "d28a2b6400c8ec4b11860e8dfd6a82bacaafb92cd27a63c175840a630f9912a3",
+    "utc_timestamp": "2026-12-14T10:14:02.857976+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 6300,
+    "mode": "classical"
+  }
+}

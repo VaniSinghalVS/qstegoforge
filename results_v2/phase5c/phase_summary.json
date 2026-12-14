@@ -1,0 +1,418 @@
+{
+  "phase": "5c",
+  "status": "completed",
+  "immutable_qsf2_hashes": {
+    "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+    "qsf2/scheme.py": "37efc7ef3a76261eeb5d4c742de4187f81c024fb965cabb618a35b13f7e63dcd",
+    "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b",
+    "qsf2/attacks.py": "2ab84909a86220bc2e0263411384cb84ed16a6d9164da1e2c2326d310bb54242",
+    "qsf2/metrics.py": "02c8a2e2f00a1a2b3c05fadf4ab51ed7ec06cfa115e7e39ae65224cbe1a1e252",
+    "qsf2/hybrid.py": "2cd47421458d379f7500d3d8532d0bd2c7d2b7d62a162ba7a000d61bcd69ade5",
+    "qsf2/hybrid_a2.py": "ed719cbb09111dddabb5821a32915a93ff817666bb07a3ef62ca5bc1fde5bd33",
+    "qsf2/baselines.py": "085950fb1607611583c55bb905b933cc59ce8ecec584a0060ba32b6ab4d8b647",
+    "qsf2/sweep.py": "3e369d48c6d33e94bd060d8b44c116776a62b45d402e81bc42348639bb3964b4"
+  },
+  "created_files_sha256": {
+    "qsf2/a3.py": "cc59650bc7aa20564ad4f1494754d831d04591267b9d058f50dcc2f675cf07cb",
+    "phase5c/__init__.py": "be162a9176106265cf2daf442fb52e5443a49cc5129657211c87f8c713454cc7",
+    "phase5c/run_adaptive_forgery.py": "b5798983176bd9df5202ee528ac9a2fc098f0ac86ef2b46407a63e522ae9c3fd",
+    "phase5c/run_a3_benchmark.py": "15e713ec575886464ae16330026dcf360042c321d72c14779fa164a6eac77dde",
+    "tests_v2/test_a3.py": "c19db9b57facc0ac9c46066c3c5a8107b806f9ee780822a454d5a74a01dcb220",
+    "results_v2/phase5c/adaptive_forgery.json": "66315297697d255f659d1e09a4eef4bdf4d126592bc3ec2d325a1cfedc5310a1",
+    "results_v2/phase5c/a3_benchmark.json": "1dc514103921309175ad5f40be902772dd81e2509f867eba27aaf9b61d33739f"
+  },
+  "t3_pad_flip_finding": {
+    "a3_all_12_configs": "20/20 detected per config (pad_ok enforced in framing_ok and authentic_strict)",
+    "verify_sweep_all_12_configs": "0/20 detected per config (pad_nonzero_bits logged only, not enforced)",
+    "verify_B_variant_B": "0/20 detected (pad_nonzero_bits logged only, not enforced)"
+  },
+  "adaptive_forgery": {
+    "results": {
+      "s16_d8": {
+        "s": 16,
+        "d": 8,
+        "n_forgeries": 10,
+        "found_count": 10,
+        "trials_mean": 286.6,
+        "trials_min": 52,
+        "trials_max": 814,
+        "seconds_mean": 0.00610039000002871,
+        "seconds_total": 0.0610039000002871,
+        "verify_sweep_accepted": 10,
+        "verify_A3_accepted": 0
+      },
+      "s16_d16": {
+        "s": 16,
+        "d": 16,
+        "n_forgeries": 10,
+        "found_count": 10,
+        "trials_mean": 84435.6,
+        "trials_min": 19338,
+        "trials_max": 207357,
+        "seconds_mean": 1.724076260000038,
+        "seconds_total": 17.24076260000038,
+        "verify_sweep_accepted": 10,
+        "verify_A3_accepted": 0
+      },
+      "s8_d8": {
+        "s": 8,
+        "d": 8,
+        "n_forgeries": 10,
+        "found_count": 10,
+        "trials_mean": 267.0,
+        "trials_min": 24,
+        "trials_max": 669,
+        "seconds_mean": 0.0011378299999250884,
+        "seconds_total": 0.011378299999250885,
+        "verify_sweep_accepted": 10,
+        "verify_A3_accepted": 0
+      },
+      "s8_d16": {
+        "s": 8,
+        "d": 16,
+        "n_forgeries": 10,
+        "found_count": 10,
+        "trials_mean": 35634.4,
+        "trials_min": 2375,
+        "trials_max": 135172,
+        "seconds_mean": 0.13197187999985543,
+        "seconds_total": 1.3197187999985545,
+        "verify_sweep_accepted": 10,
+        "verify_A3_accepted": 0
+      },
+      "s16_d24": {
+        "s": 16,
+        "d": 24,
+        "n_forgeries": 3,
+        "found_count": 3,
+        "trials_mean": 14546240.333333334,
+        "trials_min": 6940510,
+        "trials_max": 29654637,
+        "seconds_mean": 235.48281486666656,
+        "seconds_total": 706.4484445999997,
+        "verify_sweep_accepted": 3,
+        "verify_A3_accepted": 0
+      }
+    },
+    "extrapolation": {
+      "label": "EXTRAPOLATION from measured hash rate on this CPU",
+      "measured_hash_rate_trials_per_sec": 61848.176877330945,
+      "d32_expected_trials": 4294967296.0,
+      "d32_expected_seconds": 69443.71706410352,
+      "d32_expected_hours": 19.289921406695424,
+      "d48_expected_trials": 281474976710656.0,
+      "d48_expected_seconds": 4551063441.513088,
+      "d48_expected_years": 144.21449798188354
+    }
+  },
+  "a3_benchmark": {
+    "s16_d32": {
+      "a3_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.42636363217771406,
+        "mean_pixel_recall": 0.9999650979648305,
+        "mean_pixel_f1": 0.5741301953619777,
+        "mean_pixel_iou": 0.4263622326140121,
+        "mean_resolution_bound_iou": 0.4262089471851906
+      },
+      "a3_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.823904953707104,
+        "mean_pixel_iou": 0.7040679293659979,
+        "mean_resolution_bound_iou": 0.7040679293659979
+      },
+      "phase5b_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.42634430579151933,
+        "mean_pixel_recall": 0.9999471236487035,
+        "mean_pixel_f1": 0.5741198616614731,
+        "mean_pixel_iou": 0.4263427431955697,
+        "mean_resolution_bound_iou": 0.42619879096204044
+      },
+      "phase5b_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.8239127329894226,
+        "mean_pixel_iou": 0.7040790252057613,
+        "mean_resolution_bound_iou": 0.7040790252057613
+      },
+      "paired_diff_a3_minus_5b": {
+        "loc_det_rate_diff": 0.0,
+        "loc_pixel_f1_diff": 1.0333700504627785e-05,
+        "loc_pixel_iou_diff": 1.9489418442431017e-05,
+        "diff_pixel_f1_diff": -7.779282318542968e-06,
+        "diff_pixel_iou_diff": -1.109583976333095e-05
+      }
+    },
+    "s8_d8": {
+      "a3_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6138307370314819,
+        "mean_pixel_recall": 0.9964186920143226,
+        "mean_pixel_f1": 0.743683437918333,
+        "mean_pixel_iou": 0.6122570630965889,
+        "mean_resolution_bound_iou": 0.61347337026806
+      },
+      "a3_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9063014853655947,
+        "mean_pixel_iou": 0.830558947929907,
+        "mean_resolution_bound_iou": 0.8319703336514145
+      },
+      "phase5b_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6137135085657917,
+        "mean_pixel_recall": 0.9955175396255299,
+        "mean_pixel_f1": 0.7433869343234369,
+        "mean_pixel_iou": 0.6118913086043192,
+        "mean_resolution_bound_iou": 0.6135361690406386
+      },
+      "phase5b_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9063058311014701,
+        "mean_pixel_iou": 0.8305708424568276,
+        "mean_resolution_bound_iou": 0.8319851488889657
+      },
+      "paired_diff_a3_minus_5b": {
+        "loc_det_rate_diff": 0.0,
+        "loc_pixel_f1_diff": 0.00029650359489608036,
+        "loc_pixel_iou_diff": 0.0003657544922697209,
+        "diff_pixel_f1_diff": -4.345735875377343e-06,
+        "diff_pixel_iou_diff": -1.189452692051951e-05
+      }
+    },
+    "s8_d16": {
+      "a3_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6141446213117462,
+        "mean_pixel_recall": 0.9999556065042177,
+        "mean_pixel_f1": 0.7451693181818181,
+        "mean_pixel_iou": 0.6141394293560594,
+        "mean_resolution_bound_iou": 0.6139326876193192
+      },
+      "a3_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.9071709766241411,
+        "mean_pixel_iou": 0.8320801740750084,
+        "mean_resolution_bound_iou": 0.8320801740750084
+      },
+      "phase5b_localization": {
+        "clean_fp": {
+          "k": 0,
+          "n": 200,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.018845326377266575
+        },
+        "n_cases_total": 3500,
+        "n_nonempty_gt_pixel": 3500,
+        "detection_rate": {
+          "k": 3500,
+          "n": 3500,
+          "rate": 1.0,
+          "ci_low": 0.998903643653447,
+          "ci_high": 1.0
+        },
+        "false_accept_rate": {
+          "k": 0,
+          "n": 3500,
+          "rate": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0010963563465531529
+        },
+        "mean_pixel_precision": 0.6142935099782871,
+        "mean_pixel_recall": 0.9999624745629876,
+        "mean_pixel_f1": 0.7453157620602685,
+        "mean_pixel_iou": 0.6142888171423222,
+        "mean_resolution_bound_iou": 0.6140893701367898
+      },
+      "phase5b_diffusion_composited": {
+        "n_evals": 120,
+        "detection_rate": {
+          "k": 120,
+          "n": 120,
+          "rate": 1.0,
+          "ci_low": 0.9689808335812966,
+          "ci_high": 1.0
+        },
+        "mean_pixel_f1": 0.907200870804916,
+        "mean_pixel_iou": 0.832127192099621,
+        "mean_resolution_bound_iou": 0.832127192099621
+      },
+      "paired_diff_a3_minus_5b": {
+        "loc_det_rate_diff": 0.0,
+        "loc_pixel_f1_diff": -0.00014644387845041962,
+        "loc_pixel_iou_diff": -0.00014938778626283344,
+        "diff_pixel_f1_diff": -2.9894180774814316e-05,
+        "diff_pixel_iou_diff": -4.701802461259952e-05
+      }
+    }
+  },
+  "tests_removed_or_relaxed": [],
+  "deviations": [
+    "In phase5c/run_adaptive_forgery.py, for (8, 16) (only 29 non-site pixels per block), the constant visible edit uses 9 non-site pixels instead of 25 so 20 non-site pixels remain for the counter (enough to exceed 2^16); all other configs use 25 non-site pixels.",
+    "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+  ],
+  "_metadata": {
+    "code_fingerprint": "d28a2b6400c8ec4b11860e8dfd6a82bacaafb92cd27a63c175840a630f9912a3",
+    "utc_timestamp": "2026-12-14T10:16:36.896422+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 6300,
+    "mode": "classical"
+  }
+}
