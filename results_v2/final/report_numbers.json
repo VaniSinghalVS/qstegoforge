@@ -5480,7 +5480,7 @@
       "section": "i",
       "phase": "final",
       "name": "code_fingerprint",
-      "value": "22aa33d9d3f897bf086936937d93eee7dfb6b8e24028de7b6ef01f2fc9fe5c60",
+      "value": "e06563b73b1d890ad77f9ab780db4349d732752d341807011d22b79058f55488",
       "unit": "sha256",
       "source_file": "results_v2/final/a3_16_32_benchmark.json",
       "json_path": "_metadata.code_fingerprint"
@@ -5712,8 +5712,8 @@
     }
   ],
   "_metadata": {
-    "code_fingerprint": "22aa33d9d3f897bf086936937d93eee7dfb6b8e24028de7b6ef01f2fc9fe5c60",
-    "utc_timestamp": "2026-12-15T10:19:37.213207+00:00",
+    "code_fingerprint": "e06563b73b1d890ad77f9ab780db4349d732752d341807011d22b79058f55488",
+    "utc_timestamp": "2026-12-15T18:18:05.440096+00:00",
     "python_version": "3.11.9",
     "library_versions": {
       "numpy": "2.4.6",

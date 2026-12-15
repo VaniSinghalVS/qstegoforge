@@ -625,7 +625,7 @@ QStegoForge v2 Report Numbers (n=633)
 
 [Section i]
   python_version: 3.11.9 (version) <- results_v2/final/a3_16_32_benchmark.json :: _metadata.python_version
-  code_fingerprint: 22aa33d9d3f897bf086936937d93eee7dfb6b8e24028de7b6ef01f2fc9fe5c60 (sha256) <- results_v2/final/a3_16_32_benchmark.json :: _metadata.code_fingerprint
+  code_fingerprint: e06563b73b1d890ad77f9ab780db4349d732752d341807011d22b79058f55488 (sha256) <- results_v2/final/a3_16_32_benchmark.json :: _metadata.code_fingerprint
   lib_cryptography: 51.0.1 (version) <- results_v2/final/a3_16_32_benchmark.json :: _metadata.library_versions.cryptography
   lib_kyber-py: 1.2.0 (version) <- results_v2/final/a3_16_32_benchmark.json :: _metadata.library_versions.kyber-py
   lib_matplotlib: 3.11.2 (version) <- results_v2/final/a3_16_32_benchmark.json :: _metadata.library_versions.matplotlib
