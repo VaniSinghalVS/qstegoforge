@@ -1,0 +1,72 @@
+{
+  "phase": "8_final",
+  "status": "completed",
+  "tests_v2": "88 passed in 728.26s",
+  "tests_legacy": "6 passed in 1.50s",
+  "report_numbers_total": 633,
+  "report_numbers_by_section": {
+    "a": 113,
+    "b": 154,
+    "c": 18,
+    "d": 93,
+    "e": 101,
+    "f": 44,
+    "g": 64,
+    "h": 19,
+    "i": 27
+  },
+  "immutable_qsf2_hashes": {
+    "qsf2/__init__.py": "ce65182e4b05403adda11d70aa9788c77c6a9fc5646c32390f1d016ff85d0429",
+    "qsf2/a3.py": "cc59650bc7aa20564ad4f1494754d831d04591267b9d058f50dcc2f675cf07cb",
+    "qsf2/a3_quantum.py": "9e31816dc01cf7fe7059377523ea93cf868733b012931b94eaa44c490f8bb8cb",
+    "qsf2/attacks.py": "2ab84909a86220bc2e0263411384cb84ed16a6d9164da1e2c2326d310bb54242",
+    "qsf2/baselines.py": "085950fb1607611583c55bb905b933cc59ce8ecec584a0060ba32b6ab4d8b647",
+    "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+    "qsf2/hybrid.py": "2cd47421458d379f7500d3d8532d0bd2c7d2b7d62a162ba7a000d61bcd69ade5",
+    "qsf2/hybrid_a2.py": "ed719cbb09111dddabb5821a32915a93ff817666bb07a3ef62ca5bc1fde5bd33",
+    "qsf2/metrics.py": "02c8a2e2f00a1a2b3c05fadf4ab51ed7ec06cfa115e7e39ae65224cbe1a1e252",
+    "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b",
+    "qsf2/scheme.py": "37efc7ef3a76261eeb5d4c742de4187f81c024fb965cabb618a35b13f7e63dcd",
+    "qsf2/sweep.py": "3e369d48c6d33e94bd060d8b44c116776a62b45d402e81bc42348639bb3964b4"
+  },
+  "created_files_sha256": {
+    "phase8/__init__.py": "0f20e4dd451606cf7567774116b26cf6cdfff2d0a92208c0e98fb3301c391fe6",
+    "phase8/run_final_a3_benchmark.py": "6859ff8379ea09741e203353dbf1421aca5b1f02225ae380d7d835b884db190e",
+    "phase8/report_numbers.py": "2158468c34157a6d8afc97f7a4d2fbd263433ac1d254be3edecafae6c00ce572",
+    "phase8/deviations_register.py": "2ad1087fab6825fd708bef3ab270ec543467ce627099ed69bde8a86f5cf4bcdc",
+    "phase8/compare_json.py": "dcdca74d5baa239e6f2d15d5a68fa3ebc0a00c8ca658bf87a4d0b33fedfba605",
+    "phase8/reproduce.ps1": "52c1f353d36a989ca02cb96208ecac5832d55e57c0defa48d4fbd45d720f7297",
+    "tests_v2/test_report_numbers.py": "6ff541021d6737eb1bf3ca7db01d7e6bdcc5f7458aa0c397e88ec6355b180a5e",
+    "README_V2.md": "b80fa8389c31fcc595a0950f8770d544ffb51b47baa6d2ddf30dbc5879d3443b",
+    "results_v2/final/a3_16_32_benchmark.json": "a2ad08725ef144479074c93f1e03bcf1c17ccbb573e9706a1770308647f28265",
+    "results_v2/final/report_numbers.json": "3f95307817ab66ae12ba5b9ed596abc777bf7b67aa7ce84adc2769c5431b354e",
+    "results_v2/final/report_numbers.txt": "35e782dfa1b40fd6685106086ef0a236fc7e611071580bb4e1ae92d6bacadad1",
+    "results_v2/final/deviations_register.json": "3367f1dae8aef691c8368356c5f78fe2a9f61efde47fa49ee09344756a180836"
+  },
+  "tests_removed_or_relaxed": [],
+  "deviations": [
+    "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox.",
+    "phase8/deviations_register.py records locked_manifest_sha256 so report_numbers.py can reference it with a valid results_v2 JSON path."
+  ],
+  "_metadata": {
+    "code_fingerprint": "40466210c9e4cfad483207b3339b45c076b2a0352d01a9b375c90a94dd11f87e",
+    "utc_timestamp": "2026-12-14T18:40:27.449032+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 3100,
+    "mode": "classical"
+  }
+}

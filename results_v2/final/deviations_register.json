@@ -1,0 +1,2289 @@
+{
+  "phase": "8_final",
+  "locked_manifest_sha256": "f0289ce1d6c47271754f841f34bf60fa655e3c95326037309f2675b5e8bf3a59",
+  "n_phase_summaries": 17,
+  "phases": {
+    "phase0": {
+      "source_file": "results_v2/phase0/phase_summary.json",
+      "phase_id": "phase0",
+      "status": "unknown",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "pytest was not installed in .venv; installed pytest 9.2.0 into .venv to run the existing tests/ suite. Running pytest without a target path collects liboqs/tests/ (C library tests requiring build/ and yaml), so baseline_tests.json ran pytest tests/ -v matching out_tests.txt (6 tests, 6 passed).",
+        "In the sandbox environment, LOCALAPPDATA was pointed to a writable scratch directory when invoking qiskit transpiler/stevedore so stevedore plugin cache file creation would not stall."
+      ],
+      "acceptance_checks": {
+        "A_no_git": {
+          "status": "PASS",
+          "git_exists": false
+        },
+        "B_verify_locked": {
+          "status": "PASS",
+          "hashes_verified": 490
+        },
+        "C_write_json_guards": {
+          "status": "PASS",
+          "outside_results_v2": "ValueError: Refusing to write outside results_v2/: results/x.json (resolved: D:\\VIT\\DWS project\\qstegoforge_v2\\results\\x.json)",
+          "existing_without_overwrite": "FileExistsError: Refusing to overwrite existing file without overwrite=True: D:\\VIT\\DWS project\\qstegoforge_v2\\results_v2\\phase0\\env.json"
+        },
+        "D_phase0_files_and_counts": {
+          "status": "PASS",
+          "manifest_count": 50,
+          "dataset_hashes_entry_count": 50
+        }
+      }
+    },
+    "phase1": {
+      "source_file": "results_v2/phase1/phase_summary.json",
+      "phase_id": "phase1",
+      "status": "unknown",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory in the sandbox so stevedore (qiskit transpiler) could write its entry-point cache without stalling."
+      ],
+      "acceptance_checks": {
+        "A_protected_py_unchanged": {
+          "status": "PASS",
+          "checked_count": 35,
+          "missing": [],
+          "extra": [],
+          "mismatched": []
+        },
+        "B_verify_locked": {
+          "status": "PASS",
+          "hashes_verified": 490
+        },
+        "C_pytest_suites": {
+          "status": "PASS",
+          "tests_v2_returncode": 0,
+          "tests_v2_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 7 items\n\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [ 14%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [ 28%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 42%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 57%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 71%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 85%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [100%]\n\n============================== 7 passed in 1.39s ==============================\n",
+          "tests_orig_returncode": 0,
+          "tests_orig_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 2.12s ==============================\n",
+          "tests_orig_env_workaround": "LOCALAPPDATA pointed to writable scratch directory for stevedore/qiskit transpiler cache"
+        },
+        "D_crypto_report_fields": {
+          "status": "PASS",
+          "missing_fields": [],
+          "missing_timings": [],
+          "cpu_name": "12th Gen Intel(R) Core(TM) i5-12500H"
+        },
+        "E_printed_sizes": {
+          "status": "PASS",
+          "ml_kem_512": {
+            "ek_bytes": 800,
+            "dk_bytes": 1632,
+            "ct_bytes": 768,
+            "K_bytes": 32
+          },
+          "ml_dsa_44": {
+            "pk_bytes": 1312,
+            "sk_bytes": 2560,
+            "signature_bytes": 2420
+          }
+        },
+        "F_fingerprint_and_files": {
+          "status": "PASS",
+          "code_fingerprint": "b34a70869a8c92ab831c2ebc6d324998e425b81c67562b0b26598506e5534a6b"
+        },
+        "G_deterministic_seeding": {
+          "status": "PASS",
+          "comparison": {
+            "kem_keygen_same_ek_eq": true,
+            "kem_keygen_same_dk_eq": true,
+            "kem_keygen_diff_ek_ne": true,
+            "kem_keygen_diff_dk_ne": true,
+            "kem_encaps_same_ct_eq": true,
+            "kem_encaps_same_K_eq": true,
+            "kem_encaps_diff_ct_ne": true,
+            "kem_encaps_diff_K_ne": true,
+            "sig_keygen_same_pk_eq": true,
+            "sig_keygen_same_sk_eq": true,
+            "sig_keygen_diff_pk_ne": true,
+            "sig_keygen_diff_sk_ne": true,
+            "sig_sign_same_eq": true,
+            "sig_sign_diff_ne": true,
+            "sample_hex_prefixes": {
+              "ek_777": "153166ab7304b8761eb11aba",
+              "ek_778": "fb983e5c509157476d81a08e",
+              "ct_888": "52a816678c35c1a7e70d405b",
+              "ct_889": "d18f4e564a4df80ea45d160e",
+              "K_888": "c019b0eaf793eff3b7f9025e",
+              "K_889": "bba3b6bae1dfc7f85243eae9",
+              "pk_999": "d4e4606adfcee3ff2d27dc20",
+              "pk_1000": "9bf8b14a2cfbca42ead4e968",
+              "sig_555": "a3ad7caf044d12b00c5ba222",
+              "sig_556": "a59bb1ab4ba0990a2736505d"
+            }
+          }
+        }
+      }
+    },
+    "phase1_1": {
+      "source_file": "results_v2/phase1_1/phase_summary.json",
+      "phase_id": "phase1_1",
+      "status": "unknown",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "pip freeze without --disable-pip-version-check stalled after printing all 36 lines in the offline sandbox; --disable-pip-version-check exited 0 with identical 36 lines.",
+        "Original pytest tests/ used LOCALAPPDATA pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+      ],
+      "acceptance_checks": {
+        "A_verify_locked": {
+          "status": "PASS",
+          "hashes_verified": 490
+        },
+        "B_pytest_tests_v2": {
+          "status": "PASS",
+          "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 15 items\n\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [  6%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [ 13%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 20%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 26%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 33%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 40%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [ 46%]\ntests_v2/test_crypto.py::test_block_sites_all_blocks_5_keys_overlap PASSED [ 53%]\ntests_v2/test_crypto.py::test_block_payload_bits_layout_and_global_reconstruction PASSED [ 60%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts PASSED [ 66%]\ntests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence PASSED [ 73%]\ntests_v2/test_crypto.py::test_permutation_uniformity_n4_24000_trials PASSED [ 80%]\ntests_v2/test_crypto.py::test_negative_tamper_single_bit_kem_and_dsa PASSED [ 86%]\ntests_v2/test_crypto.py::test_nist_acvp_vectors_ml_kem_512_and_ml_dsa_44 PASSED [ 93%]\ntests_v2/test_crypto.py::test_crypto_shape_and_dtype_validation PASSED   [100%]\n\n============================= 15 passed in 4.02s ==============================\n"
+        },
+        "C_pytest_tests_orig": {
+          "status": "PASS",
+          "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 2.00s ==============================\n"
+        },
+        "D_requirements_v2_matches_pip_freeze": {
+          "status": "PASS",
+          "diffs": []
+        },
+        "E_items_2a_to_2f_passing_tests": {
+          "status": "PASS",
+          "tests": [
+            "test_block_sites_all_blocks_5_keys_overlap",
+            "test_block_payload_bits_layout_and_global_reconstruction",
+            "test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts",
+            "test_keystream_fresh_encapsulation_independence",
+            "test_permutation_uniformity_n4_24000_trials",
+            "test_negative_tamper_single_bit_kem_and_dsa"
+          ]
+        },
+        "F_allowed_folders_only": {
+          "status": "PASS",
+          "files": {
+            "modified": {
+              "tests_v2/test_crypto.py": "f0019511b9026579bceafa840e74d8c5c5e490cb8cd71aef993efe9da3e394be"
+            },
+            "created": {
+              "phase1_1/run_phase1_1.py": "f3cb7c9d99c6b16535b8d94ba4810c8b43f57a70453bfb54d68f37275ac8cc14",
+              "results_v2/phase1_1/report.json": "9469d8e7a60d5c7999df4447b1d88175c49c8dd4f2303ec2ef23fd8ac87c398b"
+            },
+            "verified_unchanged": {
+              "requirements_v2.txt": "e0d55b50904559620901026b8ed5addc25c107bcbfe3d88bc6f28f70e6294e59",
+              "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b"
+            }
+          }
+        },
+        "G_report_and_summary_metadata": {
+          "status": "PASS"
+        }
+      }
+    },
+    "phase2": {
+      "source_file": "results_v2/phase2/phase_summary.json",
+      "phase_id": "phase2",
+      "status": "unknown",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox.",
+        "In tests_v2/ and phase2/, dataset PNGs are loaded via PIL.Image.open instead of cv2.imread because repeated cv2.imread calls in pytest triggered Windows fatal exception 0xc0000008 on PNG ICC profile handling."
+      ],
+      "acceptance_checks": {
+        "A_verify_locked": {
+          "status": "PASS",
+          "hashes_verified": 490
+        },
+        "B_pytest_tests_v2": {
+          "status": "FAIL",
+          "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 27 items\n\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [  3%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [  7%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 11%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 14%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 18%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 22%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [ 25%]\ntests_v2/test_crypto.py::test_block_sites_all_blocks_5_keys_overlap PASSED [ 29%]\ntests_v2/test_crypto.py::test_block_payload_bits_layout_and_global_reconstruction PASSED [ 33%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts PASSED [ 37%]\ntests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence FAILED [ 40%]\ntests_v2/test_crypto.py::test_permutation_uniformity_n4_24000_trials PASSED [ 44%]\ntests_v2/test_crypto.py::test_negative_tamper_single_bit_kem_and_dsa PASSED [ 48%]\ntests_v2/test_crypto.py::test_nist_acvp_vectors_ml_kem_512_and_ml_dsa_44 PASSED [ 51%]\ntests_v2/test_crypto.py::test_crypto_shape_and_dtype_validation PASSED   [ 55%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_kem_encaps_decaps_roundtrip PASSED [ 59%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_sig_sign_passes_unseeded_library_verify PASSED [ 62%]\ntests_v2/test_quantum_equiv.py::test_neqr_decode_raises_on_invalid_state_count PASSED [ 66%]\ntests_v2/test_quantum_equiv.py::test_quantum_equals_classical_embed_and_verify_clean_and_tampered PASSED [ 70%]\ntests_v2/test_scheme.py::test_verify_signature_has_no_pk PASSED          [ 74%]\ntests_v2/test_scheme.py::test_image_validation_no_resize_or_pad PASSED   [ 77%]\ntests_v2/test_scheme.py::test_substitution_semantics_and_non_site_untouched PASSED [ 81%]\ntests_v2/test_scheme.py::test_clean_roundtrip_all_4_images_classical PASSED [ 85%]\ntests_v2/test_scheme.py::test_seeded_determinism_and_reembed_digest PASSED [ 88%]\ntests_v2/test_scheme.py::test_wrong_dk_fails_verification PASSED         [ 92%]\ntests_v2/test_scheme.py::test_tamper_smoke_aligned_and_straddling_blackouts PASSED [ 96%]\ntests_v2/test_scheme.py::test_documented_lsb_limitations PASSED          [100%]\n\n================================== FAILURES ===================================\n_______________ test_keystream_fresh_encapsulation_independence _______________\n\n    def test_keystream_fresh_encapsulation_independence():\n        import cv2\n    \n        img1 = cv2.imread(str(REPO_ROOT / \"datasets\" / \"celeba\" / \"001.png\"), cv2.IMREAD_GRAYSCALE)\n        img2 = cv2.imread(str(REPO_ROOT / \"datasets\" / \"coco\" / \"001.png\"), cv2.IMREAD_GRAYSCALE)\n>       assert img1 is not None and img2 is not None\nE       assert (array([[192, 192, 193, ..., 230, 230, 230],\\n       [193, 193, 193, ..., 230, 230, 230],\\n       [194, 194, 194, ..., 230, 230, 230],\\n       ...,\\n       [253, 253, 253, ..., 126, 125, 123],\\n       [253, 253, 253, ..., 123, 121, 118],\\n       [253, 253, 253, ..., 118, 117, 115]], shape=(256, 256), dtype=uint8) is not None and None is not None)\n\ntests_v2\\test_crypto.py:263: AssertionError\n=========================== short test summary info ===========================\nFAILED tests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence\n================== 1 failed, 26 passed in 200.38s (0:03:20) ===================\n"
+        },
+        "C_pytest_tests_orig": {
+          "status": "PASS",
+          "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 2.02s ==============================\n"
+        },
+        "D_task0_provenance_and_task0b": {
+          "status": "PASS",
+          "liboqs_provenance": {
+            "in_phase0_fingerprint_included_paths": false,
+            "in_phase0_excluded_folders": true,
+            "total_bytes": 198249763,
+            "total_mib": 189.07,
+            "file_count": 7097,
+            "has_dot_git": true,
+            "git_head_commit": "97f6b86b1b6d109cfd43cf276ae39c2e776aed80",
+            "license_file": "liboqs/LICENSE.txt",
+            "license_sha256": "dc8b08cba0e7165454d0154c736e9901d8a85166554af92b470a1ee8dc8f3e60",
+            "license_summary": "MIT License (Copyright (c) 2016-2024 The Open Quantum Safe project authors)",
+            "acvp_vector_sha256": {
+              "ML-KEM-keyGen-FIPS203/internalProjection.json": "4905fb814cce99243a8de96eed1d1b0031b4aadea2a883d0724cda78ea604374",
+              "ML-KEM-encapDecap-FIPS203/internalProjection.json": "2cb370d3d36e247beaa2d15eeb804f9e4e43899ec6fa34f9b340b692cdbd983c",
+              "ML-DSA-keyGen-FIPS204/internalProjection.json": "f6e36caecb05050313e0fe6a7f2727668c844bfe6c2455e0b2c48610f9003c65",
+              "ML-DSA-sigGen-FIPS204/internalProjection.json": "a025ec090b140eb5af699a1cb95be6bc9de7ab813ea7ab4f7b3f87dfe8952ed1",
+              "ML-DSA-sigVer-FIPS204/internalProjection.json": "2f9fd74ed6242a7fdae10ea124317986d89004fe1fc3aa29786fd8391f018f69"
+            },
+            "created_or_downloaded_by_agent": false
+          }
+        },
+        "E_clean_roundtrip_and_signature": {
+          "status": "PASS",
+          "verify_params": [
+            "img",
+            "dk",
+            "ct",
+            "mode"
+          ],
+          "task3a": [
+            {
+              "image": "celeba/001.png",
+              "input_sha256": "e77488ea8962960ac73b06c5b857738906ee2a75c2f8c3eaa4fa03c06248c32c",
+              "embed_seed": 2100,
+              "authentic_global": true,
+              "authentic_strict": true,
+              "n_flagged": 0,
+              "payload_bits_total": 8448,
+              "fraction_pixels_used": 0.12890625,
+              "pixels_changed": 4294,
+              "max_abs_diff": 1,
+              "psnr": 59.9669825139138,
+              "psnr_min_bound": 48.1308036086791,
+              "ssim": 0.9994620809793204,
+              "embed_time_sec": 0.04423700000188546,
+              "verify_time_sec": 0.04653170000528917
+            },
+            {
+              "image": "coco/001.png",
+              "input_sha256": "d11b72027a3afe3340b1f883651b7597ed7d77286d1e1f1781dbf442935a4242",
+              "embed_seed": 2101,
+              "authentic_global": true,
+              "authentic_strict": true,
+              "n_flagged": 0,
+              "payload_bits_total": 8448,
+              "fraction_pixels_used": 0.12890625,
+              "pixels_changed": 4117,
+              "max_abs_diff": 1,
+              "psnr": 60.14979424494123,
+              "psnr_min_bound": 48.1308036086791,
+              "ssim": 0.9997942737168484,
+              "embed_time_sec": 0.044526500001666136,
+              "verify_time_sec": 0.044611400000576396
+            },
+            {
+              "image": "documents/001.png",
+              "input_sha256": "a223e4e2dbc21960dfbaf35f8e14946a448e7792f8fd4cd8d65d5e03399c05bb",
+              "embed_seed": 2102,
+              "authentic_global": true,
+              "authentic_strict": true,
+              "n_flagged": 0,
+              "payload_bits_total": 8448,
+              "fraction_pixels_used": 0.12890625,
+              "pixels_changed": 4257,
+              "max_abs_diff": 1,
+              "psnr": 60.00456641314473,
+              "psnr_min_bound": 48.1308036086791,
+              "ssim": 0.9992278072571014,
+              "embed_time_sec": 0.043752000005042646,
+              "verify_time_sec": 0.044359899999108166
+            },
+            {
+              "image": "synthetic_rng777",
+              "input_sha256": "5eea723760da15790d927b8f07c242e320e7485d44ade195fd120df9a01e22dd",
+              "embed_seed": 2103,
+              "authentic_global": true,
+              "authentic_strict": true,
+              "n_flagged": 0,
+              "payload_bits_total": 8448,
+              "fraction_pixels_used": 0.12890625,
+              "pixels_changed": 4179,
+              "max_abs_diff": 1,
+              "psnr": 60.08487920347983,
+              "psnr_min_bound": 48.1308036086791,
+              "ssim": 0.9999940347042707,
+              "embed_time_sec": 0.04601140000158921,
+              "verify_time_sec": 0.04497999999875901
+            }
+          ],
+          "task3b": {
+            "image": "celeba/001.png",
+            "embed_seed": 2200,
+            "reembed_seed": 2201,
+            "same_watermarked_bytes": true,
+            "same_ct": true,
+            "reembed_same_global_digest": true
+          }
+        },
+        "F_wrong_dk_and_tamper_smoke": {
+          "status": "PASS",
+          "task3c": {
+            "image": "coco/001.png",
+            "wrong_dk_seed": 2300,
+            "authentic_global": false,
+            "authentic_strict": false,
+            "n_flagged": 256
+          },
+          "task3d_aligned": {
+            "label": "aligned_32x32",
+            "blackout_region": [
+              32,
+              64,
+              48,
+              80
+            ],
+            "authentic_global": false,
+            "authentic_strict": false,
+            "n_flagged": 139,
+            "gt_blocks": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "flagged_blocks": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                0,
+                9
+              ],
+              [
+                0,
+                12
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                0,
+                15
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                9
+              ],
+              [
+                1,
+                13
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                3,
+                11
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                3,
+                15
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                4,
+                13
+              ],
+              [
+                4,
+                14
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                5,
+                9
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                5,
+                13
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                6,
+                8
+              ],
+              [
+                6,
+                11
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                6,
+                14
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                7,
+                6
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                7,
+                13
+              ],
+              [
+                7,
+                15
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                10
+              ],
+              [
+                8,
+                11
+              ],
+              [
+                8,
+                15
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                9,
+                8
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                9,
+                10
+              ],
+              [
+                9,
+                11
+              ],
+              [
+                9,
+                14
+              ],
+              [
+                9,
+                15
+              ],
+              [
+                10,
+                0
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                10,
+                5
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                10,
+                7
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                10,
+                15
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                11,
+                5
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                8
+              ],
+              [
+                11,
+                12
+              ],
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                12,
+                0
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                12,
+                4
+              ],
+              [
+                12,
+                8
+              ],
+              [
+                12,
+                9
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                12,
+                13
+              ],
+              [
+                13,
+                0
+              ],
+              [
+                13,
+                4
+              ],
+              [
+                13,
+                5
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                13,
+                13
+              ],
+              [
+                13,
+                15
+              ],
+              [
+                14,
+                2
+              ],
+              [
+                14,
+                4
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                14,
+                8
+              ],
+              [
+                14,
+                10
+              ],
+              [
+                14,
+                12
+              ],
+              [
+                14,
+                13
+              ],
+              [
+                14,
+                14
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                15,
+                9
+              ]
+            ],
+            "exact_set_equality": false,
+            "false_flags_count": 135,
+            "misses_count": 0,
+            "misses_blocks": [],
+            "gt_tamper_scores": [
+              0.48484848484848486,
+              0.6060606060606061,
+              0.6060606060606061,
+              0.6060606060606061
+            ],
+            "false_flag_tamper_score_min": 0.030303030303030304,
+            "false_flag_tamper_score_max": 0.030303030303030304,
+            "false_flag_note": "Untouched blocks flagged with mismatch_count=1 (tamper_score=1/33) fail on bit 32 (the global-digest bit) because global D changed."
+          },
+          "task3d_straddle": {
+            "label": "straddle_16x16",
+            "blackout_region": [
+              40,
+              56,
+              40,
+              56
+            ],
+            "authentic_global": false,
+            "authentic_strict": false,
+            "n_flagged": 125,
+            "gt_blocks": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "flagged_blocks": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                8
+              ],
+              [
+                0,
+                10
+              ],
+              [
+                0,
+                13
+              ],
+              [
+                0,
+                15
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                1,
+                12
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                2,
+                9
+              ],
+              [
+                2,
+                11
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                3,
+                15
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                4,
+                14
+              ],
+              [
+                4,
+                15
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                5,
+                11
+              ],
+              [
+                5,
+                14
+              ],
+              [
+                5,
+                15
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                6,
+                5
+              ],
+              [
+                6,
+                7
+              ],
+              [
+                6,
+                12
+              ],
+              [
+                6,
+                13
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                7,
+                8
+              ],
+              [
+                7,
+                9
+              ],
+              [
+                7,
+                10
+              ],
+              [
+                7,
+                11
+              ],
+              [
+                7,
+                13
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                8,
+                9
+              ],
+              [
+                8,
+                13
+              ],
+              [
+                8,
+                15
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                9,
+                9
+              ],
+              [
+                9,
+                12
+              ],
+              [
+                9,
+                14
+              ],
+              [
+                9,
+                15
+              ],
+              [
+                10,
+                0
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                10,
+                5
+              ],
+              [
+                10,
+                6
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                10,
+                11
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                10,
+                13
+              ],
+              [
+                10,
+                14
+              ],
+              [
+                11,
+                2
+              ],
+              [
+                11,
+                6
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                11,
+                10
+              ],
+              [
+                11,
+                11
+              ],
+              [
+                11,
+                13
+              ],
+              [
+                11,
+                15
+              ],
+              [
+                12,
+                0
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                12,
+                4
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                12,
+                10
+              ],
+              [
+                12,
+                14
+              ],
+              [
+                12,
+                15
+              ],
+              [
+                13,
+                7
+              ],
+              [
+                13,
+                8
+              ],
+              [
+                13,
+                9
+              ],
+              [
+                13,
+                10
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                13,
+                12
+              ],
+              [
+                13,
+                14
+              ],
+              [
+                14,
+                1
+              ],
+              [
+                14,
+                3
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                14,
+                15
+              ],
+              [
+                15,
+                1
+              ],
+              [
+                15,
+                4
+              ],
+              [
+                15,
+                5
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                15,
+                7
+              ],
+              [
+                15,
+                8
+              ],
+              [
+                15,
+                9
+              ],
+              [
+                15,
+                10
+              ],
+              [
+                15,
+                11
+              ],
+              [
+                15,
+                12
+              ],
+              [
+                15,
+                14
+              ]
+            ],
+            "exact_set_equality": false,
+            "false_flags_count": 121,
+            "misses_count": 0,
+            "misses_blocks": [],
+            "gt_tamper_scores": [
+              0.5151515151515151,
+              0.5151515151515151,
+              0.5757575757575758,
+              0.42424242424242425
+            ],
+            "false_flag_tamper_score_min": 0.030303030303030304,
+            "false_flag_tamper_score_max": 0.030303030303030304,
+            "false_flag_note": "Untouched blocks flagged with mismatch_count=1 (tamper_score=1/33) fail on bit 32 (the global-digest bit) because global D changed."
+          }
+        },
+        "G_limitation_tests": {
+          "status": "PASS",
+          "task3e": {
+            "image": "celeba/002.png",
+            "non_site_lsb_flip": {
+              "block": [
+                0,
+                0
+              ],
+              "offset": 0,
+              "authentic_global": true,
+              "authentic_strict": true,
+              "n_flagged": 0
+            },
+            "site_lsb_flip": {
+              "block": [
+                0,
+                0
+              ],
+              "offset": 117,
+              "authentic_global": true,
+              "authentic_strict": false,
+              "n_flagged": 1,
+              "flagged_blocks": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            }
+          }
+        },
+        "H_quantum_equiv": {
+          "status": "PASS",
+          "images_run_count": 4,
+          "runs": [
+            {
+              "image": "celeba/001.png",
+              "input_sha256": "e77488ea8962960ac73b06c5b857738906ee2a75c2f8c3eaa4fa03c06248c32c",
+              "embed_seed": 2100,
+              "embed_watermarked_equal": true,
+              "embed_ct_equal": true,
+              "verify_clean_fields_equal": true,
+              "embed_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 1031,
+                "depth_max": 2607,
+                "depth_mean": 1734.484375,
+                "gate_counts_total": {
+                  "x": 557958,
+                  "mcx": 306930,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2179.5234375,
+                  "mcx": 1198.9453125,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 64.94279650001408,
+                "wall_time_mean_per_block_sec": 0.25368279882818
+              },
+              "verify_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 975,
+                "depth_max": 2542,
+                "depth_mean": 1685.67578125,
+                "gate_counts_total": {
+                  "x": 523766,
+                  "mcx": 302636,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2045.9609375,
+                  "mcx": 1182.171875,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 62.77897190001386,
+                "wall_time_mean_per_block_sec": 0.24523035898442913
+              }
+            },
+            {
+              "image": "coco/001.png",
+              "input_sha256": "d11b72027a3afe3340b1f883651b7597ed7d77286d1e1f1781dbf442935a4242",
+              "embed_seed": 2101,
+              "embed_watermarked_equal": true,
+              "embed_ct_equal": true,
+              "verify_clean_fields_equal": true,
+              "embed_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 1122,
+                "depth_max": 1857,
+                "depth_mean": 1501.81640625,
+                "gate_counts_total": {
+                  "x": 557412,
+                  "mcx": 247622,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2177.390625,
+                  "mcx": 967.2734375,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 61.18924760005757,
+                "wall_time_mean_per_block_sec": 0.23902049843772488
+              },
+              "verify_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 1064,
+                "depth_max": 1805,
+                "depth_mean": 1455.4921875,
+                "gate_counts_total": {
+                  "x": 524288,
+                  "mcx": 243582,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2048.0,
+                  "mcx": 951.4921875,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 62.273566300049424,
+                "wall_time_mean_per_block_sec": 0.24325611835956806
+              }
+            },
+            {
+              "image": "documents/001.png",
+              "input_sha256": "a223e4e2dbc21960dfbaf35f8e14946a448e7792f8fd4cd8d65d5e03399c05bb",
+              "embed_seed": 2102,
+              "embed_watermarked_equal": true,
+              "embed_ct_equal": true,
+              "verify_clean_fields_equal": true,
+              "embed_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 1318,
+                "depth_max": 2620,
+                "depth_mean": 2132.15625,
+                "gate_counts_total": {
+                  "x": 558492,
+                  "mcx": 408680,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2181.609375,
+                  "mcx": 1596.40625,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 73.91669920000277,
+                "wall_time_mean_per_block_sec": 0.2887371062500108
+              },
+              "verify_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 1262,
+                "depth_max": 2544,
+                "depth_mean": 2075.359375,
+                "gate_counts_total": {
+                  "x": 524288,
+                  "mcx": 402268,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2048.0,
+                  "mcx": 1571.359375,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 71.70825570001762,
+                "wall_time_mean_per_block_sec": 0.2801103738281938
+              }
+            },
+            {
+              "image": "synthetic_rng777",
+              "input_sha256": "5eea723760da15790d927b8f07c242e320e7485d44ade195fd120df9a01e22dd",
+              "embed_seed": 2103,
+              "embed_watermarked_equal": true,
+              "embed_ct_equal": true,
+              "verify_clean_fields_equal": true,
+              "embed_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 1515,
+                "depth_max": 1642,
+                "depth_mean": 1573.4140625,
+                "gate_counts_total": {
+                  "x": 555680,
+                  "mcx": 266327,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2170.625,
+                  "mcx": 1040.33984375,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 64.04213420001179,
+                "wall_time_mean_per_block_sec": 0.25016458671879604
+              },
+              "verify_quantum_stats": {
+                "n_blocks": 256,
+                "qubits_per_block": 16,
+                "all_256_nonzero_states": true,
+                "min_nonzero_states": 256,
+                "max_nonzero_states": 256,
+                "depth_min": 1454,
+                "depth_max": 1593,
+                "depth_mean": 1526.0859375,
+                "gate_counts_total": {
+                  "x": 522234,
+                  "mcx": 262149,
+                  "h": 2048
+                },
+                "gate_counts_mean_per_block": {
+                  "x": 2039.9765625,
+                  "mcx": 1024.01953125,
+                  "h": 8.0
+                },
+                "wall_time_total_sec": 62.541843099977996,
+                "wall_time_mean_per_block_sec": 0.24430407460928905
+              }
+            }
+          ],
+          "tampered_verify_eq": true
+        },
+        "I_report_and_summary_metadata": {
+          "status": "PASS"
+        },
+        "J_allowed_folders_only": {
+          "status": "PASS"
+        }
+      }
+    },
+    "phase2_1": {
+      "source_file": "results_v2/phase2_1/phase_summary.json",
+      "phase_id": "phase2_1",
+      "status": "unknown",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+      ],
+      "acceptance_checks": {
+        "A_verify_locked": {
+          "status": "PASS",
+          "hashes_verified": 490
+        },
+        "B_phase2_and_crypto_quantum_unchanged": {
+          "status": "PASS",
+          "hashes": {
+            "results_v2/phase2/report.json": "18b1a7de97b311b5eae88ed377aa597fc1d353751f45e1d629ac73bb457ba9d7",
+            "results_v2/phase2/phase_summary.json": "865414701733d7bd78a7fcc4131b68f709840110535905f93276b423275a9ba3",
+            "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+            "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b"
+          }
+        },
+        "C_task2_loader_counts": {
+          "status": "PASS",
+          "task2": {
+            "total": 50,
+            "equal": 50,
+            "not_equal": 0,
+            "diffs": [],
+            "returncode": 0,
+            "scheme_py_loader": "Accepts np.ndarray directly (no file I/O)",
+            "phase2_run_phase2_loader": "PIL.Image.open(path) -> np.asarray(im, dtype=np.uint8)"
+          }
+        },
+        "D_pytest_suites": {
+          "status": "PASS",
+          "tests_v2_returncode": 0,
+          "tests_v2_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 28 items\n\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [  3%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [  7%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 10%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 14%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 17%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 21%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [ 25%]\ntests_v2/test_crypto.py::test_block_sites_all_blocks_5_keys_overlap PASSED [ 28%]\ntests_v2/test_crypto.py::test_block_payload_bits_layout_and_global_reconstruction PASSED [ 32%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts PASSED [ 35%]\ntests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence PASSED [ 39%]\ntests_v2/test_crypto.py::test_permutation_uniformity_n4_24000_trials PASSED [ 42%]\ntests_v2/test_crypto.py::test_negative_tamper_single_bit_kem_and_dsa PASSED [ 46%]\ntests_v2/test_crypto.py::test_nist_acvp_vectors_ml_kem_512_and_ml_dsa_44 PASSED [ 50%]\ntests_v2/test_crypto.py::test_crypto_shape_and_dtype_validation PASSED   [ 53%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_kem_encaps_decaps_roundtrip PASSED [ 57%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_sig_sign_passes_unseeded_library_verify PASSED [ 60%]\ntests_v2/test_quantum_equiv.py::test_neqr_decode_raises_on_invalid_state_count PASSED [ 64%]\ntests_v2/test_quantum_equiv.py::test_quantum_equals_classical_embed_and_verify_clean_and_tampered PASSED [ 67%]\ntests_v2/test_scheme.py::test_verify_signature_has_no_pk PASSED          [ 71%]\ntests_v2/test_scheme.py::test_image_validation_no_resize_or_pad PASSED   [ 75%]\ntests_v2/test_scheme.py::test_substitution_semantics_and_non_site_untouched PASSED [ 78%]\ntests_v2/test_scheme.py::test_clean_roundtrip_all_4_images_classical PASSED [ 82%]\ntests_v2/test_scheme.py::test_seeded_determinism_and_reembed_digest PASSED [ 85%]\ntests_v2/test_scheme.py::test_wrong_dk_fails_verification PASSED         [ 89%]\ntests_v2/test_scheme.py::test_tamper_smoke_aligned_and_straddling_blackouts PASSED [ 92%]\ntests_v2/test_scheme.py::test_documented_lsb_limitations PASSED          [ 96%]\ntests_v2/test_scheme.py::test_tamper_suite_exact_equality_three_images PASSED [100%]\n\n======================= 28 passed in 199.89s (0:03:19) ========================\n",
+          "tests_orig_returncode": 0,
+          "tests_orig_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 1.65s ==============================\n"
+        },
+        "E_task3_exact_equality": {
+          "status": "PASS",
+          "evaluated": 21,
+          "excluded": 0
+        },
+        "F_task4_site_flips": {
+          "status": "PASS",
+          "task4": {
+            "image": "celeba/002.png",
+            "subdigest_site_flip": {
+              "block": [
+                0,
+                0
+              ],
+              "site_index": 0,
+              "offset": 33,
+              "authentic_global": true,
+              "authentic_strict": false,
+              "n_flagged": 1,
+              "flagged_blocks": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "dbit_mismatch_total": 0
+            },
+            "dbit_site_flip": {
+              "block": [
+                0,
+                0
+              ],
+              "site_index": 32,
+              "offset": 236,
+              "authentic_global": false,
+              "authentic_strict": false,
+              "n_flagged": 0,
+              "flagged_blocks": [],
+              "dbit_mismatch_total": 1
+            },
+            "non_site_flip": {
+              "block": [
+                0,
+                0
+              ],
+              "offset": 0,
+              "authentic_global": true,
+              "authentic_strict": true,
+              "n_flagged": 0,
+              "dbit_mismatch_total": 0
+            }
+          }
+        },
+        "G_task5_wrong_dk_and_clean": {
+          "status": "PASS",
+          "task5": {
+            "clean": [
+              {
+                "image": "celeba/001.png",
+                "n_flagged": 0,
+                "dbit_mismatch_total": 0,
+                "authentic_global": true,
+                "authentic_strict": true
+              },
+              {
+                "image": "coco/001.png",
+                "n_flagged": 0,
+                "dbit_mismatch_total": 0,
+                "authentic_global": true,
+                "authentic_strict": true
+              },
+              {
+                "image": "documents/001.png",
+                "n_flagged": 0,
+                "dbit_mismatch_total": 0,
+                "authentic_global": true,
+                "authentic_strict": true
+              },
+              {
+                "image": "synthetic_rng777",
+                "n_flagged": 0,
+                "dbit_mismatch_total": 0,
+                "authentic_global": true,
+                "authentic_strict": true
+              }
+            ],
+            "wrong_dk": [
+              {
+                "image": "celeba/001.png",
+                "n_flagged": 256,
+                "dbit_mismatch_total": 107,
+                "authentic_global": false,
+                "authentic_strict": false
+              },
+              {
+                "image": "coco/001.png",
+                "n_flagged": 256,
+                "dbit_mismatch_total": 114,
+                "authentic_global": false,
+                "authentic_strict": false
+              },
+              {
+                "image": "documents/001.png",
+                "n_flagged": 256,
+                "dbit_mismatch_total": 130,
+                "authentic_global": false,
+                "authentic_strict": false
+              },
+              {
+                "image": "synthetic_rng777",
+                "n_flagged": 256,
+                "dbit_mismatch_total": 125,
+                "authentic_global": false,
+                "authentic_strict": false
+              }
+            ]
+          }
+        },
+        "H_task6_quantum_celeba001": {
+          "status": "PASS",
+          "task6": {
+            "image": "celeba/001.png",
+            "embed_seed": 2100,
+            "embed_bit_identical": true,
+            "verify_clean_fields_equal": true,
+            "verify_clean_n_flagged": 0,
+            "verify_clean_dbit_mismatch_total": 0,
+            "verify_tampered_aligned_32x32_fields_equal": true,
+            "verify_tampered_n_flagged": 4,
+            "verify_tampered_flagged_blocks": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "verify_tampered_dbit_mismatch_total": 137
+          }
+        },
+        "I_metadata_and_hashes": {
+          "status": "PASS"
+        },
+        "J_allowed_folders_only": {
+          "status": "PASS"
+        }
+      }
+    },
+    "phase2b": {
+      "source_file": "results_v2/phase2b/phase_summary.json",
+      "phase_id": "phase2b",
+      "status": "unknown",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+      ],
+      "acceptance_checks": {
+        "A_verify_locked": {
+          "status": "PASS",
+          "hashes_verified": 490
+        },
+        "B_pytest_suites": {
+          "status": "PASS",
+          "tests_v2_returncode": 0,
+          "tests_v2_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 30 items\n\ntests_v2/test_capacity.py::test_pqc_credential_sizes_and_signature_binding PASSED [  3%]\ntests_v2/test_capacity.py::test_capacity_budget_and_layout_n256_v3 PASSED [  6%]\ntests_v2/test_crypto.py::test_ml_kem_roundtrip_and_negative_cases PASSED [ 10%]\ntests_v2/test_crypto.py::test_ml_dsa_sign_verify_and_negative_cases PASSED [ 13%]\ntests_v2/test_crypto.py::test_deterministic_seeding PASSED               [ 16%]\ntests_v2/test_crypto.py::test_digest_invariance_and_localization_200_images PASSED [ 20%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_and_wrong_key_accuracy PASSED [ 23%]\ntests_v2/test_crypto.py::test_block_sites_properties PASSED              [ 26%]\ntests_v2/test_crypto.py::test_keyed_permutation_several_n PASSED         [ 30%]\ntests_v2/test_crypto.py::test_block_sites_all_blocks_5_keys_overlap PASSED [ 33%]\ntests_v2/test_crypto.py::test_block_payload_bits_layout_and_global_reconstruction PASSED [ 36%]\ntests_v2/test_crypto.py::test_encrypt_decrypt_all_blocks_and_distinct_block_ciphertexts PASSED [ 40%]\ntests_v2/test_crypto.py::test_keystream_fresh_encapsulation_independence PASSED [ 43%]\ntests_v2/test_crypto.py::test_permutation_uniformity_n4_24000_trials PASSED [ 46%]\ntests_v2/test_crypto.py::test_negative_tamper_single_bit_kem_and_dsa PASSED [ 50%]\ntests_v2/test_crypto.py::test_nist_acvp_vectors_ml_kem_512_and_ml_dsa_44 PASSED [ 53%]\ntests_v2/test_crypto.py::test_crypto_shape_and_dtype_validation PASSED   [ 56%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_kem_encaps_decaps_roundtrip PASSED [ 60%]\ntests_v2/test_crypto_seeded_roundtrip.py::test_seeded_sig_sign_passes_unseeded_library_verify PASSED [ 63%]\ntests_v2/test_quantum_equiv.py::test_neqr_decode_raises_on_invalid_state_count PASSED [ 66%]\ntests_v2/test_quantum_equiv.py::test_quantum_equals_classical_embed_and_verify_clean_and_tampered PASSED [ 70%]\ntests_v2/test_scheme.py::test_verify_signature_has_no_pk PASSED          [ 73%]\ntests_v2/test_scheme.py::test_image_validation_no_resize_or_pad PASSED   [ 76%]\ntests_v2/test_scheme.py::test_substitution_semantics_and_non_site_untouched PASSED [ 80%]\ntests_v2/test_scheme.py::test_clean_roundtrip_all_4_images_classical PASSED [ 83%]\ntests_v2/test_scheme.py::test_seeded_determinism_and_reembed_digest PASSED [ 86%]\ntests_v2/test_scheme.py::test_wrong_dk_fails_verification PASSED         [ 90%]\ntests_v2/test_scheme.py::test_tamper_smoke_aligned_and_straddling_blackouts PASSED [ 93%]\ntests_v2/test_scheme.py::test_documented_lsb_limitations PASSED          [ 96%]\ntests_v2/test_scheme.py::test_tamper_suite_exact_equality_three_images PASSED [100%]\n\n======================= 30 passed in 256.69s (0:04:16) ========================\n",
+          "tests_orig_returncode": 0,
+          "tests_orig_stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0 -- D:\\VIT\\DWS project\\qstegoforge_v2\\.venv\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: D:\\VIT\\DWS project\\qstegoforge_v2\ncollecting ... collected 6 items\n\ntests/test_embedder.py::test_mcx_embedding PASSED                        [ 16%]\ntests/test_kyber.py::test_kyber_kdf_correct_key PASSED                   [ 33%]\ntests/test_kyber.py::test_kyber_kdf_incorrect_key PASSED                 [ 50%]\ntests/test_neqr.py::test_neqr_roundtrip PASSED                           [ 66%]\ntests/test_verifier.py::test_verifier_pipeline_spatial PASSED            [ 83%]\ntests/test_verifier.py::test_verifier_pipeline_frequency PASSED          [100%]\n\n============================== 6 passed in 3.86s ==============================\n"
+        },
+        "C_task0_lines": {
+          "status": "PASS"
+        },
+        "D_task1_sizes": {
+          "status": "PASS",
+          "sizes": {
+            "image": "celeba/001.png",
+            "file_sha256": "e77488ea8962960ac73b06c5b857738906ee2a75c2f8c3eaa4fa03c06248c32c",
+            "pixel_sha256": "33cfd177e2c98d537ef189792f332ce07f78d6ddd46f1128ba72992754c4231e",
+            "seeds": {
+              "kem_keygen": 3001,
+              "kem_encaps": 3002,
+              "sig_keygen": 3003,
+              "sig_sign": 3004
+            },
+            "ct": {
+              "bytes": 768,
+              "bits": 6144
+            },
+            "signature": {
+              "bytes": 2420,
+              "bits": 19360
+            },
+            "ek": {
+              "bytes": 800,
+              "bits": 6400
+            },
+            "dk": {
+              "bytes": 1632,
+              "bits": 13056
+            },
+            "pk": {
+              "bytes": 1312,
+              "bits": 10496
+            },
+            "sk": {
+              "bytes": 2560,
+              "bits": 20480
+            }
+          }
+        },
+        "E_task2_budget": {
+          "status": "PASS",
+          "row_count": 20
+        },
+        "F_task3_model_vs_measured": {
+          "status": "PASS",
+          "findings_count": 0,
+          "findings": []
+        },
+        "G_task4_layout": {
+          "status": "PASS",
+          "every_block_can_carry_share": true
+        },
+        "H_json_and_hashes": {
+          "status": "PASS"
+        },
+        "I_allowed_folders_only": {
+          "status": "PASS"
+        }
+      }
+    },
+    "phase3a": {
+      "source_file": "results_v2/phase3a/phase_summary.json",
+      "phase_id": "phase3a",
+      "status": "unknown",
+      "tests_removed_or_relaxed": [],
+      "deviations": [],
+      "acceptance_checks": {
+        "status": "not_recorded_in_phase_summary"
+      }
+    },
+    "phase3a_1": {
+      "source_file": "results_v2/phase3a_1/phase_summary.json",
+      "phase_id": "3a.1",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase3b": {
+      "source_file": "results_v2/phase3b/phase_summary.json",
+      "phase_id": "3b",
+      "status": "tooling_complete_awaiting_user_diffusion_run",
+      "tests_removed_or_relaxed": [],
+      "deviations": [],
+      "acceptance_checks": {
+        "status": "tooling_complete_awaiting_user_diffusion_run"
+      }
+    },
+    "phase4a": {
+      "source_file": "results_v2/phase4a/phase_summary.json",
+      "phase_id": "4a",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "qsf2/metrics.py does not contain PSNR or SSIM functions and could not be modified; PSNR and SSIM in phase4a/run_measure.py were computed directly via skimage.metrics.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase4b": {
+      "source_file": "results_v2/phase4b/phase_summary.json",
+      "phase_id": "4b",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase4c": {
+      "source_file": "results_v2/phase4c/phase_summary.json",
+      "phase_id": "4c",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "phase4b/run_benchmark.py could not be parameterized directly without modifying it, so phase4c/run_benchmark_a2.py imports its aggregation and bootstrap helpers and verifies equivalence via T7.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase5a": {
+      "source_file": "results_v2/phase5a/phase_summary.json",
+      "phase_id": "5a",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase5b": {
+      "source_file": "results_v2/phase5b/phase_summary.json",
+      "phase_id": "5b",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "In tests_v2/test_sweep.py::test_non_site_lsb_flips_100_all_12_configs, d=8 allows genuine 8-bit hash collisions (expected 2^-8 per trial) verified by asserting the recomputed 8-bit M-digest equals the original 8-bit M-digest on any missed trial; d>=16 still asserts 100/100 detection.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase5c": {
+      "source_file": "results_v2/phase5c/phase_summary.json",
+      "phase_id": "5c",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "In phase5c/run_adaptive_forgery.py, for (8, 16) (only 29 non-site pixels per block), the constant visible edit uses 9 non-site pixels instead of 25 so 20 non-site pixels remain for the counter (enough to exceed 2^16); all other configs use 25 non-site pixels.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase6b": {
+      "source_file": "results_v2/phase6b/phase_summary.json",
+      "phase_id": "6b",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "L12 (ImageMagick) is not installed (magick not found on PATH; C:\\WINDOWS\\system32\\convert.EXE is Windows FAT-to-NTFS utility) and was recorded as not available.",
+        "L3 (PIL PNG with interlace=True): Pillow 13.0.0 accepts interlace=True without error but writes IHDR interlace_method=0; recorded as observed.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    },
+    "phase7": {
+      "source_file": "results_v2/phase7/phase_summary.json",
+      "phase_id": "7",
+      "status": "completed",
+      "tests_removed_or_relaxed": [],
+      "deviations": [
+        "phase7/run_equivalence.py uses PIL ImageFilter.GaussianBlur instead of cv2/qsf2.attacks to avoid loading cv2 alongside qiskit_aer on Windows.",
+        "pytest tests/ -v and phase7/run_resources.py were run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ],
+      "acceptance_checks": {
+        "status": "completed"
+      }
+    }
+  },
+  "all_tests_removed_or_relaxed": [],
+  "all_tests_removed_or_relaxed_note": "all_tests_removed_or_relaxed only reflects what each phase_summary.json reported; known_test_changes is the authoritative list of test changes.",
+  "known_test_changes": [
+    {
+      "phase": "3a.1",
+      "test_file": "tests_v2/test_benchmark.py",
+      "what_changed": "Cannot be established from repository files alone: results_v2/phase3a_1/phase_summary.json contains no tests_removed_or_relaxed or deviations field, and there is no .git history. Current tests_v2/test_benchmark.py::test_no_qiskit_imported_by_benchmark_modules checks import sys, qsf2.attacks, qsf2.metrics, qsf2.scheme; assert 'qiskit' not in sys.modules and 'qiskit_aer' not in sys.modules inside a fresh subprocess, rather than in-process.",
+      "reason": "In-process sys.modules checks fail in a full pytest session after earlier quantum tests (test_quantum_equiv.py / test_a3_quantum.py) load qiskit into sys.modules.",
+      "weakened": "unclear"
+    },
+    {
+      "phase": "5b",
+      "test_file": "tests_v2/test_sweep.py",
+      "what_changed": "In test_non_site_lsb_flips_100_all_12_configs, d=8 was relaxed from requiring 100/100 detection to allowing authentic_strict==True when d==8 and asserting that the recomputed 8-bit M-digest of the modified block equals the original 8-bit M-digest (a true truncated-digest collision). Configs with d >= 16 still assert 100/100 detection.",
+      "reason": "An 8-bit truncated block digest has an expected collision probability of 2^-8 (~1/256) per non-site single-pixel flip, so 100 random flips per grid size can hit a genuine 8-bit hash collision.",
+      "weakened": true
+    },
+    {
+      "phase": "6b",
+      "test_file": "tests_v2/test_strip.py",
+      "what_changed": "In test_operations_deterministic_and_a3_matches_pixel_exactness_10_images, the in-process assertion `assert 'qiskit' not in sys.modules` / `assert 'qiskit_aer' not in sys.modules` was replaced by running the same assertion in a clean subprocess importing phase6b.ops, phase6b.run_strip, and qsf2.a3.",
+      "reason": "Running the full pytest tests_v2/ suite in a single Python process loads qiskit during earlier quantum tests (test_a3_quantum.py, test_quantum_equiv.py), polluting the shared sys.modules.",
+      "weakened": false
+    }
+  ],
+  "all_deviations": [
+    {
+      "phase": "phase0",
+      "items": [
+        "pytest was not installed in .venv; installed pytest 9.2.0 into .venv to run the existing tests/ suite. Running pytest without a target path collects liboqs/tests/ (C library tests requiring build/ and yaml), so baseline_tests.json ran pytest tests/ -v matching out_tests.txt (6 tests, 6 passed).",
+        "In the sandbox environment, LOCALAPPDATA was pointed to a writable scratch directory when invoking qiskit transpiler/stevedore so stevedore plugin cache file creation would not stall."
+      ]
+    },
+    {
+      "phase": "phase1",
+      "items": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory in the sandbox so stevedore (qiskit transpiler) could write its entry-point cache without stalling."
+      ]
+    },
+    {
+      "phase": "phase1_1",
+      "items": [
+        "pip freeze without --disable-pip-version-check stalled after printing all 36 lines in the offline sandbox; --disable-pip-version-check exited 0 with identical 36 lines.",
+        "Original pytest tests/ used LOCALAPPDATA pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase2",
+      "items": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox.",
+        "In tests_v2/ and phase2/, dataset PNGs are loaded via PIL.Image.open instead of cv2.imread because repeated cv2.imread calls in pytest triggered Windows fatal exception 0xc0000008 on PNG ICC profile handling."
+      ]
+    },
+    {
+      "phase": "phase2_1",
+      "items": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase2b",
+      "items": [
+        "For original pytest tests/, LOCALAPPDATA was pointed to a writable scratch directory so stevedore/Qiskit transpiler cache writes succeed in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase4a",
+      "items": [
+        "qsf2/metrics.py does not contain PSNR or SSIM functions and could not be modified; PSNR and SSIM in phase4a/run_measure.py were computed directly via skimage.metrics.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase4b",
+      "items": [
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase4c",
+      "items": [
+        "phase4b/run_benchmark.py could not be parameterized directly without modifying it, so phase4c/run_benchmark_a2.py imports its aggregation and bootstrap helpers and verifies equivalence via T7.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase5a",
+      "items": [
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase5b",
+      "items": [
+        "In tests_v2/test_sweep.py::test_non_site_lsb_flips_100_all_12_configs, d=8 allows genuine 8-bit hash collisions (expected 2^-8 per trial) verified by asserting the recomputed 8-bit M-digest equals the original 8-bit M-digest on any missed trial; d>=16 still asserts 100/100 detection.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase5c",
+      "items": [
+        "In phase5c/run_adaptive_forgery.py, for (8, 16) (only 29 non-site pixels per block), the constant visible edit uses 9 non-site pixels instead of 25 so 20 non-site pixels remain for the counter (enough to exceed 2^16); all other configs use 25 non-site pixels.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase6b",
+      "items": [
+        "L12 (ImageMagick) is not installed (magick not found on PATH; C:\\WINDOWS\\system32\\convert.EXE is Windows FAT-to-NTFS utility) and was recorded as not available.",
+        "L3 (PIL PNG with interlace=True): Pillow 13.0.0 accepts interlace=True without error but writes IHDR interlace_method=0; recorded as observed.",
+        "pytest tests/ -v was run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    },
+    {
+      "phase": "phase7",
+      "items": [
+        "phase7/run_equivalence.py uses PIL ImageFilter.GaussianBlur instead of cv2/qsf2.attacks to avoid loading cv2 alongside qiskit_aer on Windows.",
+        "pytest tests/ -v and phase7/run_resources.py were run with LOCALAPPDATA pointed to the conversation scratch directory because stevedore/qiskit transpiler stalls writing cache under default LOCALAPPDATA in the sandbox."
+      ]
+    }
+  ],
+  "narrative_not_measured": [
+    "(1) paper Eq. 10/11 CNOT embedding cannot be extracted without the original;",
+    "(2) Phase 2 verifier flagged on the D-bit (fixed in Phase 2.1);",
+    "(3) A and B/A2 layout caused cross-block false flags and key collapse (fixed in A2, B left as ablation);",
+    "(4) A and A2 sign only truncated digests and are adaptively forgeable at about 2^d work (fixed in A3);",
+    "(5) A, A2, B and the sweep do not enforce credential pad bits (fixed in A3 only);",
+    "(6) variant B loses localization when any ciphertext bit is touched;",
+    "(7) credential-only LSB edits are detected but not localized;",
+    "(8) the interlace test L3 did not produce an interlaced file."
+  ],
+  "_metadata": {
+    "code_fingerprint": "22aa33d9d3f897bf086936937d93eee7dfb6b8e24028de7b6ef01f2fc9fe5c60",
+    "utc_timestamp": "2026-12-15T06:56:16.303560+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 0,
+    "mode": "classical"
+  }
+}

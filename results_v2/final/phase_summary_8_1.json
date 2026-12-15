@@ -1,0 +1,53 @@
+{
+  "phase": "8.1",
+  "status": "completed",
+  "tests_v2": "88 passed in 813.04s",
+  "test_report_numbers": "5 passed in 0.84s",
+  "immutable_qsf2_hashes": {
+    "qsf2/__init__.py": "ce65182e4b05403adda11d70aa9788c77c6a9fc5646c32390f1d016ff85d0429",
+    "qsf2/a3.py": "cc59650bc7aa20564ad4f1494754d831d04591267b9d058f50dcc2f675cf07cb",
+    "qsf2/a3_quantum.py": "9e31816dc01cf7fe7059377523ea93cf868733b012931b94eaa44c490f8bb8cb",
+    "qsf2/attacks.py": "2ab84909a86220bc2e0263411384cb84ed16a6d9164da1e2c2326d310bb54242",
+    "qsf2/baselines.py": "085950fb1607611583c55bb905b933cc59ce8ecec584a0060ba32b6ab4d8b647",
+    "qsf2/crypto.py": "eac7a147e3ea3c031d51a7383e8f302f0e29c0a4dc57cccb2db2d5575dbd7d2b",
+    "qsf2/hybrid.py": "2cd47421458d379f7500d3d8532d0bd2c7d2b7d62a162ba7a000d61bcd69ade5",
+    "qsf2/hybrid_a2.py": "ed719cbb09111dddabb5821a32915a93ff817666bb07a3ef62ca5bc1fde5bd33",
+    "qsf2/metrics.py": "02c8a2e2f00a1a2b3c05fadf4ab51ed7ec06cfa115e7e39ae65224cbe1a1e252",
+    "qsf2/quantum.py": "eecc18a48dd91f0cd4b4cd09387880221d4e74f3bc341bc0b1eca32ad003125b",
+    "qsf2/scheme.py": "37efc7ef3a76261eeb5d4c742de4187f81c024fb965cabb618a35b13f7e63dcd",
+    "qsf2/sweep.py": "3e369d48c6d33e94bd060d8b44c116776a62b45d402e81bc42348639bb3964b4"
+  },
+  "changed_files_sha256": {
+    "phase8/reproduce.ps1": "de974e060ffba4045b4f870c8d3bd43ea55a238f214f55f453c92a6d05f9bec9",
+    "phase8/deviations_register.py": "9153a293228f45c294b11ecfd2ebb98bd1820f2200ad33563638b3c65365fb55",
+    "tests_v2/test_report_numbers.py": "381f84a1b75e9d8aeae505c229685167646b85a0939e40841a8fdcf44b33d5f7",
+    "results_v2/final/deviations_register.json": "8f99fe670e23309ccfc987459841c503cfce0bd4abb57b6746f34cb80a35e28b",
+    "results_v2/final/report_numbers.json": "ca54010fec9b70677671eb0fd0546b317f37f1ecc186549c0584aa96bc71bd82",
+    "results_v2/final/report_numbers.txt": "35e782dfa1b40fd6685106086ef0a236fc7e611071580bb4e1ae92d6bacadad1"
+  },
+  "tests_removed_or_relaxed": [],
+  "deviations": [
+    "In known_test_changes, the Phase 3a.1 entry marks weakened as unclear because results_v2/phase3a_1/phase_summary.json did not record test edits and there is no .git history."
+  ],
+  "_metadata": {
+    "code_fingerprint": "22aa33d9d3f897bf086936937d93eee7dfb6b8e24028de7b6ef01f2fc9fe5c60",
+    "utc_timestamp": "2026-12-15T07:11:46.648654+00:00",
+    "python_version": "3.11.9",
+    "library_versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pillow": "13.0.0",
+      "opencv-python": "5.1.0.95",
+      "scikit-image": "0.26.0",
+      "qiskit": "2.6.3",
+      "qiskit-aer": "0.18.4",
+      "kyber-py": "1.2.0",
+      "cryptography": "51.0.1",
+      "matplotlib": "3.11.2",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0"
+    },
+    "seed": 0,
+    "mode": "classical"
+  }
+}
