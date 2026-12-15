@@ -1,0 +1,1052 @@
+[
+  {
+    "image_name": "001.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.67747605954348,
+    "ssim": 0.9999471544541748
+  },
+  {
+    "image_name": "001.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.5044146440854,
+    "ssim": 0.9924462812242322
+  },
+  {
+    "image_name": "001.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.1001635594974,
+    "ssim": 0.9999911692349893
+  },
+  {
+    "image_name": "002.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.13610239835208,
+    "ssim": 0.9999769868825142
+  },
+  {
+    "image_name": "002.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.39441203901893,
+    "ssim": 0.9955170674643611
+  },
+  {
+    "image_name": "002.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.97051378785373,
+    "ssim": 0.9999946246357254
+  },
+  {
+    "image_name": "003.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.34064069666036,
+    "ssim": 0.9999438358650204
+  },
+  {
+    "image_name": "003.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.216736408043054,
+    "ssim": 0.993411617524807
+  },
+  {
+    "image_name": "003.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.44230456480842,
+    "ssim": 0.9999930433458397
+  },
+  {
+    "image_name": "004.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.17836983484267,
+    "ssim": 0.9999425565502076
+  },
+  {
+    "image_name": "004.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.61651073319612,
+    "ssim": 0.992399004304018
+  },
+  {
+    "image_name": "004.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.37168601993356,
+    "ssim": 0.9999919230681945
+  },
+  {
+    "image_name": "005.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.98116522478438,
+    "ssim": 0.9999441008208576
+  },
+  {
+    "image_name": "005.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.3360211451093,
+    "ssim": 0.9922073377328008
+  },
+  {
+    "image_name": "005.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.72227795060341,
+    "ssim": 0.9999913447956891
+  },
+  {
+    "image_name": "006.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.60243410925497,
+    "ssim": 0.9999521517033337
+  },
+  {
+    "image_name": "006.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.99241135784277,
+    "ssim": 0.9945667367288934
+  },
+  {
+    "image_name": "006.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.16646934848754,
+    "ssim": 0.9999929463194758
+  },
+  {
+    "image_name": "007.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.19965882266389,
+    "ssim": 0.999957572900864
+  },
+  {
+    "image_name": "007.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.166602979614765,
+    "ssim": 0.994337731624639
+  },
+  {
+    "image_name": "007.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.1001635594974,
+    "ssim": 0.9999932869300227
+  },
+  {
+    "image_name": "008.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.21139391356897,
+    "ssim": 0.9999477562170734
+  },
+  {
+    "image_name": "008.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.273452028065044,
+    "ssim": 0.9933341905415461
+  },
+  {
+    "image_name": "008.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.03485488790783,
+    "ssim": 0.9999920354065784
+  },
+  {
+    "image_name": "009.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.69653666455497,
+    "ssim": 0.9999489632439903
+  },
+  {
+    "image_name": "009.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.77147399095866,
+    "ssim": 0.9923667728360689
+  },
+  {
+    "image_name": "009.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.66237431371154,
+    "ssim": 0.9999901654166351
+  },
+  {
+    "image_name": "010.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.78282277493466,
+    "ssim": 0.999933025238795
+  },
+  {
+    "image_name": "010.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.96719398157986,
+    "ssim": 0.9928481602612558
+  },
+  {
+    "image_name": "010.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.30219742038028,
+    "ssim": 0.9999921949921345
+  },
+  {
+    "image_name": "011.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.58387448776526,
+    "ssim": 0.999943115540629
+  },
+  {
+    "image_name": "011.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.10793516783515,
+    "ssim": 0.9944038333226312
+  },
+  {
+    "image_name": "011.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.30219742038028,
+    "ssim": 0.9999916860008669
+  },
+  {
+    "image_name": "012.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.39364211463096,
+    "ssim": 0.999954744807522
+  },
+  {
+    "image_name": "012.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.526096200817236,
+    "ssim": 0.9942832497424701
+  },
+  {
+    "image_name": "012.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.66132297928672,
+    "ssim": 0.9999949949281972
+  },
+  {
+    "image_name": "013.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.7538374961365,
+    "ssim": 0.9999553974660773
+  },
+  {
+    "image_name": "013.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.38753776917019,
+    "ssim": 0.9933543385130733
+  },
+  {
+    "image_name": "013.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.1001635594974,
+    "ssim": 0.9999938482648704
+  },
+  {
+    "image_name": "014.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.91071034536972,
+    "ssim": 0.9999579736032098
+  },
+  {
+    "image_name": "014.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.20041703043759,
+    "ssim": 0.9941566793085942
+  },
+  {
+    "image_name": "014.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.58708279849465,
+    "ssim": 0.9999950592036789
+  },
+  {
+    "image_name": "015.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.60243410925497,
+    "ssim": 0.9999616352921222
+  },
+  {
+    "image_name": "015.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.783202936312975,
+    "ssim": 0.9949587260002454
+  },
+  {
+    "image_name": "015.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.37168601993356,
+    "ssim": 0.9999937581006493
+  },
+  {
+    "image_name": "016.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.21034257914415,
+    "ssim": 0.9999577613346594
+  },
+  {
+    "image_name": "016.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.982665471146,
+    "ssim": 0.994248354382521
+  },
+  {
+    "image_name": "016.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.44230456480842,
+    "ssim": 0.9999932448029284
+  },
+  {
+    "image_name": "017.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.79252768359673,
+    "ssim": 0.999963400748166
+  },
+  {
+    "image_name": "017.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.55652887589997,
+    "ssim": 0.9945027331789104
+  },
+  {
+    "image_name": "017.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.84462251477352,
+    "ssim": 0.9999942452823363
+  },
+  {
+    "image_name": "018.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.7538374961365,
+    "ssim": 0.9999415217807691
+  },
+  {
+    "image_name": "018.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.65696387734452,
+    "ssim": 0.9920383044880493
+  },
+  {
+    "image_name": "018.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.23380317507723,
+    "ssim": 0.999991789851873
+  },
+  {
+    "image_name": "019.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.8808618098751,
+    "ssim": 0.9999587671185916
+  },
+  {
+    "image_name": "019.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.84046768422718,
+    "ssim": 0.9943553954889742
+  },
+  {
+    "image_name": "019.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.16646934848754,
+    "ssim": 0.9999937200103209
+  },
+  {
+    "image_name": "020.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.41140469488899,
+    "ssim": 0.9999527915784455
+  },
+  {
+    "image_name": "020.png",
+    "domain": "celeba",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.1257701526875,
+    "ssim": 0.9951194069745064
+  },
+  {
+    "image_name": "020.png",
+    "domain": "celeba",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.78301942772534,
+    "ssim": 0.9999932068856587
+  },
+  {
+    "image_name": "001.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.27992306435682,
+    "ssim": 0.999975357994836
+  },
+  {
+    "image_name": "001.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.94161460976721,
+    "ssim": 0.9971905020048055
+  },
+  {
+    "image_name": "001.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.90711200754355,
+    "ssim": 0.9999968667734693
+  },
+  {
+    "image_name": "002.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.65859366101961,
+    "ssim": 0.9999818376914419
+  },
+  {
+    "image_name": "002.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.498681685496166,
+    "ssim": 0.9971976100819188
+  },
+  {
+    "image_name": "002.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.44230456480842,
+    "ssim": 0.9999970295117574
+  },
+  {
+    "image_name": "003.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.79252768359673,
+    "ssim": 0.99997664840717
+  },
+  {
+    "image_name": "003.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.85891568512466,
+    "ssim": 0.9975132429278349
+  },
+  {
+    "image_name": "003.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.16646934848754,
+    "ssim": 0.9999974405432194
+  },
+  {
+    "image_name": "004.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.63979300473656,
+    "ssim": 0.9999637227848851
+  },
+  {
+    "image_name": "004.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.777945429273984,
+    "ssim": 0.9959145698112378
+  },
+  {
+    "image_name": "004.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 79.48319054116023,
+    "ssim": 0.9999958514823059
+  },
+  {
+    "image_name": "005.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.10466960864866,
+    "ssim": 0.9999386666755576
+  },
+  {
+    "image_name": "005.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.78216315682721,
+    "ssim": 0.9894531250963022
+  },
+  {
+    "image_name": "005.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.37168601993356,
+    "ssim": 0.999990609734941
+  },
+  {
+    "image_name": "006.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.43818552889346,
+    "ssim": 0.9999796447061055
+  },
+  {
+    "image_name": "006.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.054735263021875,
+    "ssim": 0.9971010752560326
+  },
+  {
+    "image_name": "006.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.44230456480842,
+    "ssim": 0.9999968660198743
+  },
+  {
+    "image_name": "007.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.2284250915485,
+    "ssim": 0.9999331327710848
+  },
+  {
+    "image_name": "007.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 49.03420143283947,
+    "ssim": 0.9953814666566232
+  },
+  {
+    "image_name": "007.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.1001635594974,
+    "ssim": 0.9999922869656849
+  },
+  {
+    "image_name": "008.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.33203902758278,
+    "ssim": 0.999939804425615
+  },
+  {
+    "image_name": "008.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.99523662218094,
+    "ssim": 0.9943871425823033
+  },
+  {
+    "image_name": "008.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.37168601993356,
+    "ssim": 0.9999934335976084
+  },
+  {
+    "image_name": "009.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.18597172496334,
+    "ssim": 0.9999373179752565
+  },
+  {
+    "image_name": "009.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.846422107568515,
+    "ssim": 0.9929008286951936
+  },
+  {
+    "image_name": "009.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.37168601993356,
+    "ssim": 0.9999919109639444
+  },
+  {
+    "image_name": "010.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.90073802223024,
+    "ssim": 0.9999584302771024
+  },
+  {
+    "image_name": "010.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.532327361006395,
+    "ssim": 0.9934479129380976
+  },
+  {
+    "image_name": "010.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.51409041107966,
+    "ssim": 0.9999940100038142
+  },
+  {
+    "image_name": "011.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.71548894834497,
+    "ssim": 0.9999675408926634
+  },
+  {
+    "image_name": "011.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.258410336121266,
+    "ssim": 0.9960858200358421
+  },
+  {
+    "image_name": "011.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 79.0528442189082,
+    "ssim": 0.9999963309461956
+  },
+  {
+    "image_name": "012.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 68.94760461902763,
+    "ssim": 0.9999540917006925
+  },
+  {
+    "image_name": "012.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.79097858730093,
+    "ssim": 0.9950380939728599
+  },
+  {
+    "image_name": "012.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.8137226448541,
+    "ssim": 0.9999944559709402
+  },
+  {
+    "image_name": "013.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.497766948748,
+    "ssim": 0.9999844600921618
+  },
+  {
+    "image_name": "013.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.943899167851995,
+    "ssim": 0.9981183327201624
+  },
+  {
+    "image_name": "013.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.03485488790783,
+    "ssim": 0.9999975618869414
+  },
+  {
+    "image_name": "014.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.36713372214379,
+    "ssim": 0.999972940524794
+  },
+  {
+    "image_name": "014.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.23937114086688,
+    "ssim": 0.9974008112527543
+  },
+  {
+    "image_name": "014.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.16646934848754,
+    "ssim": 0.9999971201153849
+  },
+  {
+    "image_name": "015.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.45229067124079,
+    "ssim": 0.9999965644706476
+  },
+  {
+    "image_name": "015.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.011904510196956,
+    "ssim": 0.9995330675146709
+  },
+  {
+    "image_name": "015.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.97166531668641,
+    "ssim": 0.9999995190518379
+  },
+  {
+    "image_name": "016.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.48319054116023,
+    "ssim": 0.999934480851167
+  },
+  {
+    "image_name": "016.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.8012859231029,
+    "ssim": 0.992135193017686
+  },
+  {
+    "image_name": "016.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.30219742038028,
+    "ssim": 0.9999901345713358
+  },
+  {
+    "image_name": "017.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.95083021330878,
+    "ssim": 0.9999672295460938
+  },
+  {
+    "image_name": "017.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.05910032670083,
+    "ssim": 0.9966521588761815
+  },
+  {
+    "image_name": "017.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.1001635594974,
+    "ssim": 0.9999958556894599
+  },
+  {
+    "image_name": "018.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.94076544676697,
+    "ssim": 0.9999306371848139
+  },
+  {
+    "image_name": "018.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.03051411311464,
+    "ssim": 0.9925322434111279
+  },
+  {
+    "image_name": "018.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.97051378785373,
+    "ssim": 0.9999895436551188
+  },
+  {
+    "image_name": "019.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.77313950488286,
+    "ssim": 0.999985780009928
+  },
+  {
+    "image_name": "019.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.7737317938675,
+    "ssim": 0.9980241877154826
+  },
+  {
+    "image_name": "019.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.66132297928672,
+    "ssim": 0.9999979469566918
+  },
+  {
+    "image_name": "020.png",
+    "domain": "coco",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.1890012840173,
+    "ssim": 0.9999626335127192
+  },
+  {
+    "image_name": "020.png",
+    "domain": "coco",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.77037602462311,
+    "ssim": 0.9948508435458604
+  },
+  {
+    "image_name": "020.png",
+    "domain": "coco",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.73685435819118,
+    "ssim": 0.9999950407484898
+  },
+  {
+    "image_name": "001.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 68.38571816402794,
+    "ssim": 0.999876860392691
+  },
+  {
+    "image_name": "001.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.25680013233645,
+    "ssim": 0.992495968644285
+  },
+  {
+    "image_name": "001.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.31933200201168,
+    "ssim": 0.9999839455894067
+  },
+  {
+    "image_name": "002.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.48319054116023,
+    "ssim": 0.9999124693189524
+  },
+  {
+    "image_name": "002.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.63190237526315,
+    "ssim": 0.9909392735685767
+  },
+  {
+    "image_name": "002.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.1001635594974,
+    "ssim": 0.9999876379324809
+  },
+  {
+    "image_name": "003.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.51953338771116,
+    "ssim": 0.9999364710460426
+  },
+  {
+    "image_name": "003.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.974475337934656,
+    "ssim": 0.9948250570067025
+  },
+  {
+    "image_name": "003.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.58708279849465,
+    "ssim": 0.9999922882868267
+  },
+  {
+    "image_name": "004.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.32963195865149,
+    "ssim": 0.9999441875750447
+  },
+  {
+    "image_name": "004.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.654587794441895,
+    "ssim": 0.9927126588687637
+  },
+  {
+    "image_name": "004.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.03485488790783,
+    "ssim": 0.9999893063196831
+  },
+  {
+    "image_name": "005.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 70.08384009716575,
+    "ssim": 0.9999385699007693
+  },
+  {
+    "image_name": "005.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.03809710143582,
+    "ssim": 0.9931194623538886
+  },
+  {
+    "image_name": "005.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.51409041107966,
+    "ssim": 0.9999926524528813
+  },
+  {
+    "image_name": "006.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 68.88408692639825,
+    "ssim": 0.9999027714638385
+  },
+  {
+    "image_name": "006.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.59113319456674,
+    "ssim": 0.99427050222883
+  },
+  {
+    "image_name": "006.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.97051378785373,
+    "ssim": 0.999989325690311
+  },
+  {
+    "image_name": "007.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 68.92367648786872,
+    "ssim": 0.9999023329284947
+  },
+  {
+    "image_name": "007.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.084006312280145,
+    "ssim": 0.9927490512762592
+  },
+  {
+    "image_name": "007.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 79.57462433555892,
+    "ssim": 0.9999917604215302
+  },
+  {
+    "image_name": "008.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 68.59444996704508,
+    "ssim": 0.9999199471200179
+  },
+  {
+    "image_name": "008.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.276560249122625,
+    "ssim": 0.9949431213127101
+  },
+  {
+    "image_name": "008.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.16646934848754,
+    "ssim": 0.9999890393394361
+  },
+  {
+    "image_name": "009.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 68.91572965158178,
+    "ssim": 0.9998949809317005
+  },
+  {
+    "image_name": "009.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 47.856177698272774,
+    "ssim": 0.9911339392273456
+  },
+  {
+    "image_name": "009.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 78.58708279849465,
+    "ssim": 0.9999903094382857
+  },
+  {
+    "image_name": "010.png",
+    "domain": "documents",
+    "embedding_mode": "classical_spatial",
+    "psnr": 69.34078615001413,
+    "ssim": 0.9998965692423253
+  },
+  {
+    "image_name": "010.png",
+    "domain": "documents",
+    "embedding_mode": "classical_frequency",
+    "psnr": 48.753649033017716,
+    "ssim": 0.9926489553006531
+  },
+  {
+    "image_name": "010.png",
+    "domain": "documents",
+    "embedding_mode": "quantum_spatial_statevector",
+    "psnr": 77.97051378785373,
+    "ssim": 0.9999866692788801
+  }
+]
